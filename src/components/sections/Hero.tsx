@@ -58,7 +58,7 @@ export default function Hero() {
             className="relative z-10 order-first mx-auto -mt-3 w-[min(80vw,340px)] sm:-mt-5 sm:w-[360px] xl:order-2 xl:-mt-12 xl:w-[400px]"
           >
             <div aria-hidden className="absolute -inset-6 -z-10 rounded-t-full bg-[#c9b8ff]/25 blur-3xl" />
-            <div className="relative aspect-[4/5.4] overflow-hidden rounded-t-full [mask-image:linear-gradient(to_bottom,#000_62%,transparent_100%)]">
+            <div className="relative aspect-square w-full overflow-visible">
               <Image
                 src={heroImage}
                 alt="Smiling student in a graduation cap and gown holding up a rolled diploma"
@@ -66,7 +66,7 @@ export default function Hero() {
                 priority
                 placeholder="blur"
                 sizes="(min-width: 1280px) 400px, (min-width: 640px) 360px, 80vw"
-                className="object-cover object-[48%_center]"
+                className="object-contain object-center"
               />
               {/* Subtle brand tint; the mask above fades the photo into the background */}
               <div aria-hidden className="absolute inset-0 bg-linear-to-b from-[#7b4dff]/15 via-transparent to-transparent mix-blend-multiply" />

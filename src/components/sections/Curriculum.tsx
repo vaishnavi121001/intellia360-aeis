@@ -1,4 +1,5 @@
-import { Check, Info } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowRight, Check, Info } from 'lucide-react';
 import Reveal from '@/components/ui/Reveal';
 import SectionHeading from '@/components/ui/SectionHeading';
 import { subjects, type SubjectTone } from '@/data/programme';
@@ -83,6 +84,21 @@ export default function Curriculum() {
                         </li>
                       ))}
                     </ul>
+                    {subject.id === 'mathematics' && (
+                      <div className="mt-auto pt-7">
+                        <Link
+                          href="/learn"
+                          className="group/cta flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-royal px-5 text-sm font-semibold text-white shadow-[0_12px_30px_-10px_rgb(106_60_240/0.7)] transition-colors hover:bg-royal-dark"
+                        >
+                          Try the interactive practice
+                          <ArrowRight aria-hidden size={16} className="transition-transform duration-300 group-hover/cta:translate-x-0.5" />
+                        </Link>
+                        <p className="mt-2 text-center text-[13px] leading-relaxed text-muted">
+                          Free Primary 2 maths simulations &amp; quizzes, right in your browser.
+                        </p>
+                      </div>
+                    )}
+
                     {subject.note && (
                       <div className="mt-auto pt-7">
                         <p className="flex items-start gap-2 rounded-2xl bg-[#fdf6ea] p-4 text-[13px] leading-relaxed text-[#6b4a1e]">

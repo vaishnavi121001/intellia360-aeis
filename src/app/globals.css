@@ -5,7 +5,7 @@
    Deep purple · royal violet · midnight blue · lavender · white · soft grey
 ------------------------------------------------------------------- */
 @theme {
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --color-ink: #1b1238;          /* headings on light backgrounds */
   --color-muted: #5d5878;        /* body copy on light backgrounds (AA on white & mist) */
@@ -106,5 +106,16 @@
 
   .field[aria-invalid="true"] {
     @apply border-red-500 focus:border-red-500 focus:ring-red-500/15;
+  }
+
+  /* ---- Interactive practice (learn) area ---- */
+  .learn-card {
+    @apply rounded-3xl border border-line bg-white shadow-card;
+  }
+
+  /* Large, finger-friendly control used across the simulations & quiz */
+  .learn-btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl px-5 text-[15px] font-bold
+      transition-all active:scale-[0.98] focus-visible:outline-2 disabled:opacity-40 disabled:active:scale-100;
   }
 }

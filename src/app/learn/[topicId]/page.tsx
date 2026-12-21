@@ -5,7 +5,8 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import {
   CheckCircle2, Play, Trophy, Boxes, PencilRuler, Hand, ImageIcon,
-  Blocks, PlusCircle, Grid3x3, Shapes, Puzzle, BookOpen, type LucideIcon,
+  Blocks, PlusCircle, Grid3x3, Shapes, Puzzle, BookOpen,
+  BookType, PenLine, Ear, Mic, type LucideIcon,
 } from "lucide-react";
 import { topics } from "@/data/learn";
 import { useProgress } from "@/hooks/useProgress";
@@ -13,6 +14,8 @@ import ReadAloud from "@/components/learn/ReadAloud";
 
 const icons: Record<string, LucideIcon> = {
   blocks: Blocks, "plus-minus": PlusCircle, grid: Grid3x3, shapes: Shapes, puzzle: Puzzle,
+  "book-open": BookOpen, "book-type": BookType, "pencil-ruler": PencilRuler,
+  "pen-line": PenLine, ear: Ear, mic: Mic,
 };
 
 const steps = [
@@ -109,18 +112,28 @@ export default function ModuleIntro() {
 
           {/* Actions */}
           <div className="flex flex-col gap-3 sm:flex-row">
-            <Link href={`/learn/${topic.id}/simulate`} className="learn-btn flex-1 text-white" style={{ backgroundColor: topic.color }}>
-              <Play size={20} /> {simComplete ? "Replay simulation" : "Start simulation"}
-            </Link>
-            {simComplete && (
+            {topic.externalUrl ? (
+              // Standalone module: plain anchor so the browser navigates away
+              // from the Next.js app into the self-contained learning app.
+              <a href={topic.externalUrl} className="learn-btn flex-1 text-white" style={{ backgroundColor: topic.color }}>
+                <Play size={20} /> {simComplete ? "Open module again" : "Open interactive module"}
+              </a>
+            ) : (
+              <Link href={`/learn/${topic.id}/simulate`} className="learn-btn flex-1 text-white" style={{ backgroundColor: topic.color }}>
+                <Play size={20} /> {simComplete ? "Replay simulation" : "Start simulation"}
+              </Link>
+            )}
+            {!topic.externalUrl && simComplete && (
               <Link href={`/learn/${topic.id}/quiz`} className="learn-btn flex-1 border-2" style={{ borderColor: topic.color, color: topic.color }}>
                 📝 Take quiz
               </Link>
             )}
           </div>
-          {!simComplete && (
+          {topic.externalUrl ? (
+            <p className="mt-3 text-center text-xs text-muted">This module has its own activities and quiz built in.</p>
+          ) : !simComplete ? (
             <p className="mt-3 text-center text-xs text-muted">Finish the simulation to unlock the quiz.</p>
-          )}
+          ) : null}
         </div>
       </motion.div>
     </div>

@@ -66,12 +66,20 @@ export function useProgress() {
 
   const getOverallProgress = useCallback((): number => {
     const totalModules = topics.length || 1;
-    const completedModules = progress.completedSimulations.length;
-    const quizzedModules = new Set(progress.quizResults.map((r) => r.topicId)).size;
-    // 50% weight on completing a simulation, 50% on attempting its quiz.
-    return Math.round(
-      (completedModules / totalModules) * 50 + (quizzedModules / totalModules) * 50
-    );
+    // External modules (own app, own quiz) count 100% once simulation is marked.
+    // In-app modules count 50% simulation + 50% quiz attempt.
+    const externalIds = new Set(topics.filter((t) => t.externalUrl).map((t) => t.id));
+    const quizzed = new Set(progress.quizResults.map((r) => r.topicId));
+    let weighted = 0;
+    for (const t of topics) {
+      if (externalIds.has(t.id)) {
+        if (progress.completedSimulations.includes(t.id)) weighted += 1;
+      } else {
+        if (progress.completedSimulations.includes(t.id)) weighted += 0.5;
+        if (quizzed.has(t.id)) weighted += 0.5;
+      }
+    }
+    return Math.round((weighted / totalModules) * 100);
   }, [progress]);
 
   const resetProgress = useCallback(() => {

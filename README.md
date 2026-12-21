@@ -1,9 +1,9 @@
-# Intellia360 AEIS — Website + Interactive Maths Practice
+# Intellia360 AEIS — Website + Interactive Practice (Maths & English)
 
 A single **Next.js 15** application that combines the Intellia360 AEIS marketing
-homepage with an **interactive Primary 2 Mathematics practice** area. The practice
-modules were rebuilt to match the homepage's design system (deep purple / royal
-violet / lavender, Plus Jakarta Sans).
+homepage with an **interactive Primary 2 practice** area covering **both
+Mathematics and English**. The practice modules share the homepage's design
+system (deep purple / royal violet / lavender, Plus Jakarta Sans).
 
 > **Scope & honesty note.** The practice area covers **selected** Primary 2
 > Mathematics topics for learning and revision. It is **not** a complete Primary 2
@@ -28,15 +28,46 @@ violet / lavender, Plus Jakarta Sans).
 The homepage's **Mathematics** curriculum card and the **Practice** nav link both
 lead into `/learn`.
 
-### The five modules
+### Mathematics modules (5)
 1. **Numbers & Place Value** — base-ten blocks, regrouping (violet)
 2. **Addition & Subtraction** — step-by-step regrouping + number line (blue)
 3. **Multiplication & Division** — equal groups, fair sharing, grouping (amber)
-4. **Shapes & Geometry** — 2D shapes, sides/corners, the five Primary 2 solids, hidden shapes (teal)
+4. **Shapes & Geometry** — 2D shapes, sides/corners, the five Primary 2 solids (teal)
 5. **Patterns & Logic** — number/shape patterns, odd-one-out, logic puzzles (pink)
 
-Each module has an interactive simulation and a 10-question quiz — **50 questions**
-in total, written in the style of Primary 2 practice items.
+### English modules
+The English programme is delivered as a set of **self-contained React + Vite
+apps** living under `modules/{slug}/`. Each is built to
+`public/modules/{slug}/` and launched from the dashboard.
+
+| # | Module             | Status           | Slug                     |
+|---|--------------------|------------------|--------------------------|
+| 1 | Reading Comprehension | ✅ Available   | `reading-comprehension`  |
+| 2 | Grammar               | ✅ Available   | `grammar`                |
+| 3 | Writing Skills        | ⏳ Coming later | —                        |
+| 4 | Listening Skills      | ✅ Available   | `listening-skills`       |
+| 5 | Speaking Skills       | ⏳ Coming later | —                        |
+
+Each standalone module is authored independently and has its own look, nav
+and quiz/exam. They are **not modified** when ingested — the main app just
+links out to them. Design consistency will be harmonised in a later pass.
+
+### Building the English modules
+
+Each module in `modules/{slug}/` is a Vite + React workspace with its own
+`package.json`. One command rebuilds all of them:
+
+```bash
+npm run build:modules            # build all
+npm run build:modules grammar    # build one
+```
+
+The script runs `npm install` + `npm run build` in each module, then copies
+the `dist/` output to `public/modules/{slug}/`. All modules must set
+`base: './'` in their Vite config so built assets use relative paths.
+
+The source trees are shipped in-repo so you can rebuild from scratch. Their
+`node_modules/` and `dist/` folders are gitignored.
 
 ## Technology
 

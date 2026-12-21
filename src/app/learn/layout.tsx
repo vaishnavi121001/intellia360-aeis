@@ -38,7 +38,7 @@ export default function LearnLayout({ children }: { children: React.ReactNode })
 
       <footer className="border-t border-line bg-white">
         <div className="container-page py-6 text-center text-xs leading-relaxed text-muted">
-          A practice prototype covering selected Primary 2 Mathematics topics — not an official AEIS product.
+          A practice prototype covering selected Primary 2 Mathematics &amp; English topics — not an official AEIS product.
           <br className="hidden sm:block" /> Your progress is saved only in this browser.
         </div>
       </footer>

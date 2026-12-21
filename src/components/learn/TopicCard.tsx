@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import {
-  ArrowRight, CheckCircle2, Trophy,
-  Blocks, PlusCircle, Grid3x3, Shapes, Puzzle, BookOpen, type LucideIcon,
+  ArrowRight, CheckCircle2, Trophy, ExternalLink,
+  Blocks, PlusCircle, Grid3x3, Shapes, Puzzle, BookOpen,
+  BookType, PencilRuler, PenLine, Ear, Mic, type LucideIcon,
 } from "lucide-react";
 import type { Topic } from "@/data/learn";
 import ProgressBar from "./ProgressBar";
@@ -15,6 +16,12 @@ const icons: Record<string, LucideIcon> = {
   grid: Grid3x3,
   shapes: Shapes,
   puzzle: Puzzle,
+  "book-open": BookOpen,
+  "book-type": BookType,
+  "pencil-ruler": PencilRuler,
+  "pen-line": PenLine,
+  ear: Ear,
+  mic: Mic,
 };
 
 type Props = {
@@ -29,6 +36,32 @@ export default function TopicCard({ topic, bestScore, attempts, simulationComple
   const reduce = useReducedMotion();
   const Icon = icons[topic.icon] ?? BookOpen;
   const started = simulationComplete || attempts > 0;
+  const isExternal = !!topic.externalUrl;
+
+  // Use a plain anchor (so the browser handles the external nav without Next's SPA
+  // routing); fall back to Next's Link for in-app routes.
+  const cardProps = isExternal
+    ? { href: topic.externalUrl!, as: "a" as const }
+    : { href: `/learn/${topic.id}`, as: "link" as const };
+
+  const Wrapper = ({ children }: { children: React.ReactNode }) =>
+    cardProps.as === "a" ? (
+      <a
+        href={cardProps.href}
+        aria-label={`Open ${topic.title}`}
+        className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-line bg-white shadow-card transition duration-300 hover:-translate-y-1.5 hover:shadow-lift motion-reduce:hover:translate-y-0"
+      >
+        {children}
+      </a>
+    ) : (
+      <Link
+        href={cardProps.href}
+        aria-label={`Open ${topic.title}`}
+        className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-line bg-white shadow-card transition duration-300 hover:-translate-y-1.5 hover:shadow-lift motion-reduce:hover:translate-y-0"
+      >
+        {children}
+      </Link>
+    );
 
   return (
     <motion.div
@@ -38,11 +71,7 @@ export default function TopicCard({ topic, bestScore, attempts, simulationComple
       transition={{ duration: 0.6, delay: reduce ? 0 : index * 0.08, ease: [0.22, 1, 0.36, 1] }}
       className="h-full"
     >
-      <Link
-        href={`/learn/${topic.id}`}
-        aria-label={`Open ${topic.title}`}
-        className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-line bg-white shadow-card transition duration-300 hover:-translate-y-1.5 hover:shadow-lift motion-reduce:hover:translate-y-0"
-      >
+      <Wrapper>
         {/* Coloured header band */}
         <div className="relative isolate overflow-hidden px-6 pb-6 pt-6 text-white" style={{ backgroundColor: topic.color }}>
           <div aria-hidden className="absolute inset-0 -z-10 bg-linear-to-br from-white/15 to-black/20" />
@@ -103,10 +132,12 @@ export default function TopicCard({ topic, bestScore, attempts, simulationComple
             style={{ backgroundColor: topic.color }}
           >
             {started ? "Continue learning" : "Start learning"}
-            <ArrowRight size={17} className="transition-transform duration-300 group-hover:translate-x-0.5" />
+            {isExternal
+              ? <ExternalLink size={17} className="transition-transform duration-300 group-hover:translate-x-0.5" />
+              : <ArrowRight size={17} className="transition-transform duration-300 group-hover:translate-x-0.5" />}
           </span>
         </div>
-      </Link>
+      </Wrapper>
     </motion.div>
   );
 }

@@ -1,7 +1,19 @@
-node_modules/
-.next/
-out/
+node_modules
+.next
+out
 .env*
 .DS_Store
 *.log
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
 tsconfig.tsbuildinfo
+# Standalone module workspaces — install locally with `npm run build:modules`
+modules/*/node_modules
+modules/*/dist
+modules/*/.env

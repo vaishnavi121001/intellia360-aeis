@@ -14,10 +14,12 @@
  * distinct. Every value is chosen so white text on it meets AA for bold text.
  */
 
-export type ModuleTone = "violet" | "blue" | "amber" | "teal" | "pink";
+export type ModuleTone = "violet" | "blue" | "amber" | "teal" | "pink" | "rose" | "sky" | "emerald" | "indigo";
+export type Subject = "maths" | "english";
 
 export interface Topic {
   id: string;
+  subject: Subject;
   title: string;
   description: string;
   icon: string;
@@ -27,7 +29,28 @@ export interface Topic {
   objectives: string[];
   introduction: string;
   simulationType: string;
+  /**
+   * When set, the module is a self-contained app served from public/modules/{slug}/.
+   * The dashboard card and intro page link straight out to this URL instead of
+   * routing to the in-app simulation/quiz pair.
+   */
+  externalUrl?: string;
 }
+
+export const subjectMeta: Record<Subject, { label: string; longLabel: string; hint: string; color: string }> = {
+  maths: {
+    label: "Mathematics",
+    longLabel: "Primary 2 Mathematics",
+    hint: "Learn by doing: simulations and quizzes for selected P2 maths topics.",
+    color: "#6a3cf0",
+  },
+  english: {
+    label: "English",
+    longLabel: "Primary 2 English",
+    hint: "See it, hear it, say it: visual practice for selected P2 English skills.",
+    color: "#db2777",
+  },
+};
 
 export interface Question {
   id: string;
@@ -63,9 +86,10 @@ export interface StudentProgress {
   currentModule?: string;
 }
 
-export const topics: Topic[] = [
+export const mathsTopics: Topic[] = [
   {
     id: "place-value",
+    subject: "maths",
     title: "Numbers & Place Value",
     description: "Build numbers to 999 with hundreds, tens and ones, and see how they exchange.",
     icon: "blocks",
@@ -85,6 +109,7 @@ export const topics: Topic[] = [
   },
   {
     id: "addition-subtraction",
+    subject: "maths",
     title: "Addition & Subtraction",
     description: "Add and take away within 1,000, with clear step-by-step regrouping.",
     icon: "plus-minus",
@@ -104,6 +129,7 @@ export const topics: Topic[] = [
   },
   {
     id: "multiplication-division",
+    subject: "maths",
     title: "Multiplication & Division",
     description: "Discover multiplication as equal groups and division as fair sharing.",
     icon: "grid",
@@ -123,6 +149,7 @@ export const topics: Topic[] = [
   },
   {
     id: "shapes-geometry",
+    subject: "maths",
     title: "Shapes & Geometry",
     description: "Explore 2D and 3D shapes, count sides and corners, and find hidden shapes.",
     icon: "shapes",
@@ -142,6 +169,7 @@ export const topics: Topic[] = [
   },
   {
     id: "patterns-logic",
+    subject: "maths",
     title: "Patterns & Logic",
     description: "Crack number patterns, shape sequences and friendly logic puzzles.",
     icon: "puzzle",
@@ -161,7 +189,7 @@ export const topics: Topic[] = [
   },
 ];
 
-export const questions: Question[] = [
+export const mathsQuestions: Question[] = [
   // PLACE VALUE (10)
   { id: "pv-q1", topicId: "place-value", type: "multiple-choice", question: "What is the value of the digit 4 in the number 243?", options: ["4", "40", "400", "24"], correctAnswer: "40", explanation: "The digit 4 is in the tens place, so its value is 4 tens = 40. The second digit from the right always tells us how many tens there are!", difficulty: "easy", hint: "Which column is the 4 sitting in — ones, tens or hundreds?" },
   { id: "pv-q2", topicId: "place-value", type: "multiple-choice", question: "Which number has 3 hundreds, 5 tens and 7 ones?", options: ["375", "357", "537", "753"], correctAnswer: "357", explanation: "3 hundreds = 300, 5 tens = 50, and 7 ones = 7. Put them together: 300 + 50 + 7 = 357!", difficulty: "easy", hint: "Write the hundreds digit first, then the tens, then the ones." },
@@ -222,3 +250,14 @@ export const questions: Question[] = [
   { id: "pl-q9", topicId: "patterns-logic", type: "multiple-choice", question: "I have 4 legs, a flat top, and people sit at me to eat. What am I?", options: ["Chair", "Table", "Bed", "Cupboard"], correctAnswer: "Table", explanation: "A table has 4 legs, a flat top, and people eat at it. Use the clues to find the answer!", difficulty: "easy", hint: "You eat your meals at it." },
   { id: "pl-q10", topicId: "patterns-logic", type: "multiple-choice", question: "Look at the pattern: 28, 26, 24, 22, 19, 18, 16. Which number does NOT belong?", options: ["26", "22", "19", "16"], correctAnswer: "19", explanation: "The pattern subtracts 2 each time: 28, 26, 24, 22, 20, 18, 16. It should be 20, not 19!", difficulty: "challenging", hint: "The numbers go down by 2 — which one breaks the rule?" },
 ];
+
+// -----------------------------------------------------------------
+// Merge maths + english subjects into a single learner-facing list.
+// -----------------------------------------------------------------
+import { englishTopics, englishQuestions } from "./english";
+
+export const topics: Topic[] = [...mathsTopics, ...englishTopics];
+export const questions: Question[] = [...mathsQuestions, ...englishQuestions];
+
+/** Topics for a single subject (dashboard grouping). */
+export const topicsBySubject = (s: Subject): Topic[] => topics.filter((t) => t.subject === s);

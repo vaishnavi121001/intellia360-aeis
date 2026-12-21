@@ -73,7 +73,28 @@ export default function QuizPage() {
     }
   }, [index, qs.length, results, saveQuizResult, params.topicId]);
 
-  if (!topic || qs.length === 0) {
+  if (!topic) {
+    return (
+      <div className="py-20 text-center">
+        <p className="text-lg text-muted">Quiz not found.</p>
+        <Link href="/learn" className="mt-4 inline-block rounded-full bg-royal px-6 py-2.5 font-semibold text-white">Back to all modules</Link>
+      </div>
+    );
+  }
+  // Standalone modules provide their own quiz — send learners straight into the module.
+  if (topic.externalUrl) {
+    return (
+      <div className="mx-auto max-w-xl py-20 text-center">
+        <p className="text-sm font-bold uppercase tracking-[0.18em]" style={{ color: topic.color }}>Quiz inside the module</p>
+        <h1 className="mt-2 text-2xl font-extrabold text-ink">{topic.title}</h1>
+        <p className="mt-2 text-muted">This module has its own built-in quiz and exam. Open the module to take it.</p>
+        <a href={topic.externalUrl} className="learn-btn mt-6 inline-flex text-white" style={{ backgroundColor: topic.color }}>
+          Open {topic.title}
+        </a>
+      </div>
+    );
+  }
+  if (qs.length === 0) {
     return (
       <div className="py-20 text-center">
         <p className="text-lg text-muted">Quiz not found.</p>

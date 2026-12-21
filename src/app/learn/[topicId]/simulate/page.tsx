@@ -1,7 +1,7 @@
 'use client';
 
-import { useState } from "react";
-import { useParams } from "next/navigation";
+import { useEffect, useState } from "react";
+import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { topics } from "@/data/learn";
@@ -15,19 +15,45 @@ import PatternsSim from "@/components/learn/simulations/PatternsSim";
 const emoji: Record<string, string> = {
   "place-value": "🧱", "addition-subtraction": "➕", "multiplication-division": "✖️",
   "shapes-geometry": "🔷", "patterns-logic": "🧩",
+  "reading-comprehension": "📖", "grammar": "🌿", "listening-skills": "👂",
+  "writing-skills": "✍️", "speaking-skills": "🎤",
 };
 
 export default function SimulatePage() {
   const params = useParams<{ topicId: string }>();
+  const router = useRouter();
   const { markSimulationComplete, isSimulationComplete } = useProgress();
   const topic = topics.find((t) => t.id === params.topicId);
   const [justFinished, setJustFinished] = useState(false);
+
+  // If this topic is a self-contained external module, redirect straight to it.
+  // Bounce in a useEffect so there's no SSR/client hydration mismatch.
+  useEffect(() => {
+    if (topic?.externalUrl) {
+      markSimulationComplete(topic.id); // opening it counts as starting
+      window.location.href = topic.externalUrl;
+    }
+  }, [topic, markSimulationComplete]);
 
   if (!topic) {
     return (
       <div className="py-20 text-center">
         <p className="text-lg text-muted">Module not found.</p>
         <Link href="/learn" className="mt-4 inline-block rounded-full bg-royal px-6 py-2.5 font-semibold text-white">Back to all modules</Link>
+      </div>
+    );
+  }
+
+  if (topic.externalUrl) {
+    // Brief redirect screen while the browser navigates to the external app.
+    return (
+      <div className="mx-auto max-w-xl py-20 text-center">
+        <p className="text-sm font-bold uppercase tracking-[0.18em]" style={{ color: topic.color }}>Opening module</p>
+        <h1 className="mt-2 text-2xl font-extrabold text-ink">{topic.title}</h1>
+        <p className="mt-2 text-muted">Taking you to the interactive app…</p>
+        <a href={topic.externalUrl} onClick={() => router.push(topic.externalUrl!)} className="learn-btn mt-6 inline-flex text-white" style={{ backgroundColor: topic.color }}>
+          Open {topic.title}
+        </a>
       </div>
     );
   }

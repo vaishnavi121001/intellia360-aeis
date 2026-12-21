@@ -1,0 +1,414 @@
+/* Cards & Surfaces */
+.learn-card {
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.learn-card--interactive:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lift);
+}
+
+.listening-paper-card {
+  background: var(--color-cream);
+  border: 2px solid var(--color-warm-border);
+  border-radius: 20px;
+  padding: 18px 20px;
+  color: var(--color-ink);
+}
+
+.card-hero-band {
+  background: linear-gradient(135deg, var(--color-deep) 0%, var(--color-royal) 100%);
+  color: #ffffff;
+  padding: 20px 24px;
+}
+
+.card-hero-band h1,
+.card-hero-band h2,
+.card-hero-band p {
+  color: #ffffff;
+}
+
+/* Accessible Touch-Friendly Buttons (>= 48px) */
+.btn-main,
+.btn-teal,
+.btn-accent,
+.btn-outline,
+.btn-option {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 160ms ease, background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  text-decoration: none;
+  border: 2px solid transparent;
+}
+
+.btn-main {
+  min-height: 56px;
+  padding: 12px 26px;
+  background: var(--color-royal);
+  color: #ffffff;
+  box-shadow: 0 8px 20px -6px rgba(106, 60, 240, 0.45);
+}
+.btn-main:hover:not(:disabled) {
+  background: var(--color-royal-dark);
+  transform: translateY(-2px);
+}
+.btn-main:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.btn-teal {
+  min-height: 52px;
+  background: var(--color-secondary);
+  color: #ffffff;
+  box-shadow: 0 8px 18px -6px rgba(15, 118, 110, 0.35);
+}
+.btn-teal:hover:not(:disabled) {
+  background: var(--color-secondary-dark);
+  transform: translateY(-2px);
+}
+.btn-teal:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.btn-accent {
+  min-height: 48px;
+  background: var(--color-accent);
+  color: #1b1238;
+  box-shadow: 0 6px 14px -4px rgba(180, 83, 9, 0.25);
+}
+.btn-accent:hover:not(:disabled) {
+  filter: brightness(0.97);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: #ffffff;
+  border-color: var(--color-line);
+  color: var(--color-ink);
+}
+.btn-outline:hover:not(:disabled) {
+  border-color: var(--color-royal);
+  color: var(--color-royal);
+  background: var(--color-lavender-soft);
+}
+.btn-outline:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-option {
+  width: 100%;
+  min-height: 54px;
+  justify-content: space-between;
+  text-align: left;
+  background: #ffffff;
+  border-color: var(--color-line);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 17.5px;
+  font-weight: 700;
+  padding: 12px 16px;
+}
+.btn-option:hover:not(:disabled) {
+  border-color: var(--color-royal);
+  background: #f9f7ff;
+}
+.btn-option.is-selected {
+  border-color: var(--color-royal);
+  background: var(--color-lavender-soft);
+  box-shadow: 0 0 0 3px rgba(106, 60, 240, 0.14);
+}
+.btn-option.is-correct {
+  border-color: var(--color-success);
+  background: var(--color-success-bg);
+  color: #14532d;
+  animation: gentlePop 240ms ease;
+}
+.btn-option.is-retry {
+  border-color: var(--color-retry);
+  background: var(--color-retry-bg);
+  color: #78350f;
+  animation: gentleNudge 240ms ease;
+}
+
+/* Progress Bar & Pills */
+.progress-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #e9e4f8;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--color-royal), var(--color-secondary));
+  transition: width 320ms ease;
+}
+
+.stage-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1.5px solid var(--color-line);
+  background: #ffffff;
+  color: var(--color-muted);
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.stage-pill:hover {
+  border-color: var(--color-royal);
+  color: var(--color-royal);
+}
+.stage-pill.is-active {
+  background: var(--color-royal);
+  border-color: var(--color-royal);
+  color: #ffffff;
+}
+.stage-pill.is-done {
+  background: var(--color-success-bg);
+  border-color: var(--color-success);
+  color: var(--color-success);
+}
+
+/* Feedback Banner */
+.feedback-panel {
+  border-radius: 16px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 16.5px;
+  line-height: 1.45;
+  margin-top: 14px;
+}
+.feedback-panel.is-success {
+  background: var(--color-success-bg);
+  border: 2px solid var(--color-success);
+  color: #14532d;
+}
+.feedback-panel.is-retry {
+  background: var(--color-retry-bg);
+  border: 2px solid var(--color-retry);
+  color: #78350f;
+}
+
+/* Audio Player Bar */
+.audio-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f6ff 100%);
+  border: 2px solid #dfd6ff;
+  border-radius: 20px;
+  padding: 16px 18px;
+}
+
+.audio-wave-bar {
+  width: 4px;
+  border-radius: 99px;
+  background: var(--color-royal);
+  animation: wavePulse 900ms ease-in-out infinite;
+}
+
+/* ==========================================================================
+   FLOATING PIP THE OWL MASCOT ANIMATIONS (Continuous Smooth Motion)
+   ========================================================================== */
+.owl-companion-bar {
+  background: linear-gradient(135deg, #ffffff 0%, #f7f4ff 100%);
+  border: 2px solid #dfd6ff;
+  border-radius: 22px;
+  padding: 14px 18px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Continuous smooth up-down float + gentle sway */
+.owl-float-loop {
+  animation: owlFloatSway 4.2s ease-in-out infinite;
+  transform-origin: center bottom;
+  will-change: transform;
+}
+
+/* Excited / Celebrating bounce */
+.owl-float-loop.is-celebrating {
+  animation: owlCelebrateHop 1.4s ease-in-out infinite;
+}
+
+/* Natural owl blinking on eye group */
+.owl-blink-eyes {
+  animation: owlNaturalBlink 4.8s ease-in-out infinite;
+  transform-origin: center 45px;
+}
+
+/* Subtle wing flutter during speaking / excited */
+.owl-wing-left {
+  transform-origin: 34px 66px;
+  animation: owlWingLeft 2.8s ease-in-out infinite;
+}
+.owl-wing-right {
+  transform-origin: 86px 66px;
+  animation: owlWingRight 2.8s ease-in-out infinite;
+}
+
+/* Speaking beak pulse when audio plays */
+.owl-beak-speaking {
+  transform-origin: 60px 52px;
+  animation: owlBeakSpeak 340ms ease-in-out infinite alternate;
+}
+
+.scene-pop {
+  animation: scenePopIn 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.clue-highlight {
+  background: rgba(255, 200, 61, 0.45);
+  border-bottom: 2px solid #d97706;
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+
+@keyframes owlFloatSway {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(1.5deg);
+  }
+}
+
+@keyframes owlCelebrateHop {
+  0%, 100% {
+    transform: translateY(0px) scale(1) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-9px) scale(1.04) rotate(2deg);
+  }
+}
+
+@keyframes owlNaturalBlink {
+  0%, 44%, 48%, 92%, 96%, 100% {
+    transform: scaleY(1);
+  }
+  46%, 94% {
+    transform: scaleY(0.12);
+  }
+}
+
+@keyframes owlWingLeft {
+  0%, 100% { transform: rotate(14deg); }
+  50% { transform: rotate(20deg); }
+}
+
+@keyframes owlWingRight {
+  0%, 100% { transform: rotate(-14deg); }
+  50% { transform: rotate(-20deg); }
+}
+
+@keyframes owlBeakSpeak {
+  0% { transform: scaleY(1); }
+  100% { transform: scaleY(1.22); }
+}
+
+@keyframes scenePopIn {
+  0% { opacity: 0; transform: translateY(6px) scale(0.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes wavePulse {
+  0%, 100% { height: 8px; opacity: 0.55; }
+  50% { height: 22px; opacity: 1; }
+}
+
+@keyframes gentlePop {
+  0% { transform: scale(0.98); }
+  50% { transform: scale(1.015); }
+  100% { transform: scale(1); }
+}
+
+@keyframes gentleNudge {
+  0%, 100% { transform: translateX(0); }
+  30% { transform: translateX(-4px); }
+  70% { transform: translateX(4px); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Status Chips & Interactive Cards */
+.status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 800;
+}
+.status-chip.is-not-started {
+  background: #f1f5f9;
+  color: #475569;
+}
+.status-chip.is-in-progress {
+  background: var(--color-accent-soft);
+  color: #92400e;
+}
+.status-chip.is-completed {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.visual-choice-card {
+  border-radius: 18px;
+  border: 2px solid var(--color-line);
+  background: #ffffff;
+  padding: 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+.visual-choice-card:hover:not(:disabled) {
+  border-color: var(--color-royal);
+  transform: translateY(-2px);
+}
+.visual-choice-card.is-selected {
+  border-color: var(--color-royal);
+  background: var(--color-lavender-soft);
+  box-shadow: 0 0 0 3px rgba(106, 60, 240, 0.16);
+}
+.visual-choice-card.is-correct {
+  border-color: var(--color-success);
+  background: var(--color-success-bg);
+}
+.visual-choice-card.is-retry {
+  border-color: var(--color-retry);
+  background: var(--color-retry-bg);
+}

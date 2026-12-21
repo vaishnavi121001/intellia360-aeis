@@ -1,0 +1,30 @@
+{
+  "name": "p2-english-reading-comprehension",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Intellia360 AEIS Primary 2 English — Module 1: Reading Comprehension (11 subtopics, 10-stage learning journey)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node scripts/run_tests.js",
+    "check-content": "node scripts/check_content.js",
+    "generate-audio": "node scripts/generate_audio.js"
+  },
+  "dependencies": {
+    "@fontsource/andika": "^5.1.1",
+    "@fontsource/nunito": "^5.1.1",
+    "@fontsource/plus-jakarta-sans": "^5.1.1",
+    "canvas-confetti": "^1.9.3",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.11"
+  }
+}

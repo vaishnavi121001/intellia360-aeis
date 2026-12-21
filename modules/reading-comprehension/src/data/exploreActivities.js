@@ -1,0 +1,98 @@
+export const EXPLORE_TABS = [
+  {
+    id: 'exp-clue-tap',
+    title: '1. Clue Detective Tap',
+    subtopicHint: 'WH Questions, Short Stories & Inferences',
+    instruction: 'Tap the sentence in the passage that proves the answer.',
+    type: 'clue-highlight',
+    passageId: 'p-school-garden',
+    prompts: [
+      {
+        id: 'cl-1',
+        question: 'Tap the sentence that tells WHY plants need morning water.',
+        targetSentenceIdx: 2,
+        hint: 'Look for the joining word "because".',
+        successText: 'Found it! Sentence 3 gives the reason with "because strong afternoon sun dries the soil".',
+      },
+      {
+        id: 'cl-2',
+        question: 'Tap the sentence that shows WHAT time Kavita reaches the eco-garden.',
+        targetSentenceIdx: 0,
+        hint: 'Look for a number and "a.m." in the first line.',
+        successText: 'Spot on! Sentence 1 tells us 7:30 a.m. every Tuesday.',
+      },
+    ],
+  },
+  {
+    id: 'exp-timeline',
+    title: '2. Story Timeline Sorter',
+    subtopicHint: 'Sequence of Events',
+    instruction: 'Put Grandpa’s kaya toast steps in order from First to Finally.',
+    type: 'sequence-order',
+    passageId: 'p-kaya-toast',
+    cards: [
+      { id: 'step-3', text: 'Then, he spread green kaya evenly across the toast.' },
+      { id: 'step-1', text: 'First, Grandpa put two bread slices into the toaster.' },
+      { id: 'step-4', text: 'Finally, he cut the toast into squares and served Lucas.' },
+      { id: 'step-2', text: 'Next, he lifted the golden toast out with tongs.' },
+    ],
+    correctOrderIds: ['step-1', 'step-2', 'step-3', 'step-4'],
+    successText: 'Brilliant ordering! First -> Next -> Then -> Finally makes a clear timeline.',
+  },
+  {
+    id: 'exp-match-clubs',
+    title: '3. Club & Fact Sorter',
+    subtopicHint: 'Matching Descriptions & Main Idea vs Details',
+    instruction: 'Tap a pupil’s interest on the left, then tap the matching school club.',
+    type: 'description-match',
+    passageId: 'p-club-adverts',
+    leftItems: [
+      { id: 'pupil-1', text: 'Amira loves quiet animal stories and painting puppets.' },
+      { id: 'pupil-2', text: 'Daniel enjoys outdoor seeds and spotting butterflies.' },
+      { id: 'pupil-3', text: 'Chloe wants fast skipping games and ball catching.' },
+    ],
+    rightItems: [
+      { id: 'club-b', text: 'Card B — Sunshine Gardeners' },
+      { id: 'club-c', text: 'Card C — Bounce Buddies' },
+      { id: 'club-a', text: 'Card A — Story Sprouts Club' },
+    ],
+    correctPairs: {
+      'pupil-1': 'club-a',
+      'pupil-2': 'club-b',
+      'pupil-3': 'club-c',
+    },
+    successText: 'Every pupil matched the right club using keywords!',
+  },
+  {
+    id: 'exp-inbox-notice',
+    title: '4. Inbox & Notice Inspector',
+    subtopicHint: 'Notices & Emails',
+    instruction: 'Check the Notice Board and pick the right answer for each clue.',
+    type: 'inbox-inspector',
+    passageId: 'p-art-notice',
+    checks: [
+      {
+        id: 'ins-1',
+        question: 'Which rule must pupils obey in Art Room 2?',
+        options: [
+          { id: 'o1', text: 'Do not run inside the Art Room' },
+          { id: 'o2', text: 'Bring three glass jars' },
+          { id: 'o3', text: 'Meet on Friday afternoon' },
+        ],
+        correctOptionId: 'o1',
+        explanation: 'Line 5 clearly says: Please do not run inside the Art Room.',
+      },
+      {
+        id: 'ins-2',
+        question: 'Where is Art Room 2 located?',
+        options: [
+          { id: 'o1', text: 'On the Second Floor, next to the Music Room' },
+          { id: 'o2', text: 'On the Ground Floor near the Canteen' },
+          { id: 'o3', text: 'Inside Bishan Park Pavilion' },
+        ],
+        correctOptionId: 'o1',
+        explanation: 'The Venue line gives the exact place: Second Floor, next to the Music Room.',
+      },
+    ],
+  },
+];

@@ -1,0 +1,45 @@
+/* ==========================================================================
+   Intellia360 Primary 2 English: Listening Skills
+   Matches AEIS Reading Comprehension visual identity & colour tokens
+   ========================================================================== */
+
+:root {
+  /* Core Intellia360 AEIS Palette (Reference Tokens) */
+  --color-ink: #1b1238;
+  --color-muted: #5d5878;
+  --color-deep: #2a0f63;
+  --color-royal: #6a3cf0;
+  --color-royal-dark: #5228d6;
+  --color-primary: #1f5fbf;
+  --color-secondary: #0f766e;
+  --color-secondary-dark: #0b5b55;
+  --color-secondary-soft: #e6f6f4;
+  --color-accent: #ffc83d;
+  --color-accent-soft: #fff4cc;
+  --color-lavender: #c9b8ff;
+  --color-lavender-soft: #ece6ff;
+  --color-mist: #f6f4fc;
+  --color-cream: #fff9ee;
+  --color-surface: #ffffff;
+  --color-line: #e7e3f3;
+  --color-warm-border: #f3e6c8;
+
+  /* Semantic WCAG AA Status Tokens */
+  --color-success: #1b7f3b;
+  --color-success-bg: #ecfdf5;
+  --color-success-border: #86efac;
+  --color-retry: #b45309;
+  --color-retry-bg: #fffbeb;
+  --color-retry-border: #fcd34d;
+
+  /* Elevation & Radii */
+  --shadow-card: 0 1px 2px rgb(27 18 56 / 0.04), 0 12px 32px -12px rgb(42 15 99 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(27 18 56 / 0.05), 0 24px 48px -18px rgb(42 15 99 / 0.2);
+  --radius-card: 24px;
+  --radius-btn: 14px;
+  --transition: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Typography */
+  --font-body: "Andika", system-ui, -apple-system, sans-serif;
+  --font-heading: "Nunito", "Andika", system-ui, -apple-system, sans-serif;
+}

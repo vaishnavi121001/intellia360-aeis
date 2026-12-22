@@ -1,0 +1,37 @@
+.picture-park-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  background-color: #dbeafe;
+}
+
+.picture-park-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.park-hotspot-btn {
+  position: absolute;
+  border-radius: 16px;
+  border: 2.5px dashed rgba(255, 255, 255, 0.75);
+  background-color: rgba(255, 255, 255, 0.06);
+  cursor: pointer;
+  transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.park-hotspot-btn:hover {
+  background-color: rgba(255, 200, 61, 0.22);
+  border-color: #ffc83d;
+  transform: scale(1.03);
+}
+
+.park-hotspot-btn.is-selected {
+  background-color: rgba(31, 95, 191, 0.18);
+  border: 3.5px solid #ffc83d;
+  box-shadow: 0 0 0 4px rgba(31, 95, 191, 0.45), 0 0 18px rgba(255, 200, 61, 0.9);
+  animation: popIn 0.25s ease-out both;
+}

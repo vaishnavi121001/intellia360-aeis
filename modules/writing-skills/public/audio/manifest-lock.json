@@ -1,0 +1,2027 @@
+{
+  "feedback-correct": {
+    "file": "./audio/feedback/feedback_correct.mp3",
+    "hash": "e8ec4eecb79daca3",
+    "bytes": 14671
+  },
+  "feedback-incorrect": {
+    "file": "./audio/feedback/feedback_incorrect.mp3",
+    "hash": "c362d1b8e370de54",
+    "bytes": 9865
+  },
+  "feedback-try-again": {
+    "file": "./audio/feedback/feedback_try_again.mp3",
+    "hash": "78e2c7a9af84782f",
+    "bytes": 19896
+  },
+  "welcome-pip": {
+    "file": "./audio/instructions/welcome_pip.mp3",
+    "hash": "11214c42c54ce682",
+    "bytes": 55213
+  },
+  "section-completed": {
+    "file": "./audio/feedback/section_completed.mp3",
+    "hash": "4fe43cd4069a87e6",
+    "bytes": 23866
+  },
+  "challenge-completed": {
+    "file": "./audio/feedback/challenge_completed.mp3",
+    "hash": "7c2f1225a03c799b",
+    "bytes": 28464
+  },
+  "module-completed": {
+    "file": "./audio/feedback/module_completed.mp3",
+    "hash": "bd386da1f74f7466",
+    "bytes": 20314
+  },
+  "lesson-sentence-construction-narration": {
+    "file": "./audio/stories/w01_narration.mp3",
+    "hash": "14d6527ea554e1d7",
+    "bytes": 166599
+  },
+  "w01-qc1-q": {
+    "file": "./audio/questions/w01_check_01.mp3",
+    "hash": "dfbae207ca43bf27",
+    "bytes": 19060
+  },
+  "w01-qc1-h": {
+    "file": "./audio/hints/w01_check_01_hint.mp3",
+    "hash": "232e45f79fc592ad",
+    "bytes": 32434
+  },
+  "lesson-sentence-construction-summary": {
+    "file": "./audio/stories/w01_summary.mp3",
+    "hash": "75ce97dc303aaa64",
+    "bytes": 106413
+  },
+  "lesson-sentence-construction-examples": {
+    "file": "./audio/answers/w01_examples.mp3",
+    "hash": "cc82b2e4254e1119",
+    "bytes": 57721
+  },
+  "w01-qc2-q": {
+    "file": "./audio/questions/w01_check_02.mp3",
+    "hash": "e02ae62c1bb89380",
+    "bytes": 15716
+  },
+  "w01-qc2-h": {
+    "file": "./audio/hints/w01_check_02_hint.mp3",
+    "hash": "c319eb9defc2d644",
+    "bytes": 20523
+  },
+  "w01-qc1-e": {
+    "file": "./audio/explanations/w01_check_01_explanation.mp3",
+    "hash": "edfd818b11552963",
+    "bytes": 50407
+  },
+  "w01-qc2-e": {
+    "file": "./audio/explanations/w01_check_02_explanation.mp3",
+    "hash": "59b5aebb16dc0728",
+    "bytes": 50407
+  },
+  "w02-qc1-q": {
+    "file": "./audio/questions/w02_check_01.mp3",
+    "hash": "872ffbbe114e1b52",
+    "bytes": 32852
+  },
+  "lesson-completing-sentences-examples": {
+    "file": "./audio/answers/w02_examples.mp3",
+    "hash": "9ff2955c5d7e2b50",
+    "bytes": 63990
+  },
+  "lesson-completing-sentences-narration": {
+    "file": "./audio/stories/w02_narration.mp3",
+    "hash": "543d50a3bda38f76",
+    "bytes": 117280
+  },
+  "lesson-completing-sentences-summary": {
+    "file": "./audio/stories/w02_summary.mp3",
+    "hash": "b0651a9091414ba8",
+    "bytes": 81963
+  },
+  "w02-qc2-h": {
+    "file": "./audio/hints/w02_check_02_hint.mp3",
+    "hash": "330b62245c063376",
+    "bytes": 17597
+  },
+  "w02-qc1-h": {
+    "file": "./audio/hints/w02_check_01_hint.mp3",
+    "hash": "52f91eb1670d4495",
+    "bytes": 18015
+  },
+  "w02-qc1-e": {
+    "file": "./audio/explanations/w02_check_01_explanation.mp3",
+    "hash": "3833918819b6c101",
+    "bytes": 43928
+  },
+  "w02-qc2-q": {
+    "file": "./audio/questions/w02_check_02.mp3",
+    "hash": "6f88bb129b2f1fb3",
+    "bytes": 40376
+  },
+  "w02-qc2-e": {
+    "file": "./audio/explanations/w02_check_02_explanation.mp3",
+    "hash": "d3e4d6bb9c535665",
+    "bytes": 39540
+  },
+  "lesson-describing-pictures-summary": {
+    "file": "./audio/stories/w03_summary.mp3",
+    "hash": "14aad43e0a8f5a97",
+    "bytes": 98263
+  },
+  "lesson-describing-pictures-narration": {
+    "file": "./audio/stories/w03_narration.mp3",
+    "hash": "9aaae1781b437e5f",
+    "bytes": 122714
+  },
+  "lesson-describing-pictures-examples": {
+    "file": "./audio/answers/w03_examples.mp3",
+    "hash": "dfb8e8ca2a984304",
+    "bytes": 75693
+  },
+  "w03-qc1-h": {
+    "file": "./audio/hints/w03_check_01_hint.mp3",
+    "hash": "2113bf19085749d3",
+    "bytes": 26165
+  },
+  "w03-qc2-q": {
+    "file": "./audio/questions/w03_check_02.mp3",
+    "hash": "4dfdf5306d4aaa2a",
+    "bytes": 27210
+  },
+  "w03-qc1-q": {
+    "file": "./audio/questions/w03_check_01.mp3",
+    "hash": "5d85049d043d167d",
+    "bytes": 26583
+  },
+  "w03-qc1-e": {
+    "file": "./audio/explanations/w03_check_01_explanation.mp3",
+    "hash": "b45d4e4ad13ee394",
+    "bytes": 46227
+  },
+  "w03-qc2-h": {
+    "file": "./audio/hints/w03_check_02_hint.mp3",
+    "hash": "ed2ed81d7d152412",
+    "bytes": 20314
+  },
+  "w03-qc2-e": {
+    "file": "./audio/explanations/w03_check_02_explanation.mp3",
+    "hash": "4217f8c076c1dace",
+    "bytes": 32434
+  },
+  "lesson-writing-short-paragraphs-narration": {
+    "file": "./audio/stories/w04_narration.mp3",
+    "hash": "d84a5908d27a2ce5",
+    "bytes": 143194
+  },
+  "lesson-writing-short-paragraphs-examples": {
+    "file": "./audio/answers/w04_examples.mp3",
+    "hash": "13f3fdbd2b68503c",
+    "bytes": 90740
+  },
+  "w04-qc1-h": {
+    "file": "./audio/hints/w04_check_01_hint.mp3",
+    "hash": "a92eb8d40e21d7aa",
+    "bytes": 25538
+  },
+  "w04-qc1-e": {
+    "file": "./audio/explanations/w04_check_01_explanation.mp3",
+    "hash": "207eb38c539e3705",
+    "bytes": 30345
+  },
+  "w04-qc1-q": {
+    "file": "./audio/questions/w04_check_01.mp3",
+    "hash": "d3e8873699058a01",
+    "bytes": 39122
+  },
+  "lesson-writing-short-paragraphs-summary": {
+    "file": "./audio/stories/w04_summary.mp3",
+    "hash": "fcc637c86a97657f",
+    "bytes": 99099
+  },
+  "w04-qc2-h": {
+    "file": "./audio/hints/w04_check_02_hint.mp3",
+    "hash": "8b4d90e414175c0f",
+    "bytes": 20523
+  },
+  "w04-qc2-q": {
+    "file": "./audio/questions/w04_check_02.mp3",
+    "hash": "982d9bdaf46462e4",
+    "bytes": 30972
+  },
+  "w04-qc2-e": {
+    "file": "./audio/explanations/w04_check_02_explanation.mp3",
+    "hash": "50db7dcd2651da3e",
+    "bytes": 32852
+  },
+  "lesson-writing-informal-emails-narration": {
+    "file": "./audio/stories/w05_narration.mp3",
+    "hash": "03709ec5d95da741",
+    "bytes": 123549
+  },
+  "w05-qc1-h": {
+    "file": "./audio/hints/w05_check_01_hint.mp3",
+    "hash": "0068ef7a9a4eaa8d",
+    "bytes": 23866
+  },
+  "w05-qc1-q": {
+    "file": "./audio/questions/w05_check_01.mp3",
+    "hash": "55c7d01a3fd8c2e0",
+    "bytes": 37241
+  },
+  "lesson-writing-informal-emails-summary": {
+    "file": "./audio/stories/w05_summary.mp3",
+    "hash": "f9215b786dbd8c36",
+    "bytes": 90740
+  },
+  "lesson-writing-informal-emails-examples": {
+    "file": "./audio/answers/w05_examples.mp3",
+    "hash": "7a638c33f6365777",
+    "bytes": 91576
+  },
+  "w05-qc2-q": {
+    "file": "./audio/questions/w05_check_02.mp3",
+    "hash": "0a39f3133b867286",
+    "bytes": 26165
+  },
+  "w05-qc2-h": {
+    "file": "./audio/hints/w05_check_02_hint.mp3",
+    "hash": "b3ec917dc0832a2b",
+    "bytes": 26165
+  },
+  "w05-qc1-e": {
+    "file": "./audio/explanations/w05_check_01_explanation.mp3",
+    "hash": "33b02c177ed7a8e1",
+    "bytes": 38495
+  },
+  "w05-qc2-e": {
+    "file": "./audio/explanations/w05_check_02_explanation.mp3",
+    "hash": "8e5c9870bb60b090",
+    "bytes": 30345
+  },
+  "w06-qc1-q": {
+    "file": "./audio/questions/w06_check_01.mp3",
+    "hash": "e5ea65be7bab22c2",
+    "bytes": 22403
+  },
+  "lesson-writing-messages-notes-summary": {
+    "file": "./audio/stories/w06_summary.mp3",
+    "hash": "7b413881c7fd79ea",
+    "bytes": 81963
+  },
+  "lesson-writing-messages-notes-examples": {
+    "file": "./audio/answers/w06_examples.mp3",
+    "hash": "bf2dc27fe0d587d6",
+    "bytes": 79246
+  },
+  "lesson-writing-messages-notes-narration": {
+    "file": "./audio/stories/w06_narration.mp3",
+    "hash": "9e920b5632852f5b",
+    "bytes": 145910
+  },
+  "w06-qc1-h": {
+    "file": "./audio/hints/w06_check_01_hint.mp3",
+    "hash": "1fad74dd5ca902e2",
+    "bytes": 22403
+  },
+  "w06-qc1-e": {
+    "file": "./audio/explanations/w06_check_01_explanation.mp3",
+    "hash": "4cbec84188e3aece",
+    "bytes": 30345
+  },
+  "w06-qc2-h": {
+    "file": "./audio/hints/w06_check_02_hint.mp3",
+    "hash": "f317cf5aa65a59f9",
+    "bytes": 32434
+  },
+  "w06-qc2-q": {
+    "file": "./audio/questions/w06_check_02.mp3",
+    "hash": "40c90d324e326acc",
+    "bytes": 37659
+  },
+  "w06-qc2-e": {
+    "file": "./audio/explanations/w06_check_02_explanation.mp3",
+    "hash": "9014bbd9ace704dd",
+    "bytes": 27628
+  },
+  "lesson-describing-people-places-examples": {
+    "file": "./audio/answers/w07_examples.mp3",
+    "hash": "a7fc9a84ff1f988d",
+    "bytes": 85306
+  },
+  "lesson-describing-people-places-summary": {
+    "file": "./audio/stories/w07_summary.mp3",
+    "hash": "8f9bcbdef4c52fe6",
+    "bytes": 100771
+  },
+  "lesson-describing-people-places-narration": {
+    "file": "./audio/stories/w07_narration.mp3",
+    "hash": "0574fb4b8da4cbec",
+    "bytes": 149254
+  },
+  "w07-qc1-h": {
+    "file": "./audio/hints/w07_check_01_hint.mp3",
+    "hash": "1b189010d3e0d55c",
+    "bytes": 24702
+  },
+  "w07-qc1-q": {
+    "file": "./audio/questions/w07_check_01.mp3",
+    "hash": "577f693d58b65246",
+    "bytes": 23239
+  },
+  "w07-qc2-q": {
+    "file": "./audio/questions/w07_check_02.mp3",
+    "hash": "bf811ef3d505e57f",
+    "bytes": 29091
+  },
+  "w07-qc1-e": {
+    "file": "./audio/explanations/w07_check_01_explanation.mp3",
+    "hash": "99e768ea05052594",
+    "bytes": 37032
+  },
+  "w07-qc2-e": {
+    "file": "./audio/explanations/w07_check_02_explanation.mp3",
+    "hash": "da4d7585ec98092e",
+    "bytes": 23866
+  },
+  "w07-qc2-h": {
+    "file": "./audio/hints/w07_check_02_hint.mp3",
+    "hash": "3943988cefacae52",
+    "bytes": 23239
+  },
+  "lesson-daily-routines-examples": {
+    "file": "./audio/answers/w08_examples.mp3",
+    "hash": "4168fb50e806f49a",
+    "bytes": 70051
+  },
+  "lesson-daily-routines-narration": {
+    "file": "./audio/stories/w08_narration.mp3",
+    "hash": "99658058ff3e825c",
+    "bytes": 149881
+  },
+  "w08-qc1-q": {
+    "file": "./audio/questions/w08_check_01.mp3",
+    "hash": "88dab41847e6c584",
+    "bytes": 28882
+  },
+  "w08-qc1-e": {
+    "file": "./audio/explanations/w08_check_01_explanation.mp3",
+    "hash": "db7b1084ab717957",
+    "bytes": 41420
+  },
+  "w08-qc1-h": {
+    "file": "./audio/hints/w08_check_01_hint.mp3",
+    "hash": "98357fc14089df0d",
+    "bytes": 39540
+  },
+  "lesson-daily-routines-summary": {
+    "file": "./audio/stories/w08_summary.mp3",
+    "hash": "796420032513236b",
+    "bytes": 103905
+  },
+  "w08-qc2-q": {
+    "file": "./audio/questions/w08_check_02.mp3",
+    "hash": "40a263f41c9dbd72",
+    "bytes": 27001
+  },
+  "w08-qc2-e": {
+    "file": "./audio/explanations/w08_check_02_explanation.mp3",
+    "hash": "b5821d52bf232ca0",
+    "bytes": 23866
+  },
+  "w08-qc2-h": {
+    "file": "./audio/hints/w08_check_02_hint.mp3",
+    "hash": "92fe00817ba89f2b",
+    "bytes": 23239
+  },
+  "lesson-personal-experiences-narration": {
+    "file": "./audio/stories/w09_narration.mp3",
+    "hash": "626bd4a07fec27f7",
+    "bytes": 149881
+  },
+  "w09-qc1-h": {
+    "file": "./audio/hints/w09_check_01_hint.mp3",
+    "hash": "894eaf0d7fddd90e",
+    "bytes": 19478
+  },
+  "w09-qc1-q": {
+    "file": "./audio/questions/w09_check_01.mp3",
+    "hash": "a5bc1ccffe62b75f",
+    "bytes": 22821
+  },
+  "lesson-personal-experiences-examples": {
+    "file": "./audio/answers/w09_examples.mp3",
+    "hash": "71c274b7d4c5bcfb",
+    "bytes": 70678
+  },
+  "lesson-personal-experiences-summary": {
+    "file": "./audio/stories/w09_summary.mp3",
+    "hash": "1dfed1dbaf3dc0ab",
+    "bytes": 95755
+  },
+  "w09-qc1-e": {
+    "file": "./audio/explanations/w09_check_01_explanation.mp3",
+    "hash": "7ee4c53bc67c6920",
+    "bytes": 24284
+  },
+  "w09-qc2-e": {
+    "file": "./audio/explanations/w09_check_02_explanation.mp3",
+    "hash": "76ca4ec691cc0131",
+    "bytes": 25538
+  },
+  "w09-qc2-q": {
+    "file": "./audio/questions/w09_check_02.mp3",
+    "hash": "0aff29733f3691d4",
+    "bytes": 19478
+  },
+  "w09-qc2-h": {
+    "file": "./audio/hints/w09_check_02_hint.mp3",
+    "hash": "b1561b4fc2ca0cf6",
+    "bytes": 33688
+  },
+  "w10-qc1-q": {
+    "file": "./audio/questions/w10_check_01.mp3",
+    "hash": "57b251a2e221020e",
+    "bytes": 32434
+  },
+  "lesson-picture-stories-examples": {
+    "file": "./audio/answers/w10_examples.mp3",
+    "hash": "6e285f8be8b1862f",
+    "bytes": 95755
+  },
+  "lesson-picture-stories-summary": {
+    "file": "./audio/stories/w10_summary.mp3",
+    "hash": "ddd312077dd2da39",
+    "bytes": 104532
+  },
+  "lesson-picture-stories-narration": {
+    "file": "./audio/stories/w10_narration.mp3",
+    "hash": "c0878d80bf1a8f28",
+    "bytes": 122087
+  },
+  "w10-qc2-q": {
+    "file": "./audio/questions/w10_check_02.mp3",
+    "hash": "8563598a10f70abb",
+    "bytes": 16134
+  },
+  "w10-qc1-e": {
+    "file": "./audio/explanations/w10_check_01_explanation.mp3",
+    "hash": "a7654da809d38a9a",
+    "bytes": 28046
+  },
+  "w10-qc1-h": {
+    "file": "./audio/hints/w10_check_01_hint.mp3",
+    "hash": "5a5381cad5a2de89",
+    "bytes": 29091
+  },
+  "w10-qc2-h": {
+    "file": "./audio/hints/w10_check_02_hint.mp3",
+    "hash": "13510779795fcbad",
+    "bytes": 26583
+  },
+  "w10-qc2-e": {
+    "file": "./audio/explanations/w10_check_02_explanation.mp3",
+    "hash": "43f7d3c8909e61f8",
+    "bytes": 39958
+  },
+  "lesson-spelling-punctuation-examples": {
+    "file": "./audio/answers/w11_examples.mp3",
+    "hash": "f84630c6e5f8d4b5",
+    "bytes": 56676
+  },
+  "lesson-spelling-punctuation-narration": {
+    "file": "./audio/stories/w11_narration.mp3",
+    "hash": "4925db30f3343072",
+    "bytes": 136088
+  },
+  "lesson-spelling-punctuation-summary": {
+    "file": "./audio/stories/w11_summary.mp3",
+    "hash": "19a38ad1378c477b",
+    "bytes": 131282
+  },
+  "w11-qc2-q": {
+    "file": "./audio/questions/w11_check_02.mp3",
+    "hash": "fc37eb279972635a",
+    "bytes": 12163
+  },
+  "w11-qc1-h": {
+    "file": "./audio/hints/w11_check_01_hint.mp3",
+    "hash": "44be3354f74c94ff",
+    "bytes": 26583
+  },
+  "w11-qc1-q": {
+    "file": "./audio/questions/w11_check_01.mp3",
+    "hash": "8a235295e31b145e",
+    "bytes": 27628
+  },
+  "w11-qc1-e": {
+    "file": "./audio/explanations/w11_check_01_explanation.mp3",
+    "hash": "8c8c7bb168ef45ef",
+    "bytes": 58139
+  },
+  "w11-qc2-e": {
+    "file": "./audio/explanations/w11_check_02_explanation.mp3",
+    "hash": "3805bce37571d220",
+    "bytes": 22403
+  },
+  "w11-qc2-h": {
+    "file": "./audio/hints/w11_check_02_hint.mp3",
+    "hash": "635be05d73701c9b",
+    "bytes": 20314
+  },
+  "lesson-vocabulary-connectors-examples": {
+    "file": "./audio/answers/w12_examples.mp3",
+    "hash": "eb841b80c11d2015",
+    "bytes": 76320
+  },
+  "lesson-vocabulary-connectors-narration": {
+    "file": "./audio/stories/w12_narration.mp3",
+    "hash": "2c85c4e05837dc0a",
+    "bytes": 163256
+  },
+  "w12-qc1-e": {
+    "file": "./audio/explanations/w12_check_01_explanation.mp3",
+    "hash": "d473f70033fd88d8",
+    "bytes": 26583
+  },
+  "w12-qc1-q": {
+    "file": "./audio/questions/w12_check_01.mp3",
+    "hash": "4e933e4b6246148b",
+    "bytes": 38495
+  },
+  "w12-qc1-h": {
+    "file": "./audio/hints/w12_check_01_hint.mp3",
+    "hash": "ad230b6e25df0dd0",
+    "bytes": 26583
+  },
+  "lesson-vocabulary-connectors-summary": {
+    "file": "./audio/stories/w12_summary.mp3",
+    "hash": "135a759597a16dc0",
+    "bytes": 117907
+  },
+  "w12-qc2-h": {
+    "file": "./audio/hints/w12_check_02_hint.mp3",
+    "hash": "a7be8bbafd1319be",
+    "bytes": 21776
+  },
+  "w12-qc2-e": {
+    "file": "./audio/explanations/w12_check_02_explanation.mp3",
+    "hash": "3b0d05b7172927aa",
+    "bytes": 24702
+  },
+  "w12-qc2-q": {
+    "file": "./audio/questions/w12_check_02.mp3",
+    "hash": "8b063e14ab7e2bec",
+    "bytes": 39122
+  },
+  "world-w-p01-intro": {
+    "file": "./audio/instructions/practice_01_intro.mp3",
+    "hash": "6e8fdc28f1637e4e",
+    "bytes": 41003
+  },
+  "w01-q1-q": {
+    "file": "./audio/questions/practice_01_q01.mp3",
+    "hash": "dfbae207ca43bf27",
+    "bytes": 18433
+  },
+  "w01-q2-q": {
+    "file": "./audio/questions/practice_01_q02.mp3",
+    "hash": "0516b23e60f699dd",
+    "bytes": 22403
+  },
+  "w01-q1-h": {
+    "file": "./audio/hints/practice_01_q01_hint.mp3",
+    "hash": "232e45f79fc592ad",
+    "bytes": 30345
+  },
+  "w01-q1-e": {
+    "file": "./audio/explanations/practice_01_q01_explanation.mp3",
+    "hash": "cc695e397c249c29",
+    "bytes": 47690
+  },
+  "w01-q2-h": {
+    "file": "./audio/hints/practice_01_q02_hint.mp3",
+    "hash": "e618924196862cb1",
+    "bytes": 18433
+  },
+  "w01-q3-h": {
+    "file": "./audio/hints/practice_01_q03_hint.mp3",
+    "hash": "38c126acba3ceaba",
+    "bytes": 22821
+  },
+  "w01-q3-q": {
+    "file": "./audio/questions/practice_01_q03.mp3",
+    "hash": "9d5b9b01ce5b7d12",
+    "bytes": 43301
+  },
+  "w01-q2-e": {
+    "file": "./audio/explanations/practice_01_q02_explanation.mp3",
+    "hash": "fcf602fb0522aa24",
+    "bytes": 54377
+  },
+  "w01-q4-h": {
+    "file": "./audio/hints/practice_01_q04_hint.mp3",
+    "hash": "3d1e6845dbfb17c6",
+    "bytes": 17597
+  },
+  "w01-q4-e": {
+    "file": "./audio/explanations/practice_01_q04_explanation.mp3",
+    "hash": "488fc6638e8ee82c",
+    "bytes": 22403
+  },
+  "w01-q3-e": {
+    "file": "./audio/explanations/practice_01_q03_explanation.mp3",
+    "hash": "32de6a9b40e1d8d3",
+    "bytes": 25747
+  },
+  "w01-q4-q": {
+    "file": "./audio/questions/practice_01_q04.mp3",
+    "hash": "ca59b3417adba860",
+    "bytes": 34315
+  },
+  "w01-q5-h": {
+    "file": "./audio/hints/practice_01_q05_hint.mp3",
+    "hash": "760e8b71462f2176",
+    "bytes": 24284
+  },
+  "w01-q5-q": {
+    "file": "./audio/questions/practice_01_q05.mp3",
+    "hash": "d3639ddc2d930e69",
+    "bytes": 23239
+  },
+  "w01-q5-e": {
+    "file": "./audio/explanations/practice_01_q05_explanation.mp3",
+    "hash": "9f1f70bfe238c818",
+    "bytes": 41838
+  },
+  "world-w-p02-intro": {
+    "file": "./audio/instructions/practice_02_intro.mp3",
+    "hash": "07b8ed5895a50574",
+    "bytes": 39540
+  },
+  "w02-q1-q": {
+    "file": "./audio/questions/practice_02_q01.mp3",
+    "hash": "c3f6170121a4e089",
+    "bytes": 22821
+  },
+  "w02-q1-h": {
+    "file": "./audio/hints/practice_02_q01_hint.mp3",
+    "hash": "1ee760426f72b55a",
+    "bytes": 20940
+  },
+  "w02-q1-e": {
+    "file": "./audio/explanations/practice_02_q01_explanation.mp3",
+    "hash": "f691a2667ee5fbde",
+    "bytes": 27210
+  },
+  "w02-q2-q": {
+    "file": "./audio/questions/practice_02_q02.mp3",
+    "hash": "7e11964e0b80bf46",
+    "bytes": 28046
+  },
+  "w02-q2-e": {
+    "file": "./audio/explanations/practice_02_q02_explanation.mp3",
+    "hash": "f53c76e53feaf21e",
+    "bytes": 20314
+  },
+  "w02-q3-h": {
+    "file": "./audio/hints/practice_02_q03_hint.mp3",
+    "hash": "bf78c3905aff3474",
+    "bytes": 17597
+  },
+  "w02-q3-q": {
+    "file": "./audio/questions/practice_02_q03.mp3",
+    "hash": "92f29ddb500b57fe",
+    "bytes": 20940
+  },
+  "w02-q2-h": {
+    "file": "./audio/hints/practice_02_q02_hint.mp3",
+    "hash": "d779181e184988d1",
+    "bytes": 14671
+  },
+  "w02-q4-h": {
+    "file": "./audio/hints/practice_02_q04_hint.mp3",
+    "hash": "55d1c12271fcfdfc",
+    "bytes": 20523
+  },
+  "w02-q3-e": {
+    "file": "./audio/explanations/practice_02_q03_explanation.mp3",
+    "hash": "c7516e6217b7735d",
+    "bytes": 26165
+  },
+  "w02-q4-q": {
+    "file": "./audio/questions/practice_02_q04.mp3",
+    "hash": "6665de12a7a49afa",
+    "bytes": 24702
+  },
+  "w02-q4-e": {
+    "file": "./audio/explanations/practice_02_q04_explanation.mp3",
+    "hash": "4fc7745dbf7aa24a",
+    "bytes": 28464
+  },
+  "w02-q5-q": {
+    "file": "./audio/questions/practice_02_q05.mp3",
+    "hash": "c7219b915a1cf2e8",
+    "bytes": 19896
+  },
+  "w02-q5-e": {
+    "file": "./audio/explanations/practice_02_q05_explanation.mp3",
+    "hash": "8a0e8bce06389fa9",
+    "bytes": 26165
+  },
+  "world-w-p03-intro": {
+    "file": "./audio/instructions/practice_03_intro.mp3",
+    "hash": "44699d68154158cf",
+    "bytes": 39540
+  },
+  "w02-q5-h": {
+    "file": "./audio/hints/practice_02_q05_hint.mp3",
+    "hash": "f055da1483585ee9",
+    "bytes": 38077
+  },
+  "w03-q1-h": {
+    "file": "./audio/hints/practice_03_q01_hint.mp3",
+    "hash": "636342a512bbea64",
+    "bytes": 25747
+  },
+  "w03-q1-q": {
+    "file": "./audio/questions/practice_03_q01.mp3",
+    "hash": "5d85049d043d167d",
+    "bytes": 27001
+  },
+  "w03-q2-q": {
+    "file": "./audio/questions/practice_03_q02.mp3",
+    "hash": "29a713460f12ed67",
+    "bytes": 26165
+  },
+  "w03-q1-e": {
+    "file": "./audio/explanations/practice_03_q01_explanation.mp3",
+    "hash": "330fd3980925ca80",
+    "bytes": 34733
+  },
+  "w03-q2-h": {
+    "file": "./audio/hints/practice_03_q02_hint.mp3",
+    "hash": "1419a6bbd04e4f0a",
+    "bytes": 12372
+  },
+  "w03-q3-q": {
+    "file": "./audio/questions/practice_03_q03.mp3",
+    "hash": "ba4441aae1549bf4",
+    "bytes": 37032
+  },
+  "w03-q2-e": {
+    "file": "./audio/explanations/practice_03_q02_explanation.mp3",
+    "hash": "4d585322fc326af3",
+    "bytes": 31807
+  },
+  "w03-q3-h": {
+    "file": "./audio/hints/practice_03_q03_hint.mp3",
+    "hash": "5dbc8305f7e6c265",
+    "bytes": 21776
+  },
+  "w03-q4-q": {
+    "file": "./audio/questions/practice_03_q04.mp3",
+    "hash": "f51162bd2348fbd5",
+    "bytes": 26583
+  },
+  "w03-q4-h": {
+    "file": "./audio/hints/practice_03_q04_hint.mp3",
+    "hash": "8017190b8bc0d5ef",
+    "bytes": 22194
+  },
+  "w03-q4-e": {
+    "file": "./audio/explanations/practice_03_q04_explanation.mp3",
+    "hash": "87481ed3db6d1e3d",
+    "bytes": 34733
+  },
+  "w03-q3-e": {
+    "file": "./audio/explanations/practice_03_q03_explanation.mp3",
+    "hash": "251381fdc6c96f6c",
+    "bytes": 44346
+  },
+  "w03-q5-h": {
+    "file": "./audio/hints/practice_03_q05_hint.mp3",
+    "hash": "92ec98e5b38b9ab3",
+    "bytes": 28464
+  },
+  "w03-q5-q": {
+    "file": "./audio/questions/practice_03_q05.mp3",
+    "hash": "fb9c17cb3d6fd5ca",
+    "bytes": 28046
+  },
+  "world-w-p04-intro": {
+    "file": "./audio/instructions/practice_04_intro.mp3",
+    "hash": "8c0a09c57c84f000",
+    "bytes": 39540
+  },
+  "w03-q5-e": {
+    "file": "./audio/explanations/practice_03_q05_explanation.mp3",
+    "hash": "c1fad787cc1db983",
+    "bytes": 41003
+  },
+  "w04-q1-h": {
+    "file": "./audio/hints/practice_04_q01_hint.mp3",
+    "hash": "6783bb361388df0f",
+    "bytes": 21776
+  },
+  "w04-q1-q": {
+    "file": "./audio/questions/practice_04_q01.mp3",
+    "hash": "d6096dc4264ade4c",
+    "bytes": 29927
+  },
+  "w04-q1-e": {
+    "file": "./audio/explanations/practice_04_q01_explanation.mp3",
+    "hash": "ca3e0a92c80b250a",
+    "bytes": 36614
+  },
+  "w04-q2-q": {
+    "file": "./audio/questions/practice_04_q02.mp3",
+    "hash": "9995ff1f2ad0d4e1",
+    "bytes": 33688
+  },
+  "w04-q3-h": {
+    "file": "./audio/hints/practice_04_q03_hint.mp3",
+    "hash": "8b4d90e414175c0f",
+    "bytes": 21776
+  },
+  "w04-q2-h": {
+    "file": "./audio/hints/practice_04_q02_hint.mp3",
+    "hash": "146c4ae109123d13",
+    "bytes": 22403
+  },
+  "w04-q3-q": {
+    "file": "./audio/questions/practice_04_q03.mp3",
+    "hash": "212b180145911147",
+    "bytes": 31807
+  },
+  "w04-q2-e": {
+    "file": "./audio/explanations/practice_04_q02_explanation.mp3",
+    "hash": "2c27a1735f62e2c2",
+    "bytes": 39122
+  },
+  "w04-q4-h": {
+    "file": "./audio/hints/practice_04_q04_hint.mp3",
+    "hash": "c5f4486dc0c8dcb4",
+    "bytes": 30972
+  },
+  "w04-q4-e": {
+    "file": "./audio/explanations/practice_04_q04_explanation.mp3",
+    "hash": "c8b2dd3f061debdb",
+    "bytes": 28882
+  },
+  "w04-q3-e": {
+    "file": "./audio/explanations/practice_04_q03_explanation.mp3",
+    "hash": "954ad150cb0cc21a",
+    "bytes": 24702
+  },
+  "w04-q4-q": {
+    "file": "./audio/questions/practice_04_q04.mp3",
+    "hash": "6c19c1697a55a0e5",
+    "bytes": 41420
+  },
+  "w04-q5-q": {
+    "file": "./audio/questions/practice_04_q05.mp3",
+    "hash": "b9b13ed0b9c14297",
+    "bytes": 23866
+  },
+  "w04-q5-h": {
+    "file": "./audio/hints/practice_04_q05_hint.mp3",
+    "hash": "39b2610a2ff933cd",
+    "bytes": 27001
+  },
+  "w04-q5-e": {
+    "file": "./audio/explanations/practice_04_q05_explanation.mp3",
+    "hash": "7eae7abc962dd8cb",
+    "bytes": 43719
+  },
+  "world-w-p05-intro": {
+    "file": "./audio/instructions/practice_05_intro.mp3",
+    "hash": "0cb2b0b0840852d7",
+    "bytes": 43719
+  },
+  "w05-q2-q": {
+    "file": "./audio/questions/practice_05_q02.mp3",
+    "hash": "75e7630144d5dafb",
+    "bytes": 19896
+  },
+  "w05-q1-q": {
+    "file": "./audio/questions/practice_05_q01.mp3",
+    "hash": "89d86e44ed45d485",
+    "bytes": 22821
+  },
+  "w05-q1-h": {
+    "file": "./audio/hints/practice_05_q01_hint.mp3",
+    "hash": "25c26fba50bdccf4",
+    "bytes": 25747
+  },
+  "w05-q1-e": {
+    "file": "./audio/explanations/practice_05_q01_explanation.mp3",
+    "hash": "ed49ab9cbb8423a6",
+    "bytes": 34315
+  },
+  "w05-q3-h": {
+    "file": "./audio/hints/practice_05_q03_hint.mp3",
+    "hash": "b4b601e72c7d78fa",
+    "bytes": 19060
+  },
+  "w05-q2-h": {
+    "file": "./audio/hints/practice_05_q02_hint.mp3",
+    "hash": "c1a13994cdbb570a",
+    "bytes": 22821
+  },
+  "w05-q2-e": {
+    "file": "./audio/explanations/practice_05_q02_explanation.mp3",
+    "hash": "52f3377867c73178",
+    "bytes": 30554
+  },
+  "w05-q3-q": {
+    "file": "./audio/questions/practice_05_q03.mp3",
+    "hash": "5e0c4b0c8124b469",
+    "bytes": 23239
+  },
+  "w05-q4-q": {
+    "file": "./audio/questions/practice_05_q04.mp3",
+    "hash": "d4bfb86e5313fa64",
+    "bytes": 25538
+  },
+  "w05-q4-e": {
+    "file": "./audio/explanations/practice_05_q04_explanation.mp3",
+    "hash": "8b393ec845953e2a",
+    "bytes": 25538
+  },
+  "w05-q3-e": {
+    "file": "./audio/explanations/practice_05_q03_explanation.mp3",
+    "hash": "23d40d534869f39d",
+    "bytes": 32434
+  },
+  "w05-q4-h": {
+    "file": "./audio/hints/practice_05_q04_hint.mp3",
+    "hash": "66d4e51172bdfdff",
+    "bytes": 24284
+  },
+  "w05-q5-h": {
+    "file": "./audio/hints/practice_05_q05_hint.mp3",
+    "hash": "386af67d3e53ace7",
+    "bytes": 34315
+  },
+  "w05-q5-e": {
+    "file": "./audio/explanations/practice_05_q05_explanation.mp3",
+    "hash": "f50c3c3365eb0744",
+    "bytes": 32852
+  },
+  "w05-q5-q": {
+    "file": "./audio/questions/practice_05_q05.mp3",
+    "hash": "9bb175ce89eb0193",
+    "bytes": 26165
+  },
+  "world-w-p06-intro": {
+    "file": "./audio/instructions/practice_06_intro.mp3",
+    "hash": "6ec204d30f1f9bac",
+    "bytes": 41838
+  },
+  "w06-q2-q": {
+    "file": "./audio/questions/practice_06_q02.mp3",
+    "hash": "94b5cfbe5b919827",
+    "bytes": 20314
+  },
+  "w06-q1-h": {
+    "file": "./audio/hints/practice_06_q01_hint.mp3",
+    "hash": "520d61114645b36b",
+    "bytes": 20523
+  },
+  "w06-q1-e": {
+    "file": "./audio/explanations/practice_06_q01_explanation.mp3",
+    "hash": "79d508123efd3d5d",
+    "bytes": 25120
+  },
+  "w06-q1-q": {
+    "file": "./audio/questions/practice_06_q01.mp3",
+    "hash": "7096d542df98b1f6",
+    "bytes": 25120
+  },
+  "w06-q2-h": {
+    "file": "./audio/hints/practice_06_q02_hint.mp3",
+    "hash": "36efbf3c3ed6ec03",
+    "bytes": 14253
+  },
+  "w06-q3-q": {
+    "file": "./audio/questions/practice_06_q03.mp3",
+    "hash": "2fdc8c47ecde2378",
+    "bytes": 19060
+  },
+  "w06-q3-h": {
+    "file": "./audio/hints/practice_06_q03_hint.mp3",
+    "hash": "ea0444b79dbd02bf",
+    "bytes": 28046
+  },
+  "w06-q2-e": {
+    "file": "./audio/explanations/practice_06_q02_explanation.mp3",
+    "hash": "6c1e728c157864d6",
+    "bytes": 27210
+  },
+  "w06-q4-h": {
+    "file": "./audio/hints/practice_06_q04_hint.mp3",
+    "hash": "713cb5ea6ad2376f",
+    "bytes": 19060
+  },
+  "w06-q4-e": {
+    "file": "./audio/explanations/practice_06_q04_explanation.mp3",
+    "hash": "af54bddcaffb1e25",
+    "bytes": 28046
+  },
+  "w06-q4-q": {
+    "file": "./audio/questions/practice_06_q04.mp3",
+    "hash": "bee5acb6a0b58569",
+    "bytes": 42883
+  },
+  "w06-q3-e": {
+    "file": "./audio/explanations/practice_06_q03_explanation.mp3",
+    "hash": "4692f0611e061c3f",
+    "bytes": 32852
+  },
+  "w06-q5-e": {
+    "file": "./audio/explanations/practice_06_q05_explanation.mp3",
+    "hash": "d520fb9723b8057e",
+    "bytes": 28882
+  },
+  "w06-q5-h": {
+    "file": "./audio/hints/practice_06_q05_hint.mp3",
+    "hash": "e06eb1c40ee841cd",
+    "bytes": 22194
+  },
+  "w06-q5-q": {
+    "file": "./audio/questions/practice_06_q05.mp3",
+    "hash": "875acfbbcef87db7",
+    "bytes": 38495
+  },
+  "world-w-p07-intro": {
+    "file": "./audio/instructions/practice_07_intro.mp3",
+    "hash": "613a8f12decf4de5",
+    "bytes": 42883
+  },
+  "w07-q1-h": {
+    "file": "./audio/hints/practice_07_q01_hint.mp3",
+    "hash": "963a34638b6c7d81",
+    "bytes": 15089
+  },
+  "w07-q2-q": {
+    "file": "./audio/questions/practice_07_q02.mp3",
+    "hash": "a8d38f665172f41a",
+    "bytes": 28046
+  },
+  "w07-q1-q": {
+    "file": "./audio/questions/practice_07_q01.mp3",
+    "hash": "53a15ccf40807f91",
+    "bytes": 24702
+  },
+  "w07-q1-e": {
+    "file": "./audio/explanations/practice_07_q01_explanation.mp3",
+    "hash": "39939f5f51817d41",
+    "bytes": 26165
+  },
+  "w07-q3-h": {
+    "file": "./audio/hints/practice_07_q03_hint.mp3",
+    "hash": "f45d62a412568974",
+    "bytes": 23866
+  },
+  "w07-q2-h": {
+    "file": "./audio/hints/practice_07_q02_hint.mp3",
+    "hash": "688b512f7953ce5e",
+    "bytes": 18015
+  },
+  "w07-q3-q": {
+    "file": "./audio/questions/practice_07_q03.mp3",
+    "hash": "48a3fcb63f476166",
+    "bytes": 32434
+  },
+  "w07-q2-e": {
+    "file": "./audio/explanations/practice_07_q02_explanation.mp3",
+    "hash": "383bc4fbebcde15c",
+    "bytes": 32225
+  },
+  "w07-q4-h": {
+    "file": "./audio/hints/practice_07_q04_hint.mp3",
+    "hash": "0023617704ea90a7",
+    "bytes": 18015
+  },
+  "w07-q4-q": {
+    "file": "./audio/questions/practice_07_q04.mp3",
+    "hash": "a683c083f6e9471e",
+    "bytes": 23239
+  },
+  "w07-q4-e": {
+    "file": "./audio/explanations/practice_07_q04_explanation.mp3",
+    "hash": "321f8e9fd032957d",
+    "bytes": 25538
+  },
+  "w07-q3-e": {
+    "file": "./audio/explanations/practice_07_q03_explanation.mp3",
+    "hash": "81756aea476d5566",
+    "bytes": 33897
+  },
+  "w07-q5-q": {
+    "file": "./audio/questions/practice_07_q05.mp3",
+    "hash": "ba73756bcfcf9910",
+    "bytes": 27210
+  },
+  "world-w-p08-intro": {
+    "file": "./audio/instructions/practice_08_intro.mp3",
+    "hash": "8865646b139f206a",
+    "bytes": 43719
+  },
+  "w07-q5-h": {
+    "file": "./audio/hints/practice_07_q05_hint.mp3",
+    "hash": "15d0cfd27de32597",
+    "bytes": 32225
+  },
+  "w07-q5-e": {
+    "file": "./audio/explanations/practice_07_q05_explanation.mp3",
+    "hash": "8726997ff1fa9bd5",
+    "bytes": 37659
+  },
+  "w08-q1-h": {
+    "file": "./audio/hints/practice_08_q01_hint.mp3",
+    "hash": "ab1e610cfa78f523",
+    "bytes": 18851
+  },
+  "w08-q1-e": {
+    "file": "./audio/explanations/practice_08_q01_explanation.mp3",
+    "hash": "3df06423a22d9523",
+    "bytes": 22194
+  },
+  "w08-q2-q": {
+    "file": "./audio/questions/practice_08_q02.mp3",
+    "hash": "95c60d9d7203dec5",
+    "bytes": 22403
+  },
+  "w08-q1-q": {
+    "file": "./audio/questions/practice_08_q01.mp3",
+    "hash": "3e31e2af9f40ef2a",
+    "bytes": 28046
+  },
+  "w08-q3-h": {
+    "file": "./audio/hints/practice_08_q03_hint.mp3",
+    "hash": "a0a4bfa727d611ba",
+    "bytes": 30972
+  },
+  "w08-q2-h": {
+    "file": "./audio/hints/practice_08_q02_hint.mp3",
+    "hash": "3b6fe29c3dcff9aa",
+    "bytes": 24702
+  },
+  "w08-q3-q": {
+    "file": "./audio/questions/practice_08_q03.mp3",
+    "hash": "921c723b87f50429",
+    "bytes": 30972
+  },
+  "w08-q2-e": {
+    "file": "./audio/explanations/practice_08_q02_explanation.mp3",
+    "hash": "20440226c1bbcf7d",
+    "bytes": 27210
+  },
+  "w08-q4-q": {
+    "file": "./audio/questions/practice_08_q04.mp3",
+    "hash": "ad19b9965bba7323",
+    "bytes": 22194
+  },
+  "w08-q3-e": {
+    "file": "./audio/explanations/practice_08_q03_explanation.mp3",
+    "hash": "3b1fcceab2d646ac",
+    "bytes": 30345
+  },
+  "w08-q4-h": {
+    "file": "./audio/hints/practice_08_q04_hint.mp3",
+    "hash": "bb85b8e53c9d781f",
+    "bytes": 23866
+  },
+  "w08-q4-e": {
+    "file": "./audio/explanations/practice_08_q04_explanation.mp3",
+    "hash": "549edccbca7afb4f",
+    "bytes": 19060
+  },
+  "w08-q5-h": {
+    "file": "./audio/hints/practice_08_q05_hint.mp3",
+    "hash": "a2ae7e1d341ffa12",
+    "bytes": 17179
+  },
+  "world-w-p09-intro": {
+    "file": "./audio/instructions/practice_09_intro.mp3",
+    "hash": "0b8fd1260415bfd8",
+    "bytes": 31389
+  },
+  "w08-q5-q": {
+    "file": "./audio/questions/practice_08_q05.mp3",
+    "hash": "f8413f175f494244",
+    "bytes": 29509
+  },
+  "w08-q5-e": {
+    "file": "./audio/explanations/practice_08_q05_explanation.mp3",
+    "hash": "c66ba4bda4344ec2",
+    "bytes": 37032
+  },
+  "w09-q1-h": {
+    "file": "./audio/hints/practice_09_q01_hint.mp3",
+    "hash": "3ec1203a8fce63b8",
+    "bytes": 18015
+  },
+  "w09-q1-q": {
+    "file": "./audio/questions/practice_09_q01.mp3",
+    "hash": "89858046d81dfcd5",
+    "bytes": 20940
+  },
+  "w09-q2-q": {
+    "file": "./audio/questions/practice_09_q02.mp3",
+    "hash": "922b72be839d3ca4",
+    "bytes": 26583
+  },
+  "w09-q1-e": {
+    "file": "./audio/explanations/practice_09_q01_explanation.mp3",
+    "hash": "137c4e4179aceb09",
+    "bytes": 24284
+  },
+  "w09-q2-h": {
+    "file": "./audio/hints/practice_09_q02_hint.mp3",
+    "hash": "fb5167e9212aee88",
+    "bytes": 13626
+  },
+  "w09-q3-h": {
+    "file": "./audio/hints/practice_09_q03_hint.mp3",
+    "hash": "2f6e51ed8ffce601",
+    "bytes": 21358
+  },
+  "w09-q2-e": {
+    "file": "./audio/explanations/practice_09_q02_explanation.mp3",
+    "hash": "1f0705b5bbf980df",
+    "bytes": 23866
+  },
+  "w09-q3-q": {
+    "file": "./audio/questions/practice_09_q03.mp3",
+    "hash": "c29109378c4e805e",
+    "bytes": 27210
+  },
+  "w09-q4-h": {
+    "file": "./audio/hints/practice_09_q04_hint.mp3",
+    "hash": "22ba5197eaea0659",
+    "bytes": 22194
+  },
+  "w09-q3-e": {
+    "file": "./audio/explanations/practice_09_q03_explanation.mp3",
+    "hash": "7a72335f1e95fa35",
+    "bytes": 27628
+  },
+  "w09-q4-q": {
+    "file": "./audio/questions/practice_09_q04.mp3",
+    "hash": "e3b1669f276bb72a",
+    "bytes": 33270
+  },
+  "w09-q4-e": {
+    "file": "./audio/explanations/practice_09_q04_explanation.mp3",
+    "hash": "8c4c4eb08bde94dd",
+    "bytes": 38495
+  },
+  "w09-q5-h": {
+    "file": "./audio/hints/practice_09_q05_hint.mp3",
+    "hash": "46d6dd97e4b6cb99",
+    "bytes": 25747
+  },
+  "w09-q5-q": {
+    "file": "./audio/questions/practice_09_q05.mp3",
+    "hash": "bebc73e7e35bdcad",
+    "bytes": 33688
+  },
+  "w09-q5-e": {
+    "file": "./audio/explanations/practice_09_q05_explanation.mp3",
+    "hash": "e7a70ea1c8479214",
+    "bytes": 40585
+  },
+  "world-w-p10-intro": {
+    "file": "./audio/instructions/practice_10_intro.mp3",
+    "hash": "edc0f7c9b5068d3e",
+    "bytes": 44764
+  },
+  "w10-q1-h": {
+    "file": "./audio/hints/practice_10_q01_hint.mp3",
+    "hash": "42dbe61f87f6e750",
+    "bytes": 14671
+  },
+  "w10-q2-q": {
+    "file": "./audio/questions/practice_10_q02.mp3",
+    "hash": "40f2ff93c8e1cc72",
+    "bytes": 23866
+  },
+  "w10-q1-e": {
+    "file": "./audio/explanations/practice_10_q01_explanation.mp3",
+    "hash": "6b9dddd9e5b4d327",
+    "bytes": 29509
+  },
+  "w10-q1-q": {
+    "file": "./audio/questions/practice_10_q01.mp3",
+    "hash": "9d7feeaaa1713683",
+    "bytes": 24702
+  },
+  "w10-q3-h": {
+    "file": "./audio/hints/practice_10_q03_hint.mp3",
+    "hash": "316321e1e468b8e2",
+    "bytes": 14671
+  },
+  "w10-q2-h": {
+    "file": "./audio/hints/practice_10_q02_hint.mp3",
+    "hash": "7529869a82d1c016",
+    "bytes": 24702
+  },
+  "w10-q2-e": {
+    "file": "./audio/explanations/practice_10_q02_explanation.mp3",
+    "hash": "67c4cb17a79baadf",
+    "bytes": 25747
+  },
+  "w10-q3-q": {
+    "file": "./audio/questions/practice_10_q03.mp3",
+    "hash": "e768863c0fdef25a",
+    "bytes": 26583
+  },
+  "w10-q4-h": {
+    "file": "./audio/hints/practice_10_q04_hint.mp3",
+    "hash": "202cb857f1f33d54",
+    "bytes": 22194
+  },
+  "w10-q4-e": {
+    "file": "./audio/explanations/practice_10_q04_explanation.mp3",
+    "hash": "34a15dbe2e0e2e5e",
+    "bytes": 37032
+  },
+  "w10-q3-e": {
+    "file": "./audio/explanations/practice_10_q03_explanation.mp3",
+    "hash": "fed267273b32c025",
+    "bytes": 25538
+  },
+  "w10-q4-q": {
+    "file": "./audio/questions/practice_10_q04.mp3",
+    "hash": "6cf7dc42e5f0c8bb",
+    "bytes": 49153
+  },
+  "w10-q5-h": {
+    "file": "./audio/hints/practice_10_q05_hint.mp3",
+    "hash": "6ff37351ac93087d",
+    "bytes": 18851
+  },
+  "w10-q5-q": {
+    "file": "./audio/questions/practice_10_q05.mp3",
+    "hash": "6b8c80a7b5314cdd",
+    "bytes": 27210
+  },
+  "w10-q5-e": {
+    "file": "./audio/explanations/practice_10_q05_explanation.mp3",
+    "hash": "fefeea506f50cffa",
+    "bytes": 25747
+  },
+  "world-w-p11-intro": {
+    "file": "./audio/instructions/practice_11_intro.mp3",
+    "hash": "e7d4f909f59e71d6",
+    "bytes": 45809
+  },
+  "w11-q1-h": {
+    "file": "./audio/hints/practice_11_q01_hint.mp3",
+    "hash": "7558fa2beb3400f0",
+    "bytes": 25538
+  },
+  "w11-q1-q": {
+    "file": "./audio/questions/practice_11_q01.mp3",
+    "hash": "488492dd7d3971bd",
+    "bytes": 30972
+  },
+  "w11-q2-q": {
+    "file": "./audio/questions/practice_11_q02.mp3",
+    "hash": "b7da0620d71d3760",
+    "bytes": 28046
+  },
+  "w11-q1-e": {
+    "file": "./audio/explanations/practice_11_q01_explanation.mp3",
+    "hash": "3e1f615fd332f953",
+    "bytes": 40585
+  },
+  "w11-q2-e": {
+    "file": "./audio/explanations/practice_11_q02_explanation.mp3",
+    "hash": "b4626de2a491f770",
+    "bytes": 22403
+  },
+  "w11-q2-h": {
+    "file": "./audio/hints/practice_11_q02_hint.mp3",
+    "hash": "93fa84b07f986a75",
+    "bytes": 25120
+  },
+  "w11-q3-q": {
+    "file": "./audio/questions/practice_11_q03.mp3",
+    "hash": "223f52ae5c31e210",
+    "bytes": 24702
+  },
+  "w11-q3-h": {
+    "file": "./audio/hints/practice_11_q03_hint.mp3",
+    "hash": "94b46b21d8ad7c1e",
+    "bytes": 41420
+  },
+  "w11-q4-q": {
+    "file": "./audio/questions/practice_11_q04.mp3",
+    "hash": "a22eb1685098a813",
+    "bytes": 23657
+  },
+  "w11-q4-e": {
+    "file": "./audio/explanations/practice_11_q04_explanation.mp3",
+    "hash": "c9ddff6b347712b2",
+    "bytes": 28464
+  },
+  "w11-q4-h": {
+    "file": "./audio/hints/practice_11_q04_hint.mp3",
+    "hash": "0894c8c15d4314cb",
+    "bytes": 25120
+  },
+  "w11-q3-e": {
+    "file": "./audio/explanations/practice_11_q03_explanation.mp3",
+    "hash": "41b11ab3110a6363",
+    "bytes": 23239
+  },
+  "w11-q5-q": {
+    "file": "./audio/questions/practice_11_q05.mp3",
+    "hash": "58eaffdc513b2bc4",
+    "bytes": 29091
+  },
+  "w11-q5-h": {
+    "file": "./audio/hints/practice_11_q05_hint.mp3",
+    "hash": "aa76bc1e63242985",
+    "bytes": 31807
+  },
+  "w11-q5-e": {
+    "file": "./audio/explanations/practice_11_q05_explanation.mp3",
+    "hash": "0948f4478ff93656",
+    "bytes": 41838
+  },
+  "world-w-p12-intro": {
+    "file": "./audio/instructions/practice_12_intro.mp3",
+    "hash": "54acdf9110e185a3",
+    "bytes": 45600
+  },
+  "w12-q1-q": {
+    "file": "./audio/questions/practice_12_q01.mp3",
+    "hash": "604bca717d20532e",
+    "bytes": 21776
+  },
+  "w12-q1-h": {
+    "file": "./audio/hints/practice_12_q01_hint.mp3",
+    "hash": "f4868edc89aee1b4",
+    "bytes": 22194
+  },
+  "w12-q1-e": {
+    "file": "./audio/explanations/practice_12_q01_explanation.mp3",
+    "hash": "8127cb26dab67159",
+    "bytes": 30345
+  },
+  "w12-q2-q": {
+    "file": "./audio/questions/practice_12_q02.mp3",
+    "hash": "0e861acf17eba23c",
+    "bytes": 35151
+  },
+  "w12-q2-h": {
+    "file": "./audio/hints/practice_12_q02_hint.mp3",
+    "hash": "b5afaff43618a54f",
+    "bytes": 19478
+  },
+  "w12-q2-e": {
+    "file": "./audio/explanations/practice_12_q02_explanation.mp3",
+    "hash": "b16753d18840fe1e",
+    "bytes": 29091
+  },
+  "w12-q3-q": {
+    "file": "./audio/questions/practice_12_q03.mp3",
+    "hash": "9dfc56553ad0ae84",
+    "bytes": 28882
+  },
+  "w12-q3-h": {
+    "file": "./audio/hints/practice_12_q03_hint.mp3",
+    "hash": "b3190274101b51e9",
+    "bytes": 27628
+  },
+  "w12-q4-e": {
+    "file": "./audio/explanations/practice_12_q04_explanation.mp3",
+    "hash": "7688bac975c25602",
+    "bytes": 21776
+  },
+  "w12-q4-h": {
+    "file": "./audio/hints/practice_12_q04_hint.mp3",
+    "hash": "93474e1975f9b566",
+    "bytes": 23657
+  },
+  "w12-q4-q": {
+    "file": "./audio/questions/practice_12_q04.mp3",
+    "hash": "0caaeda74183183c",
+    "bytes": 29091
+  },
+  "w12-q3-e": {
+    "file": "./audio/explanations/practice_12_q03_explanation.mp3",
+    "hash": "6bece3f8f9055ed9",
+    "bytes": 29927
+  },
+  "ch-01-q": {
+    "file": "./audio/questions/challenge_01_clue.mp3",
+    "hash": "88eb6258d8f81d36",
+    "bytes": 19478
+  },
+  "w12-q5-e": {
+    "file": "./audio/explanations/practice_12_q05_explanation.mp3",
+    "hash": "e6c05d66bd93d6ba",
+    "bytes": 28046
+  },
+  "w12-q5-h": {
+    "file": "./audio/hints/practice_12_q05_hint.mp3",
+    "hash": "316319ec7803e919",
+    "bytes": 19478
+  },
+  "w12-q5-q": {
+    "file": "./audio/questions/practice_12_q05.mp3",
+    "hash": "fec64d5ef74a67b9",
+    "bytes": 46227
+  },
+  "ch-01-a": {
+    "file": "./audio/answers/challenge_01_answer.mp3",
+    "hash": "cae8672436d6f4dd",
+    "bytes": 12372
+  },
+  "ch-01-h": {
+    "file": "./audio/hints/challenge_01_hint.mp3",
+    "hash": "e14a88e01560efe5",
+    "bytes": 21358
+  },
+  "ch-02-q": {
+    "file": "./audio/questions/challenge_02_clue.mp3",
+    "hash": "22c3b4becc1ceb04",
+    "bytes": 26583
+  },
+  "ch-01-e": {
+    "file": "./audio/explanations/challenge_01_explanation.mp3",
+    "hash": "30229360fd3cec8f",
+    "bytes": 42465
+  },
+  "ch-02-a": {
+    "file": "./audio/answers/challenge_02_answer.mp3",
+    "hash": "56ecca9235986d71",
+    "bytes": 13626
+  },
+  "ch-02-h": {
+    "file": "./audio/hints/challenge_02_hint.mp3",
+    "hash": "70f241faf1f44da3",
+    "bytes": 20314
+  },
+  "ch-03-q": {
+    "file": "./audio/questions/challenge_03_clue.mp3",
+    "hash": "29c21bd0fd08c34f",
+    "bytes": 18433
+  },
+  "ch-02-e": {
+    "file": "./audio/explanations/challenge_02_explanation.mp3",
+    "hash": "8cc0484d0ae81e7e",
+    "bytes": 74021
+  },
+  "ch-03-a": {
+    "file": "./audio/answers/challenge_03_answer.mp3",
+    "hash": "9d6aebfe4c204bdd",
+    "bytes": 12790
+  },
+  "ch-03-h": {
+    "file": "./audio/hints/challenge_03_hint.mp3",
+    "hash": "6714ff92a5255ee2",
+    "bytes": 19060
+  },
+  "ch-04-q": {
+    "file": "./audio/questions/challenge_04_clue.mp3",
+    "hash": "6d4f6ad004aef03f",
+    "bytes": 16552
+  },
+  "ch-03-e": {
+    "file": "./audio/explanations/challenge_03_explanation.mp3",
+    "hash": "a31e218b8bc259fb",
+    "bytes": 37659
+  },
+  "ch-04-a": {
+    "file": "./audio/answers/challenge_04_answer.mp3",
+    "hash": "8aefc9202d9e7733",
+    "bytes": 15089
+  },
+  "ch-05-q": {
+    "file": "./audio/questions/challenge_05_clue.mp3",
+    "hash": "6c1276d652b78e4f",
+    "bytes": 18433
+  },
+  "ch-04-h": {
+    "file": "./audio/hints/challenge_04_hint.mp3",
+    "hash": "0a72590f4cd7515f",
+    "bytes": 32852
+  },
+  "ch-04-e": {
+    "file": "./audio/explanations/challenge_04_explanation.mp3",
+    "hash": "511e3a9705578b22",
+    "bytes": 30554
+  },
+  "ch-05-a": {
+    "file": "./audio/answers/challenge_05_answer.mp3",
+    "hash": "f38dd74292b95915",
+    "bytes": 16552
+  },
+  "ch-06-q": {
+    "file": "./audio/questions/challenge_06_clue.mp3",
+    "hash": "c3e0427382089d8c",
+    "bytes": 18015
+  },
+  "ch-05-h": {
+    "file": "./audio/hints/challenge_05_hint.mp3",
+    "hash": "052b6fb463ce5cce",
+    "bytes": 20940
+  },
+  "ch-05-e": {
+    "file": "./audio/explanations/challenge_05_explanation.mp3",
+    "hash": "359f36a4cfe79df8",
+    "bytes": 26165
+  },
+  "ch-06-a": {
+    "file": "./audio/answers/challenge_06_answer.mp3",
+    "hash": "decf54852ebb1279",
+    "bytes": 12790
+  },
+  "ch-06-h": {
+    "file": "./audio/hints/challenge_06_hint.mp3",
+    "hash": "b7fedf12674da634",
+    "bytes": 18851
+  },
+  "w-exam-01-q": {
+    "file": "./audio/questions/exam_q01.mp3",
+    "hash": "12b5eadefbb64bd2",
+    "bytes": 26583
+  },
+  "ch-06-e": {
+    "file": "./audio/explanations/challenge_06_explanation.mp3",
+    "hash": "723bc8ca06443110",
+    "bytes": 35151
+  },
+  "w-exam-02-e": {
+    "file": "./audio/explanations/exam_q02_explanation.mp3",
+    "hash": "a0b8a262d5492d9b",
+    "bytes": 41420
+  },
+  "w-exam-02-q": {
+    "file": "./audio/questions/exam_q02.mp3",
+    "hash": "d3944aac56665d79",
+    "bytes": 43719
+  },
+  "w-exam-01-e": {
+    "file": "./audio/explanations/exam_q01_explanation.mp3",
+    "hash": "31853fef0a89e00f",
+    "bytes": 59184
+  },
+  "w-exam-03-q": {
+    "file": "./audio/questions/exam_q03.mp3",
+    "hash": "05d7867743fb68af",
+    "bytes": 29091
+  },
+  "w-exam-04-q": {
+    "file": "./audio/questions/exam_q04.mp3",
+    "hash": "7bb57e3173a3edce",
+    "bytes": 28464
+  },
+  "w-exam-03-e": {
+    "file": "./audio/explanations/exam_q03_explanation.mp3",
+    "hash": "b78f03c3f3ba7600",
+    "bytes": 47063
+  },
+  "w-exam-05-q": {
+    "file": "./audio/questions/exam_q05.mp3",
+    "hash": "5f9765016d576452",
+    "bytes": 38077
+  },
+  "w-exam-04-e": {
+    "file": "./audio/explanations/exam_q04_explanation.mp3",
+    "hash": "95beb7c60e15d697",
+    "bytes": 41838
+  },
+  "w-exam-06-q": {
+    "file": "./audio/questions/exam_q06.mp3",
+    "hash": "c530f165411cea57",
+    "bytes": 30345
+  },
+  "w-exam-07-q": {
+    "file": "./audio/questions/exam_q07.mp3",
+    "hash": "64f14d442e943959",
+    "bytes": 29509
+  },
+  "w-exam-05-e": {
+    "file": "./audio/explanations/exam_q05_explanation.mp3",
+    "hash": "60da889ace37ecf0",
+    "bytes": 41420
+  },
+  "w-exam-06-e": {
+    "file": "./audio/explanations/exam_q06_explanation.mp3",
+    "hash": "bdb93519884b9df5",
+    "bytes": 46227
+  },
+  "w-exam-07-e": {
+    "file": "./audio/explanations/exam_q07_explanation.mp3",
+    "hash": "b3a0a5a406e2caf9",
+    "bytes": 43301
+  },
+  "w-exam-08-q": {
+    "file": "./audio/questions/exam_q08.mp3",
+    "hash": "e39efd4563b97869",
+    "bytes": 48526
+  },
+  "w-exam-08-e": {
+    "file": "./audio/explanations/exam_q08_explanation.mp3",
+    "hash": "86adc0cb93a1a8a8",
+    "bytes": 44346
+  },
+  "w-exam-09-q": {
+    "file": "./audio/questions/exam_q09.mp3",
+    "hash": "814c29c9e8475e28",
+    "bytes": 33270
+  },
+  "w-exam-10-q": {
+    "file": "./audio/questions/exam_q10.mp3",
+    "hash": "3a52517c06bba25d",
+    "bytes": 31389
+  },
+  "w-exam-09-e": {
+    "file": "./audio/explanations/exam_q09_explanation.mp3",
+    "hash": "ffcbeba7dba1fc50",
+    "bytes": 50616
+  },
+  "w-exam-10-e": {
+    "file": "./audio/explanations/exam_q10_explanation.mp3",
+    "hash": "0370198841b159b5",
+    "bytes": 32434
+  },
+  "w-exam-11-q": {
+    "file": "./audio/questions/exam_q11.mp3",
+    "hash": "b608ae1477d2ca0f",
+    "bytes": 29091
+  },
+  "w-exam-12-e": {
+    "file": "./audio/explanations/exam_q12_explanation.mp3",
+    "hash": "6a7b1a61fac41f49",
+    "bytes": 29091
+  },
+  "w-exam-12-q": {
+    "file": "./audio/questions/exam_q12.mp3",
+    "hash": "d2731aceb4b0eac7",
+    "bytes": 45600
+  },
+  "w-exam-11-e": {
+    "file": "./audio/explanations/exam_q11_explanation.mp3",
+    "hash": "823e2c40c1dba2ce",
+    "bytes": 62945
+  },
+  "task-picnic-prompt": {
+    "file": "./audio/instructions/writing_task_prompt.mp3",
+    "hash": "287b94b1978b3172",
+    "bytes": 65244
+  },
+  "task-picnic-model": {
+    "file": "./audio/answers/writing_task_model.mp3",
+    "hash": "7dae214cdefb4f07",
+    "bytes": 119161
+  },
+  "lesson-completing-sentences-sec2": {
+    "file": "./audio/stories/w02_sec2.mp3",
+    "hash": "c4d1cd1b0f03984a",
+    "bytes": 122505
+  },
+  "lesson-sentence-construction-sec2": {
+    "file": "./audio/stories/w01_sec2.mp3",
+    "hash": "0f0c2c6db6f84070",
+    "bytes": 156986
+  },
+  "lesson-completing-sentences-mistakes": {
+    "file": "./audio/explanations/w02_mistakes.mp3",
+    "hash": "a77d12871fd20058",
+    "bytes": 263148
+  },
+  "lesson-sentence-construction-mistakes": {
+    "file": "./audio/explanations/w01_mistakes.mp3",
+    "hash": "d0c86d291dde6dc7",
+    "bytes": 247892
+  },
+  "lesson-describing-pictures-sec2": {
+    "file": "./audio/stories/w03_sec2.mp3",
+    "hash": "6bd556f33eb568be",
+    "bytes": 127311
+  },
+  "lesson-writing-short-paragraphs-sec2": {
+    "file": "./audio/stories/w04_sec2.mp3",
+    "hash": "5615750b228c08c4",
+    "bytes": 129401
+  },
+  "lesson-describing-pictures-mistakes": {
+    "file": "./audio/explanations/w03_mistakes.mp3",
+    "hash": "3c2d23dee9425ab9",
+    "bytes": 228666
+  },
+  "lesson-writing-short-paragraphs-mistakes": {
+    "file": "./audio/explanations/w04_mistakes.mp3",
+    "hash": "b59e6bd877ee04cf",
+    "bytes": 322707
+  },
+  "lesson-writing-informal-emails-sec2": {
+    "file": "./audio/stories/w05_sec2.mp3",
+    "hash": "58b2a7475f054314",
+    "bytes": 114563
+  },
+  "lesson-writing-messages-notes-sec2": {
+    "file": "./audio/stories/w06_sec2.mp3",
+    "hash": "4ad537120cc8e4d9",
+    "bytes": 111220
+  },
+  "lesson-writing-messages-notes-mistakes": {
+    "file": "./audio/explanations/w06_mistakes.mp3",
+    "hash": "1b658ec0e60c189e",
+    "bytes": 297420
+  },
+  "lesson-writing-informal-emails-mistakes": {
+    "file": "./audio/explanations/w05_mistakes.mp3",
+    "hash": "4dc1da48b4b4e1a6",
+    "bytes": 232428
+  },
+  "lesson-describing-people-places-sec2": {
+    "file": "./audio/stories/w07_sec2.mp3",
+    "hash": "2a47bc2a9acd047c",
+    "bytes": 130237
+  },
+  "lesson-daily-routines-sec2": {
+    "file": "./audio/stories/w08_sec2.mp3",
+    "hash": "1933e5a375fbea73",
+    "bytes": 154687
+  },
+  "lesson-daily-routines-mistakes": {
+    "file": "./audio/explanations/w08_mistakes.mp3",
+    "hash": "d2478cc95697227c",
+    "bytes": 318945
+  },
+  "lesson-describing-people-places-mistakes": {
+    "file": "./audio/explanations/w07_mistakes.mp3",
+    "hash": "2b4f4c0164671c33",
+    "bytes": 239533
+  },
+  "lesson-picture-stories-sec2": {
+    "file": "./audio/stories/w10_sec2.mp3",
+    "hash": "dff3d37980f48875",
+    "bytes": 135461
+  },
+  "lesson-personal-experiences-sec2": {
+    "file": "./audio/stories/w09_sec2.mp3",
+    "hash": "8de2d7946e4df417",
+    "bytes": 159912
+  },
+  "lesson-picture-stories-mistakes": {
+    "file": "./audio/explanations/w10_mistakes.mp3",
+    "hash": "42cc2e2a2d929de5",
+    "bytes": 334828
+  },
+  "lesson-personal-experiences-mistakes": {
+    "file": "./audio/explanations/w09_mistakes.mp3",
+    "hash": "31fe5338c552f9f7",
+    "bytes": 265447
+  },
+  "lesson-spelling-punctuation-sec2": {
+    "file": "./audio/stories/w11_sec2.mp3",
+    "hash": "dee30b26d86453e7",
+    "bytes": 160748
+  },
+  "lesson-vocabulary-connectors-mistakes": {
+    "file": "./audio/explanations/w12_mistakes.mp3",
+    "hash": "60d7922d57ae5f54",
+    "bytes": 264402
+  },
+  "lesson-spelling-punctuation-mistakes": {
+    "file": "./audio/explanations/w11_mistakes.mp3",
+    "hash": "9f80a5ada3ff99c0",
+    "bytes": 238697
+  },
+  "lesson-vocabulary-connectors-sec2": {
+    "file": "./audio/stories/w12_sec2.mp3",
+    "hash": "5bc635b15e336dd2",
+    "bytes": 147582
+  },
+  "lesson-completing-sentences-sec1": {
+    "file": "./audio/stories/w02_sec1.mp3",
+    "hash": "f5b248b437567e83",
+    "bytes": 131700
+  },
+  "lesson-describing-pictures-sec1": {
+    "file": "./audio/stories/w03_sec1.mp3",
+    "hash": "5326f951e1e1b223",
+    "bytes": 156150
+  },
+  "lesson-sentence-construction-sec1": {
+    "file": "./audio/stories/w01_sec1.mp3",
+    "hash": "84a73930dfbdbd6e",
+    "bytes": 160957
+  },
+  "lesson-writing-short-paragraphs-sec1": {
+    "file": "./audio/stories/w04_sec1.mp3",
+    "hash": "59bf0e7f6b75e04e",
+    "bytes": 185616
+  },
+  "lesson-describing-people-places-sec1": {
+    "file": "./audio/stories/w07_sec1.mp3",
+    "hash": "22b231faf082f96a",
+    "bytes": 118743
+  },
+  "lesson-writing-messages-notes-sec1": {
+    "file": "./audio/stories/w06_sec1.mp3",
+    "hash": "7568889aec0bcdee",
+    "bytes": 128356
+  },
+  "lesson-writing-informal-emails-sec1": {
+    "file": "./audio/stories/w05_sec1.mp3",
+    "hash": "4e7dcd742ed0e8b7",
+    "bytes": 146955
+  },
+  "lesson-daily-routines-sec1": {
+    "file": "./audio/stories/w08_sec1.mp3",
+    "hash": "776aa26327db6f6c",
+    "bytes": 114563
+  },
+  "lesson-spelling-punctuation-sec1": {
+    "file": "./audio/stories/w11_sec1.mp3",
+    "hash": "fbf592a93215fa76",
+    "bytes": 133580
+  },
+  "lesson-personal-experiences-sec1": {
+    "file": "./audio/stories/w09_sec1.mp3",
+    "hash": "270b9679e6f2d9b4",
+    "bytes": 123967
+  },
+  "lesson-vocabulary-connectors-sec1": {
+    "file": "./audio/stories/w12_sec1.mp3",
+    "hash": "e90b0cb79d42ff67",
+    "bytes": 149463
+  },
+  "lesson-picture-stories-sec1": {
+    "file": "./audio/stories/w10_sec1.mp3",
+    "hash": "75476efc8c1073ae",
+    "bytes": 190841
+  },
+  "lesson-writing-short-paragraphs-card": {
+    "file": "./audio/stories/w04_card.mp3",
+    "hash": "c28a37141da7bf27",
+    "bytes": 54795
+  },
+  "lesson-describing-pictures-card": {
+    "file": "./audio/stories/w03_card.mp3",
+    "hash": "d796a781bd4af334",
+    "bytes": 53750
+  },
+  "lesson-sentence-construction-card": {
+    "file": "./audio/stories/w01_card.mp3",
+    "hash": "f8e46555398aeea0",
+    "bytes": 47690
+  },
+  "lesson-completing-sentences-card": {
+    "file": "./audio/stories/w02_card.mp3",
+    "hash": "c90fe300f8798d99",
+    "bytes": 47690
+  },
+  "lesson-describing-people-places-card": {
+    "file": "./audio/stories/w07_card.mp3",
+    "hash": "bb025e77b0196916",
+    "bytes": 56676
+  },
+  "lesson-writing-messages-notes-card": {
+    "file": "./audio/stories/w06_card.mp3",
+    "hash": "4cd56ca06e16b53f",
+    "bytes": 57721
+  },
+  "lesson-writing-informal-emails-card": {
+    "file": "./audio/stories/w05_card.mp3",
+    "hash": "338f67e15b0f5d0a",
+    "bytes": 57721
+  },
+  "lesson-daily-routines-card": {
+    "file": "./audio/stories/w08_card.mp3",
+    "hash": "8594c6bb0c098372",
+    "bytes": 57303
+  },
+  "lesson-vocabulary-connectors-card": {
+    "file": "./audio/stories/w12_card.mp3",
+    "hash": "fc05b5aa6ee1a9f7",
+    "bytes": 61483
+  },
+  "lesson-personal-experiences-card": {
+    "file": "./audio/stories/w09_card.mp3",
+    "hash": "6389e88653bcd742",
+    "bytes": 57721
+  },
+  "lesson-spelling-punctuation-card": {
+    "file": "./audio/stories/w11_card.mp3",
+    "hash": "9e46cccc310fb4ac",
+    "bytes": 59184
+  },
+  "lesson-picture-stories-card": {
+    "file": "./audio/stories/w10_card.mp3",
+    "hash": "4e50b7fe8cbd2431",
+    "bytes": 56258
+  }
+}

@@ -1,0 +1,53 @@
+.placeholder-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+.placeholder-card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+  padding: clamp(2rem, 5vw, 3.25rem);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  animation: popIn 0.35s ease-out both;
+}
+
+.placeholder-card__icon {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.placeholder-card__title {
+  font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+  font-weight: 900;
+  color: var(--color-primary);
+}
+
+.placeholder-card__text {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  max-width: 36ch;
+}
+
+.placeholder-card__back-btn {
+  margin-top: 0.5rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 800;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.placeholder-card__back-btn:hover {
+  background-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+}

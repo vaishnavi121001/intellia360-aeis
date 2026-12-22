@@ -11,6 +11,7 @@ export const MODULE_META = {
 export const STAGES = [
   { id: 'welcome', hash: 'welcome', label: 'Home', icon: 'home' },
   { id: 'lessons', hash: 'lessons', label: 'All Lessons', icon: 'book' },
+  { id: 'missions', hash: 'missions', label: 'Missions', icon: 'spark' },
   { id: 'practice', hash: 'practise', label: 'Exam Practise', icon: 'compass' },
   { id: 'quiz', hash: 'exam', label: 'Exam', icon: 'check' },
   { id: 'results', hash: 'results', label: 'Results', icon: 'chart' },

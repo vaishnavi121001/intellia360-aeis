@@ -10,6 +10,7 @@ import StageG_Games from './pages/StageG_Games.jsx';
 import StageH_Assessment from './pages/StageH_Assessment.jsx';
 import StageI_Results from './pages/StageI_Results.jsx';
 import StageJ_Completion from './pages/StageJ_Completion.jsx';
+import StageM_Missions from './pages/StageM_Missions.jsx';
 import {
   STAGE_IDS,
   clearProgress,
@@ -257,6 +258,10 @@ export default function App() {
               onCompleteActivity={handleCompleteExplore}
               onNextStage={() => goStage('games', true)}
             />
+          )}
+
+          {progress.currentStage === 'missions' && (
+            <StageM_Missions onExit={() => goStage('welcome', false)} />
           )}
 
           {progress.currentStage === 'practice' && (

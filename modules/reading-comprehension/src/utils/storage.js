@@ -4,6 +4,7 @@ export const STAGE_IDS = [
   'concept',
   'lessons',
   'explore',
+  'missions',
   'practice',
   'games',
   'assessment',

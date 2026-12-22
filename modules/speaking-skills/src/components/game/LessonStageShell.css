@@ -1,0 +1,174 @@
+.stage-shell {
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - 68px);
+  min-height: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  gap: 0.5rem;
+}
+
+.stage-shell__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  padding: 0.4rem 0.85rem;
+  flex-shrink: 0;
+}
+
+.stage-shell__home-btn {
+  font-weight: 800;
+  font-size: 0.88rem;
+  color: var(--color-primary);
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary-light);
+}
+
+.stage-shell__steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.stage-shell__step {
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-pill);
+  font-weight: 800;
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+  background-color: var(--color-bg);
+  border: 1.5px solid var(--color-border);
+}
+
+.stage-shell__step.is-active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.stage-shell__step.is-done {
+  background-color: var(--color-secondary-light);
+  border-color: var(--color-secondary);
+  color: var(--color-secondary);
+}
+
+.stage-shell__stats {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.stage-shell__pill {
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 0.85rem;
+}
+
+.stage-shell__pill--star {
+  background-color: var(--color-accent-light);
+  color: #92400e;
+}
+
+.stage-shell__content {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 0.25rem;
+}
+
+.stage-shell__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  padding: 0.45rem 1rem;
+  flex-shrink: 0;
+}
+
+.stage-shell__stage-name {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+}
+
+.stage-shell__btn {
+  padding: 0.5rem 1.2rem;
+  border-radius: var(--radius-pill);
+  font-weight: 900;
+  font-size: 0.95rem;
+}
+
+.stage-shell__btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.stage-shell__btn--primary {
+  background-color: var(--color-accent);
+  color: var(--color-text);
+  box-shadow: 0 3px 0 var(--color-accent-dark);
+}
+
+.stage-shell__btn--secondary {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.stage-shell__reward-card {
+  background-color: var(--color-surface);
+  border: 3px solid var(--color-accent);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.stage-shell__reward-stars {
+  font-size: 2.5rem;
+  color: var(--color-accent-dark);
+}
+
+.stage-shell__reward-title {
+  font-size: 1.75rem;
+  color: var(--color-primary);
+}
+
+.stage-shell__reward-text {
+  font-size: 1.1rem;
+}
+
+.stage-shell__reward-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 760px) {
+  .stage-shell {
+    height: auto;
+    min-height: calc(100dvh - 64px);
+  }
+
+  .stage-shell__stage-name {
+    display: none;
+  }
+}

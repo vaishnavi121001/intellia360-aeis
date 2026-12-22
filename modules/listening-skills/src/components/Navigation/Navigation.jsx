@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowLeft, Award, Home, Layers, Target, Volume2, VolumeX } from 'lucide-react';
+import { ArrowLeft, Award, Home, Layers, Sparkles, Target, Volume2, VolumeX } from 'lucide-react';
 
 export default function Navigation({
   view,
@@ -10,6 +10,7 @@ export default function Navigation({
   onGoObjectives,
   onGoLessons,
   onGoRewards,
+  onGoMissions,
   onBack,
   completedCount = 0,
 }) {
@@ -131,6 +132,22 @@ export default function Navigation({
             }}
           >
             <Layers size={16} /> All Lessons
+          </button>
+
+          <button
+            type="button"
+            className="btn-outline"
+            onClick={onGoMissions}
+            style={{
+              minHeight: 44,
+              padding: '6px 13px',
+              fontSize: 14.5,
+              borderColor: view === 'missions' ? 'var(--color-royal)' : undefined,
+              background: view === 'missions' ? 'var(--color-lavender-soft)' : undefined,
+              color: view === 'missions' ? 'var(--color-royal)' : undefined,
+            }}
+          >
+            <Sparkles size={16} /> Missions
           </button>
 
           <button

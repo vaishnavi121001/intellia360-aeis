@@ -1,0 +1,197 @@
+.act-shell {
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - 68px);
+  min-height: 0;
+  max-width: 1220px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0.5rem 1rem 0.65rem;
+  gap: 0.5rem;
+}
+
+.act-shell__topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  padding: 0.4rem 0.9rem;
+  flex-shrink: 0;
+}
+
+.act-shell__home-btn {
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 0.88rem;
+}
+
+.act-shell__title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.act-shell__code {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 0.85rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-pill);
+  flex-shrink: 0;
+}
+
+.act-shell__lesson-title {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 1rem;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.act-shell__stats {
+  display: flex;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.act-shell__pill {
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 0.84rem;
+}
+
+.act-shell__pill--star {
+  background-color: var(--color-accent-light);
+  color: #92400e;
+}
+
+.act-shell__progress {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.act-shell__dot {
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  font-weight: 800;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.act-shell__dot.is-active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.act-shell__dot.is-done {
+  background-color: var(--color-secondary-light);
+  border-color: var(--color-secondary);
+  color: var(--color-secondary);
+}
+
+.act-shell__main {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.act-shell__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  padding: 0.45rem 1rem;
+  flex-shrink: 0;
+}
+
+.act-shell__page-counter {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.completion-card {
+  background-color: var(--color-surface);
+  border: 3px solid var(--color-accent);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  height: 100%;
+  box-shadow: var(--shadow-md);
+}
+
+.completion-card__stars {
+  font-size: 2.6rem;
+  color: var(--color-accent-dark);
+  line-height: 1;
+}
+
+.completion-card__badge {
+  background-color: var(--color-secondary-light);
+  color: var(--color-secondary);
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 0.95rem;
+  padding: 0.35rem 1rem;
+  border-radius: var(--radius-pill);
+}
+
+.completion-card__title {
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  color: var(--color-primary);
+}
+
+.completion-card__subtitle {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+}
+
+.completion-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 0.35rem;
+}
+
+@media (max-width: 760px) {
+  .act-shell {
+    height: auto;
+    min-height: calc(100dvh - 64px);
+  }
+
+  .act-shell__lesson-title,
+  .act-shell__page-counter {
+    display: none;
+  }
+}

@@ -44,7 +44,7 @@ export function loadProgress() {
     if (!raw) return createDefaultProgress();
     const parsed = JSON.parse(raw);
     const base = { ...createDefaultProgress(), ...parsed };
-    if (!['welcome', 'objectives', 'dashboard', 'lesson', 'results'].includes(base.view)) {
+    if (!['welcome', 'objectives', 'dashboard', 'lesson', 'results', 'missions'].includes(base.view)) {
       base.view = 'welcome';
     }
     return base;

@@ -1,0 +1,247 @@
+.speaking-panel {
+  background-color: var(--color-surface);
+  border: 3px solid var(--color-secondary);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.speaking-panel__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.speaking-panel__badge {
+  background-color: var(--color-secondary-light);
+  color: var(--color-secondary);
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radius-pill);
+  text-transform: uppercase;
+}
+
+.speaking-panel__title {
+  font-size: clamp(1.35rem, 2.5vw, 1.7rem);
+  font-weight: 900;
+  color: var(--color-secondary);
+}
+
+.speaking-panel__body {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.speaking-panel__illustration {
+  width: clamp(220px, 24vw, 300px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.speaking-panel__illustration img {
+  height: clamp(240px, 28vw, 320px);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.speaking-panel__details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.speaking-panel__instruction {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.speaking-panel__label {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.3rem;
+}
+
+.speaking-panel__custom-preview {
+  background-color: var(--color-accent-light);
+  border: 2px dashed var(--color-accent-dark);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.speaking-panel__starter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.speaking-panel__chip {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.95rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-pill);
+}
+
+.speaking-panel__example {
+  background-color: var(--color-bg);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  border: 1.5px solid var(--color-border);
+}
+
+.speaking-panel__example-text {
+  font-size: 1.05rem;
+  color: var(--color-text);
+}
+
+.speaking-panel__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding-top: 0.25rem;
+}
+
+.speaking-panel__btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.speaking-panel__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.45rem;
+  border-radius: var(--radius-pill);
+  font-size: 1.05rem;
+  font-weight: 900;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.speaking-panel__btn--primary {
+  background-color: var(--color-accent);
+  color: var(--color-text);
+  box-shadow: 0 5px 0 var(--color-accent-dark), var(--shadow-sm);
+}
+
+.speaking-panel__btn--primary:hover {
+  transform: translateY(-2px);
+  background-color: #ffd15c;
+}
+
+.speaking-panel__btn--secondary {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  border: 2px solid #bfd4fa;
+}
+
+.speaking-panel__btn--recording {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border: 2px solid #fca5a5;
+}
+
+.speaking-panel__speaking-banner,
+.speaking-panel__recording-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  color: var(--color-secondary);
+  margin-bottom: 0.65rem;
+}
+
+.speaking-panel__recording-banner {
+  color: #b91c1c;
+}
+
+.speaking-panel__pulse {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--color-secondary);
+  animation: floatGentle 1.2s ease-in-out infinite;
+}
+
+.speaking-panel__rec-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #dc2626;
+  animation: floatGentle 0.8s ease-in-out infinite;
+}
+
+.speaking-panel__done-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: var(--color-secondary-light);
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius-sm);
+}
+
+.speaking-panel__done-text {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  color: var(--color-secondary);
+}
+
+.speaking-panel__note {
+  font-size: 0.95rem;
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.speaking-panel__playback {
+  background-color: var(--color-secondary-light);
+  border: 2px solid var(--color-secondary);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.speaking-panel__playback-msg {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  color: var(--color-secondary);
+}
+
+@media (max-width: 720px) {
+  .speaking-panel__body {
+    grid-template-columns: 1fr;
+  }
+
+  .speaking-panel__illustration {
+    width: 120px;
+    margin: 0 auto;
+  }
+}

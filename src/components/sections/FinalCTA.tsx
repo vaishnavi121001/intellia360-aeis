@@ -6,7 +6,7 @@ import EnquiryForm from '@/components/forms/EnquiryForm';
 import ctaImage from '../../../public/images/cta-diploma.jpg';
 
 const reassurances = [
-  { icon: CalendarCheck2, text: "Personalised guidance for your child's AEIS preparation" },
+  { icon: CalendarCheck2, text: 'Free demo to experience our teaching approach' },
   { icon: MessagesSquare, text: "Discuss your child's target level and timeline" },
   { icon: ShieldCheck, text: 'Honest guidance – no admission promises' },
 ];
@@ -43,8 +43,8 @@ export default function FinalCTA() {
             with greater confidence.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button href="#enquiry" intent="general" variant="light">
-              Enquire About Enrolment
+            <Button href="#enquiry" intent="demo" variant="light">
+              Book a Free Demo
             </Button>
             <Button href="#enquiry" intent="counsellor" variant="outline-light" showArrow={false}>
               Speak to Our Academic Team

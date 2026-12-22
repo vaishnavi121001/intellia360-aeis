@@ -1,0 +1,2837 @@
+[
+  {
+    "id": "welcome-pip",
+    "category": "instructions",
+    "file": "./audio/instructions/welcome_pip.mp3",
+    "text": "Hello Explorer! I am Pip the Owl. Join me to master all 12 Primary 2 writing skills step by step!",
+    "hash": "11214c42c54ce682"
+  },
+  {
+    "id": "feedback-correct",
+    "category": "feedback",
+    "file": "./audio/feedback/feedback_correct.mp3",
+    "text": "Great job! That is correct.",
+    "hash": "e8ec4eecb79daca3"
+  },
+  {
+    "id": "feedback-incorrect",
+    "category": "feedback",
+    "file": "./audio/feedback/feedback_incorrect.mp3",
+    "text": "Not quite right.",
+    "hash": "c362d1b8e370de54"
+  },
+  {
+    "id": "feedback-try-again",
+    "category": "feedback",
+    "file": "./audio/feedback/feedback_try_again.mp3",
+    "text": "Check the hint and try another answer.",
+    "hash": "78e2c7a9af84782f"
+  },
+  {
+    "id": "section-completed",
+    "category": "feedback",
+    "file": "./audio/feedback/section_completed.mp3",
+    "text": "Congratulations! You completed this lesson.",
+    "hash": "4fe43cd4069a87e6"
+  },
+  {
+    "id": "challenge-completed",
+    "category": "feedback",
+    "file": "./audio/feedback/challenge_completed.mp3",
+    "text": "Challenge complete! You built every sentence cleanly.",
+    "hash": "7c2f1225a03c799b"
+  },
+  {
+    "id": "module-completed",
+    "category": "feedback",
+    "file": "./audio/feedback/module_completed.mp3",
+    "text": "Writing Explorer complete! Well done!",
+    "hash": "bd386da1f74f7466"
+  },
+  {
+    "id": "lesson-sentence-construction-card",
+    "category": "stories",
+    "file": "./audio/stories/w01_card.mp3",
+    "text": "Lesson 1: Sentence Construction. Put words in the right order to make a whole sentence.",
+    "hash": "f8e46555398aeea0"
+  },
+  {
+    "id": "lesson-sentence-construction-narration",
+    "category": "stories",
+    "file": "./audio/stories/w01_narration.mp3",
+    "text": "Sentence Construction. A good sentence shares one complete idea. Imagine telling a friend what happened at recess — every word must sit in the right spot! A sentence starts with a capital letter, has a naming part and a doing part, and ends with a full stop, question mark or exclamation mark.",
+    "hash": "14d6527ea554e1d7"
+  },
+  {
+    "id": "lesson-sentence-construction-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w01_sec1.mp3",
+    "text": "Who + Action + Detail. Who (Subject). The person, animal or thing doing the action. Example: The cat. Action (Verb). What the subject does. Example: sleeps. Detail (Extra part). Tells where, what or when. Example: on the warm mat.",
+    "hash": "84a73930dfbdbd6e"
+  },
+  {
+    "id": "lesson-sentence-construction-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w01_sec2.mp3",
+    "text": "Beginning & Ending Checks. Capital letter first. Always start the first word with a big letter (A, B, C). Spaces between words. Leave one neat finger space between words. Right end mark. Use . for telling, ? for asking, and ! for big feelings.",
+    "hash": "0f0c2c6db6f84070"
+  },
+  {
+    "id": "lesson-sentence-construction-examples",
+    "category": "answers",
+    "file": "./audio/answers/w01_examples.mp3",
+    "text": "Mei reads a storybook in class. The yellow bird sings on the branch. Do you like sweet mango? Watch out for the puddle!",
+    "hash": "cc82b2e4254e1119"
+  },
+  {
+    "id": "lesson-sentence-construction-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w01_mistakes.mp3",
+    "text": "Avoid: reads book a Ravi Better: Ravi reads a book. Why: Put Who first, then the action, then the detail, with a capital and full stop. Avoid: Running in the park. Better: The children are running in the park. Why: A sentence needs to say who is doing the action. Avoid: we play football after school Better: We play football after school. Why: Start with capital W and finish with a full stop.",
+    "hash": "d0c86d291dde6dc7"
+  },
+  {
+    "id": "lesson-sentence-construction-summary",
+    "category": "stories",
+    "file": "./audio/stories/w01_summary.mp3",
+    "text": "Put Who first, then the action, then the extra detail. Start every sentence with a capital letter. End with a full stop (.), question mark (?) or exclamation mark (!).",
+    "hash": "75ce97dc303aaa64"
+  },
+  {
+    "id": "w01-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w01_check_01.mp3",
+    "text": "Which line is a complete sentence?",
+    "hash": "dfbae207ca43bf27"
+  },
+  {
+    "id": "w01-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w01_check_01_hint.mp3",
+    "text": "Look for Who + Action + a capital letter and full stop.",
+    "hash": "232e45f79fc592ad"
+  },
+  {
+    "id": "w01-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w01_check_01_explanation.mp3",
+    "text": "\"The boy kicks the ball.\" has a subject, an action, a capital letter and a full stop.",
+    "hash": "edfd818b11552963"
+  },
+  {
+    "id": "w01-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w01_check_02.mp3",
+    "text": "Which words are in the best order?",
+    "hash": "e02ae62c1bb89380"
+  },
+  {
+    "id": "w01-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w01_check_02_hint.mp3",
+    "text": "Start with the person who does the action.",
+    "hash": "c319eb9defc2d644"
+  },
+  {
+    "id": "w01-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w01_check_02_explanation.mp3",
+    "text": "Who (My sister) + action (paints) + what (a flower) makes a clear sentence.",
+    "hash": "59b5aebb16dc0728"
+  },
+  {
+    "id": "lesson-completing-sentences-card",
+    "category": "stories",
+    "file": "./audio/stories/w02_card.mp3",
+    "text": "Lesson 2: Completing Sentences. Finish sentence starters using clear clues.",
+    "hash": "c90fe300f8798d99"
+  },
+  {
+    "id": "lesson-completing-sentences-narration",
+    "category": "stories",
+    "file": "./audio/stories/w02_narration.mp3",
+    "text": "Completing Sentences. Sometimes a writer gives you the first half of a sentence. You read the clue and choose the ending that fits best! Completing a sentence means adding the missing words so the whole idea makes sense.",
+    "hash": "543d50a3bda38f76"
+  },
+  {
+    "id": "lesson-completing-sentences-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w02_sec1.mp3",
+    "text": "Read the Clue First. Place clues. If it says \"library\" or \"kitchen\", pick an action done there. Feeling clues. If it says \"smiling\", pick a happy reason. Time clues. If it says \"before bed\", pick a bedtime action.",
+    "hash": "f5b248b437567e83"
+  },
+  {
+    "id": "lesson-completing-sentences-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w02_sec2.mp3",
+    "text": "Check the Fit. Meaning fits. Does the ending make real-life sense? Grammar fits. Do words like \"a\", \"an\", \"is\" and \"are\" match? No double words. Check you did not repeat a word twice.",
+    "hash": "c4d1cd1b0f03984a"
+  },
+  {
+    "id": "lesson-completing-sentences-examples",
+    "category": "answers",
+    "file": "./audio/answers/w02_examples.mp3",
+    "text": "Because it is raining, Amir takes an umbrella. At the library, we whisper softly. After dinner, I brush my teeth.",
+    "hash": "9ff2955c5d7e2b50"
+  },
+  {
+    "id": "lesson-completing-sentences-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w02_mistakes.mp3",
+    "text": "Avoid: Because it is sunny, she wears a raincoat. Better: Because it is sunny, she wears a cap. Why: The ending must match the sunny weather clue. Avoid: I go to the bakery to borrow books. Better: I go to the bakery to buy bread. Why: Match the place (bakery) to what happens there (buy bread). Avoid: The puppy is barking loudly to the library. Better: The puppy is barking loudly at the gate. Why: Check the joining word and place make sense together.",
+    "hash": "a77d12871fd20058"
+  },
+  {
+    "id": "lesson-completing-sentences-summary",
+    "category": "stories",
+    "file": "./audio/stories/w02_summary.mp3",
+    "text": "Always read the clue words in the sentence starter. Choose an ending that matches the place, time or feeling. Re-read the whole sentence to check it sounds right.",
+    "hash": "b0651a9091414ba8"
+  },
+  {
+    "id": "w02-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w02_check_01.mp3",
+    "text": "Choose the best ending: \"When I feel thirsty, I ___.\"",
+    "hash": "872ffbbe114e1b52"
+  },
+  {
+    "id": "w02-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w02_check_01_hint.mp3",
+    "text": "What do you do when you feel thirsty?",
+    "hash": "52f91eb1670d4495"
+  },
+  {
+    "id": "w02-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w02_check_01_explanation.mp3",
+    "text": "Thirsty means you need something to drink, so \"drink a glass of water\" matches best.",
+    "hash": "3833918819b6c101"
+  },
+  {
+    "id": "w02-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w02_check_02.mp3",
+    "text": "Choose the best ending: \"Siti uses a pair of scissors to ___.\"",
+    "hash": "6f88bb129b2f1fb3"
+  },
+  {
+    "id": "w02-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w02_check_02_hint.mp3",
+    "text": "Think about what scissors are made for.",
+    "hash": "330b62245c063376"
+  },
+  {
+    "id": "w02-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w02_check_02_explanation.mp3",
+    "text": "Scissors are used for cutting, so \"cut the coloured paper\" fits the clue.",
+    "hash": "d3e4d6bb9c535665"
+  },
+  {
+    "id": "lesson-describing-pictures-card",
+    "category": "stories",
+    "file": "./audio/stories/w03_card.mp3",
+    "text": "Lesson 3: Describing Pictures. Use who, what and where prompts to describe a scene.",
+    "hash": "d796a781bd4af334"
+  },
+  {
+    "id": "lesson-describing-pictures-narration",
+    "category": "stories",
+    "file": "./audio/stories/w03_narration.mp3",
+    "text": "Describing Pictures. A picture is full of clues! When you write about a picture, help a reader see it in their mind without even looking at it. Describing a picture means telling who is there, what they are doing, and where it happens.",
+    "hash": "9aaae1781b437e5f"
+  },
+  {
+    "id": "lesson-describing-pictures-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w03_sec1.mp3",
+    "text": "The Who · What · Where Frame. Who. Name the people or animals you can see. Example: Two children and a dog. What. Tell what they are doing right now. Example: are eating sandwiches. Where. Name the place and background. Example: on a mat in the park.",
+    "hash": "5326f951e1e1b223"
+  },
+  {
+    "id": "lesson-describing-pictures-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w03_sec2.mp3",
+    "text": "Add Clear Details. Colour & size. Instead of \"a ball\", write \"a big red ball\". Numbers. Count what you see: \"three apples\", \"two trees\". Position words. Use under, beside, behind and on top of.",
+    "hash": "6bd556f33eb568be"
+  },
+  {
+    "id": "lesson-describing-pictures-examples",
+    "category": "answers",
+    "file": "./audio/answers/w03_examples.mp3",
+    "text": "A boy is reading a book under the shady tree. Three bright apples sit in the wicker basket. The family is enjoying a sunny picnic on the grass.",
+    "hash": "dfb8e8ca2a984304"
+  },
+  {
+    "id": "lesson-describing-pictures-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w03_mistakes.mp3",
+    "text": "Avoid: I see park. Better: Two friends are playing in the sunny park. Why: Name who and what they are doing, not just one word. Avoid: They do things on the mat. Better: They share sandwiches on the checked mat. Why: Use exact action words so the reader can picture the scene. Avoid: A girl sits. Better: A smiling girl sits beside a small puppy. Why: Add where she sits and one detail word.",
+    "hash": "3c2d23dee9425ab9"
+  },
+  {
+    "id": "lesson-describing-pictures-summary",
+    "category": "stories",
+    "file": "./audio/stories/w03_summary.mp3",
+    "text": "Ask Who, What and Where every time you look at a picture. Use exact action words like \"reading\" or \"sharing\". Add colours, numbers and position words like \"under\" and \"beside\".",
+    "hash": "14aad43e0a8f5a97"
+  },
+  {
+    "id": "w03-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w03_check_01.mp3",
+    "text": "Which sentence tells WHO, WHAT and WHERE?",
+    "hash": "5d85049d043d167d"
+  },
+  {
+    "id": "w03-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w03_check_01_hint.mp3",
+    "text": "Check for a person, an action and a place.",
+    "hash": "2113bf19085749d3"
+  },
+  {
+    "id": "w03-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w03_check_01_explanation.mp3",
+    "text": "Who (The girl) + What (draws a cat) + Where (at her desk).",
+    "hash": "b45d4e4ad13ee394"
+  },
+  {
+    "id": "w03-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w03_check_02.mp3",
+    "text": "Which word adds a position clue to a picture sentence?",
+    "hash": "4dfdf5306d4aaa2a"
+  },
+  {
+    "id": "w03-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w03_check_02_hint.mp3",
+    "text": "Position words tell where something is.",
+    "hash": "ed2ed81d7d152412"
+  },
+  {
+    "id": "w03-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w03_check_02_explanation.mp3",
+    "text": "\"Under\" shows where a person or object sits in the picture.",
+    "hash": "4217f8c076c1dace"
+  },
+  {
+    "id": "lesson-writing-short-paragraphs-card",
+    "category": "stories",
+    "file": "./audio/stories/w04_card.mp3",
+    "text": "Lesson 4: Writing Short Paragraphs. Build 3 to 5 sentences with an opening, details and ending.",
+    "hash": "c28a37141da7bf27"
+  },
+  {
+    "id": "lesson-writing-short-paragraphs-narration",
+    "category": "stories",
+    "file": "./audio/stories/w04_narration.mp3",
+    "text": "Writing Short Paragraphs. One sentence shares one idea. A short paragraph puts 3 to 5 connected sentences together like a neat sandwich! A short paragraph has one main topic, with an opening sentence, 2 or 3 detail sentences, and a closing sentence.",
+    "hash": "d84a5908d27a2ce5"
+  },
+  {
+    "id": "lesson-writing-short-paragraphs-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w04_sec1.mp3",
+    "text": "The Paragraph Sandwich. Opening sentence. Tells the main idea in one clear line. Example: My pet rabbit is cute. Detail sentences. Add 2 or 3 facts about that same topic. Example: She has soft white fur. Ending sentence. Wraps up with a feeling or final thought. Example: I love taking care of her.",
+    "hash": "59bf0e7f6b75e04e"
+  },
+  {
+    "id": "lesson-writing-short-paragraphs-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w04_sec2.mp3",
+    "text": "Stay on One Topic. One idea only. Do not jump to a totally different topic in the middle. Check your order. Put details in a clear, smooth order. 3 to 5 sentences. Short and clear beats long and messy.",
+    "hash": "5615750b228c08c4"
+  },
+  {
+    "id": "lesson-writing-short-paragraphs-examples",
+    "category": "answers",
+    "file": "./audio/answers/w04_examples.mp3",
+    "text": "Opening: Saturday is my favourite day of the week. Detail: In the morning, I help Dad bake banana muffins. Ending: Saturdays always make me feel happy and rested.",
+    "hash": "13f3fdbd2b68503c"
+  },
+  {
+    "id": "lesson-writing-short-paragraphs-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w04_mistakes.mp3",
+    "text": "Avoid: My cat is soft. She likes milk. Today is Tuesday. Maths is fun. Better: My cat is soft. She likes warm milk. She sleeps by my bed. I love her. Why: Keep every sentence about the same topic (my cat). Avoid: First I woke up. And I like pizza. Better: First I woke up and brushed my teeth. Then I ate toast for breakfast. Why: Do not add an unrelated detail sentence. Avoid: My bag is blue. It holds books. Better: My bag is blue. It holds my books and bottle. I bring it to school every day. Why: Add a friendly ending sentence to finish the paragraph.",
+    "hash": "b59e6bd877ee04cf"
+  },
+  {
+    "id": "lesson-writing-short-paragraphs-summary",
+    "category": "stories",
+    "file": "./audio/stories/w04_summary.mp3",
+    "text": "A short paragraph has 3 to 5 sentences on one topic. Start with an opening, add 2–3 details, and finish with an ending. Leave out any sentence that jumps to another topic.",
+    "hash": "fcc637c86a97657f"
+  },
+  {
+    "id": "w04-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w04_check_01.mp3",
+    "text": "Which sentence is the best OPENING for a paragraph about a pet dog?",
+    "hash": "d3e8873699058a01"
+  },
+  {
+    "id": "w04-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w04_check_01_hint.mp3",
+    "text": "Pick the sentence that introduces the main topic.",
+    "hash": "a92eb8d40e21d7aa"
+  },
+  {
+    "id": "w04-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w04_check_01_explanation.mp3",
+    "text": "The opening tells the reader what the whole paragraph will be about.",
+    "hash": "207eb38c539e3705"
+  },
+  {
+    "id": "w04-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w04_check_02.mp3",
+    "text": "Which sentence does NOT belong in a paragraph about rainy days?",
+    "hash": "982d9bdaf46462e4"
+  },
+  {
+    "id": "w04-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w04_check_02_hint.mp3",
+    "text": "Find the sentence about a different topic.",
+    "hash": "8b4d90e414175c0f"
+  },
+  {
+    "id": "w04-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w04_check_02_explanation.mp3",
+    "text": "A red bicycle is not about rainy weather, so it does not belong.",
+    "hash": "50db7dcd2651da3e"
+  },
+  {
+    "id": "lesson-writing-informal-emails-card",
+    "category": "stories",
+    "file": "./audio/stories/w05_card.mp3",
+    "text": "Lesson 5: Writing Informal Emails. Order the parts of a friendly email and fill it cleanly.",
+    "hash": "338f67e15b0f5d0a"
+  },
+  {
+    "id": "lesson-writing-informal-emails-narration",
+    "category": "stories",
+    "file": "./audio/stories/w05_narration.mp3",
+    "text": "Writing Informal Emails. Writing an email to a friend or cousin is like sending a quick friendly letter on a computer! An informal email has five neat parts: Subject, Greeting, Body, Closing and Name.",
+    "hash": "03709ec5d95da741"
+  },
+  {
+    "id": "lesson-writing-informal-emails-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w05_sec1.mp3",
+    "text": "5 Parts of a Friendly Email. Subject. A short title telling what the email is about. Example: Picnic this Sunday! Greeting. Say hello with a comma. Example: Dear Maya, / Hi Ben, Body. 2 to 4 short sentences sharing your news or question.",
+    "hash": "4e7dcd742ed0e8b7"
+  },
+  {
+    "id": "lesson-writing-informal-emails-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w05_sec2.mp3",
+    "text": "Friendly Closing & Name. Closing phrase. Example: See you soon, / Love, / Best wishes, Your name. Write your first name on the next line. Comma rule. Put a comma after the greeting and after the closing.",
+    "hash": "58b2a7475f054314"
+  },
+  {
+    "id": "lesson-writing-informal-emails-examples",
+    "category": "answers",
+    "file": "./audio/answers/w05_examples.mp3",
+    "text": "Subject: Thank you for the book! Hi Wei Ming, Thank you for lending me your dinosaur book. I enjoyed reading it. Let us play at recess tomorrow. Your friend, Daniel",
+    "hash": "7a638c33f6365777"
+  },
+  {
+    "id": "lesson-writing-informal-emails-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w05_mistakes.mp3",
+    "text": "Avoid: Hi Maya. (no comma) Better: Hi Maya, Why: Use a comma after a friendly greeting in an email. Avoid: Subject: Hi how are you doing today I want to tell you about my cat Better: Subject: My new kitten Why: Keep the subject line short — just 2 to 5 words. Avoid: Yours faithfully, (to your best friend) Better: See you soon, Why: Use friendly closings in an informal email.",
+    "hash": "4dc1da48b4b4e1a6"
+  },
+  {
+    "id": "lesson-writing-informal-emails-summary",
+    "category": "stories",
+    "file": "./audio/stories/w05_summary.mp3",
+    "text": "Follow the order: Subject, Greeting, Body, Closing, Name. Keep the subject short and clear. Add a comma after both the greeting and the closing.",
+    "hash": "f9215b786dbd8c36"
+  },
+  {
+    "id": "w05-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w05_check_01.mp3",
+    "text": "Which line is a good SUBJECT for an email inviting a friend to your party?",
+    "hash": "55c7d01a3fd8c2e0"
+  },
+  {
+    "id": "w05-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w05_check_01_hint.mp3",
+    "text": "A subject is a short title describing the email.",
+    "hash": "0068ef7a9a4eaa8d"
+  },
+  {
+    "id": "w05-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w05_check_01_explanation.mp3",
+    "text": "A short clear title tells your friend what the email is about right away.",
+    "hash": "33b02c177ed7a8e1"
+  },
+  {
+    "id": "w05-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w05_check_02.mp3",
+    "text": "Which closing is best for an email to your cousin?",
+    "hash": "0a39f3133b867286"
+  },
+  {
+    "id": "w05-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w05_check_02_hint.mp3",
+    "text": "Pick the warm, friendly phrase for someone you know well.",
+    "hash": "b3ec917dc0832a2b"
+  },
+  {
+    "id": "w05-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w05_check_02_explanation.mp3",
+    "text": "\"See you soon,\" is warm and natural for an informal email.",
+    "hash": "8e5c9870bb60b090"
+  },
+  {
+    "id": "lesson-writing-messages-notes-card",
+    "category": "stories",
+    "file": "./audio/stories/w06_card.mp3",
+    "text": "Lesson 6: Writing Messages & Notes. Pick key facts to write a short, helpful note.",
+    "hash": "4cd56ca06e16b53f"
+  },
+  {
+    "id": "lesson-writing-messages-notes-narration",
+    "category": "stories",
+    "file": "./audio/stories/w06_narration.mp3",
+    "text": "Writing Messages & Notes. A note is a tiny message you leave for Mum, Dad, a teacher or a friend. It shares only the most important facts! A short note gives who it is for, the key message (what, when, where), and who wrote it.",
+    "hash": "9e920b5632852f5b"
+  },
+  {
+    "id": "lesson-writing-messages-notes-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w06_sec1.mp3",
+    "text": "Key Facts Only. Who it is for. Start with a quick greeting like \"Mum,\" or \"Hi Priya,\". Main message. Tell the one important thing clearly and politely. Time or place. Include the time or place if someone needs to meet or fetch you.",
+    "hash": "7568889aec0bcdee"
+  },
+  {
+    "id": "lesson-writing-messages-notes-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w06_sec2.mp3",
+    "text": "Keep It Short & Kind. Skip long stories. A fridge note does not need ten sentences. Be polite. Words like \"please\" and \"thank you\" make notes kind. Sign your name. Always write your name at the bottom.",
+    "hash": "4ad537120cc8e4d9"
+  },
+  {
+    "id": "lesson-writing-messages-notes-examples",
+    "category": "answers",
+    "file": "./audio/answers/w06_examples.mp3",
+    "text": "Mum, I am at the library with Ben. We will be home at 4 pm. — Amir Hi Farah, please bring my green ruler tomorrow. Thank you! — Chloe",
+    "hash": "bf2dc27fe0d587d6"
+  },
+  {
+    "id": "lesson-writing-messages-notes-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w06_mistakes.mp3",
+    "text": "Avoid: I left my bag somewhere. Better: Dad, I left my blue bag near the school gate. — Kai Why: Always add the exact place and your name. Avoid: Bring juice. (no greeting or thanks) Better: Hi Li Wei, please bring your pencil box tomorrow. Thank you! — Sara Why: Polite words make messages clear and kind. Avoid: Yesterday I saw a pigeon and it ate bread and also we need milk. Better: Dad, please buy a carton of milk today. Thank you! — Hana Why: Leave out extra details that are not part of the message.",
+    "hash": "1b658ec0e60c189e"
+  },
+  {
+    "id": "lesson-writing-messages-notes-summary",
+    "category": "stories",
+    "file": "./audio/stories/w06_summary.mp3",
+    "text": "Include only key facts: who, what, when and where. Keep notes short, polite and easy to read quickly. Always sign your name at the end.",
+    "hash": "7b413881c7fd79ea"
+  },
+  {
+    "id": "w06-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w06_check_01.mp3",
+    "text": "Which note is clearest and most helpful for Mum?",
+    "hash": "e5ea65be7bab22c2"
+  },
+  {
+    "id": "w06-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w06_check_01_hint.mp3",
+    "text": "Look for where, when and who signed the note.",
+    "hash": "1fad74dd5ca902e2"
+  },
+  {
+    "id": "w06-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w06_check_01_explanation.mp3",
+    "text": "This note gives the exact place, time and sender name.",
+    "hash": "4cbec84188e3aece"
+  },
+  {
+    "id": "w06-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w06_check_02.mp3",
+    "text": "What is missing from this note: \"Please meet me at the canteen at 1 pm.\"?",
+    "hash": "40c90d324e326acc"
+  },
+  {
+    "id": "w06-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w06_check_02_hint.mp3",
+    "text": "The note has \"canteen\" (where) and \"1 pm\" (when).",
+    "hash": "f317cf5aa65a59f9"
+  },
+  {
+    "id": "w06-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w06_check_02_explanation.mp3",
+    "text": "A note needs to show who it is for and who wrote it.",
+    "hash": "9014bbd9ace704dd"
+  },
+  {
+    "id": "lesson-describing-people-places-card",
+    "category": "stories",
+    "file": "./audio/stories/w07_card.mp3",
+    "text": "Lesson 7: Describing People & Places. Paint clear word pictures using character and place cards.",
+    "hash": "bb025e77b0196916"
+  },
+  {
+    "id": "lesson-describing-people-places-narration",
+    "category": "stories",
+    "file": "./audio/stories/w07_narration.mp3",
+    "text": "Describing People & Places. Good writers help readers meet a person or visit a place using simple describing words (adjectives)! To describe a person, tell how they look, what they wear, and how they act. To describe a place, tell what you see, hear and feel there.",
+    "hash": "0574fb4b8da4cbec"
+  },
+  {
+    "id": "lesson-describing-people-places-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w07_sec1.mp3",
+    "text": "Character Card Clues. Appearance. Short curly hair, bright smile, tall, glasses. What they wear. Blue sweater, yellow scarf, red trainers. Personality. Kind, helpful, cheerful, brave, quiet.",
+    "hash": "22b231faf082f96a"
+  },
+  {
+    "id": "lesson-describing-people-places-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w07_sec2.mp3",
+    "text": "Place Card Clues. What you see. Tall bookshelves, shady trees, colourful stalls. What you hear. Singing birds, soft whispers, gentle waves. How it feels. Cool, cosy, busy, peaceful, sunny.",
+    "hash": "2a47bc2a9acd047c"
+  },
+  {
+    "id": "lesson-describing-people-places-examples",
+    "category": "answers",
+    "file": "./audio/answers/w07_examples.mp3",
+    "text": "My grandmother has silver hair and a warm smile. She tells funny stories. The neighbourhood library is quiet and cool. It has rows of bright picture books.",
+    "hash": "a7fc9a84ff1f988d"
+  },
+  {
+    "id": "lesson-describing-people-places-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w07_mistakes.mp3",
+    "text": "Avoid: She is nice. She is very nice. Better: She is kind and always shares her crayons. Why: Show one real detail instead of repeating \"nice\". Avoid: The beach is good. Better: The sunny beach has soft sand and gentle waves. Why: Use sight and touch words to paint the place. Avoid: My friend is wearing clothes. Better: My friend is wearing a green cap and blue jacket. Why: Name the colours and items clearly.",
+    "hash": "2b4f4c0164671c33"
+  },
+  {
+    "id": "lesson-describing-people-places-summary",
+    "category": "stories",
+    "file": "./audio/stories/w07_summary.mp3",
+    "text": "For people, describe how they look, what they wear and how they act. For places, share what you see, hear and feel. Swap plain words like \"nice\" or \"good\" for clearer details.",
+    "hash": "8f9bcbdef4c52fe6"
+  },
+  {
+    "id": "w07-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w07_check_01.mp3",
+    "text": "Which sentence best describes how a person acts?",
+    "hash": "577f693d58b65246"
+  },
+  {
+    "id": "w07-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w07_check_01_hint.mp3",
+    "text": "Look for a personality word and a kind action.",
+    "hash": "1b189010d3e0d55c"
+  },
+  {
+    "id": "w07-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w07_check_01_explanation.mp3",
+    "text": "\"Helpful\" and holding the door describe her personality and behaviour.",
+    "hash": "99e768ea05052594"
+  },
+  {
+    "id": "w07-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w07_check_02.mp3",
+    "text": "Which word describes how a library feels or sounds?",
+    "hash": "bf811ef3d505e57f"
+  },
+  {
+    "id": "w07-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w07_check_02_hint.mp3",
+    "text": "Think of what your ears notice inside a library.",
+    "hash": "3943988cefacae52"
+  },
+  {
+    "id": "w07-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w07_check_02_explanation.mp3",
+    "text": "\"Quiet\" describes the calm sound of a library.",
+    "hash": "da4d7585ec98092e"
+  },
+  {
+    "id": "lesson-daily-routines-card",
+    "category": "stories",
+    "file": "./audio/stories/w08_card.mp3",
+    "text": "Lesson 8: Writing About Daily Routines. Write everyday steps with clock times and time words.",
+    "hash": "8594c6bb0c098372"
+  },
+  {
+    "id": "lesson-daily-routines-narration",
+    "category": "stories",
+    "file": "./audio/stories/w08_narration.mp3",
+    "text": "Writing About Daily Routines. Every day we follow steps from morning to night. Time words and present simple verbs help readers follow your day easily! Daily routine writing tells what happens in time order using present simple verbs (wake up, eats, walks).",
+    "hash": "99658058ff3e825c"
+  },
+  {
+    "id": "lesson-daily-routines-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w08_sec1.mp3",
+    "text": "Time Order Words. Morning. At seven o’clock, I wake up and brush my teeth. Afternoon. After school, I eat lunch and finish my homework. Night. Finally, I read a short story and go to bed at nine.",
+    "hash": "776aa26327db6f6c"
+  },
+  {
+    "id": "lesson-daily-routines-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w08_sec2.mp3",
+    "text": "Present Simple for Habits. With I / we / you / they. Keep the base verb: I walk, we eat, they play. With he / she / it. Add -s or -es: He wakes up, she brushes her hair. Stay consistent. Do not jump into past tense for everyday habits.",
+    "hash": "1933e5a375fbea73"
+  },
+  {
+    "id": "lesson-daily-routines-examples",
+    "category": "answers",
+    "file": "./audio/answers/w08_examples.mp3",
+    "text": "First, I wake up at half past six. Next, I eat eggs and toast for breakfast. In the evening, I pack my school bag for tomorrow.",
+    "hash": "4168fb50e806f49a"
+  },
+  {
+    "id": "lesson-daily-routines-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w08_mistakes.mp3",
+    "text": "Avoid: First I sleep at night. Next I wake up at 7 am. Then I eat breakfast. Better: First I wake up at 7 am. Next I eat breakfast. Finally I sleep at night. Why: Keep actions in real morning-to-night order. Avoid: Every day, Rani brush her teeth. Better: Every day, Rani brushes her teeth. Why: Add -es when talking about one person (Rani/she). Avoid: Usually, I went to school by bus. Better: Usually, I go to school by bus. Why: Use present simple (\"go\") for a regular daily routine.",
+    "hash": "d2478cc95697227c"
+  },
+  {
+    "id": "lesson-daily-routines-summary",
+    "category": "stories",
+    "file": "./audio/stories/w08_summary.mp3",
+    "text": "Order your day from morning to night with First, Next, Then and Finally. Add clock times like \"at seven o’clock\" to make it clear. Use present simple verbs for habits that happen every day.",
+    "hash": "796420032513236b"
+  },
+  {
+    "id": "w08-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w08_check_01.mp3",
+    "text": "Which sentence uses the right verb for a daily habit?",
+    "hash": "88dab41847e6c584"
+  },
+  {
+    "id": "w08-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w08_check_01_hint.mp3",
+    "text": "Daily routines use the present simple tense with -s for he/she.",
+    "hash": "98357fc14089df0d"
+  },
+  {
+    "id": "w08-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w08_check_01_explanation.mp3",
+    "text": "Because Jay is one person and it happens every morning, we write \"walks\".",
+    "hash": "db7b1084ab717957"
+  },
+  {
+    "id": "w08-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w08_check_02.mp3",
+    "text": "Which time word works best for the LAST step of a day?",
+    "hash": "40a263f41c9dbd72"
+  },
+  {
+    "id": "w08-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w08_check_02_hint.mp3",
+    "text": "Look for the word that shows the end of the order.",
+    "hash": "92fe00817ba89f2b"
+  },
+  {
+    "id": "w08-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w08_check_02_explanation.mp3",
+    "text": "\"Finally\" signals the last step in a routine.",
+    "hash": "b5821d52bf232ca0"
+  },
+  {
+    "id": "lesson-personal-experiences-card",
+    "category": "stories",
+    "file": "./audio/stories/w09_card.mp3",
+    "text": "Lesson 9: Personal Experiences. Share past memories with where, who, what and feelings.",
+    "hash": "6389e88653bcd742"
+  },
+  {
+    "id": "lesson-personal-experiences-narration",
+    "category": "stories",
+    "file": "./audio/stories/w09_narration.mp3",
+    "text": "Personal Experiences. Did you visit a zoo, bake a cake or learn to ride a bicycle? Writing about a memory lets others enjoy it with you! (And you may make up a fun story too!) A personal experience tells about something that already happened, using past tense verbs and a feeling at the end.",
+    "hash": "626bd4a07fec27f7"
+  },
+  {
+    "id": "lesson-personal-experiences-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w09_sec1.mp3",
+    "text": "4 Memory Prompts. When & Where. Last Sunday, my family visited the botanic gardens. Who joined you. I went with Mum, Dad and my younger brother. Best moment & feeling. We saw tall swans. I felt amazed and joyful!",
+    "hash": "270b9679e6f2d9b4"
+  },
+  {
+    "id": "lesson-personal-experiences-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w09_sec2.mp3",
+    "text": "Past Tense Action Words. Regular -ed verbs. play → played · laugh → laughed · walk → walked. Special past verbs. go → went · see → saw · eat → ate · have → had. Strong feelings. proud, excited, relieved, joyful, surprised.",
+    "hash": "8de2d7946e4df417"
+  },
+  {
+    "id": "lesson-personal-experiences-examples",
+    "category": "answers",
+    "file": "./audio/answers/w09_examples.mp3",
+    "text": "Last weekend, I baked blueberry muffins with my aunt. We ate them warm from the oven. I felt proud because everyone loved my baking.",
+    "hash": "71c274b7d4c5bcfb"
+  },
+  {
+    "id": "lesson-personal-experiences-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w09_mistakes.mp3",
+    "text": "Avoid: Yesterday, we go to the park and see ducks. Better: Yesterday, we went to the park and saw ducks. Why: \"Yesterday\" means it already happened, so use past verbs. Avoid: It was a day. Better: It was an exciting day and I felt very happy. Why: Add a real feeling word to finish your memory. Avoid: I played. It ended. Better: I played hide-and-seek with my cousins. I laughed a lot! Why: Share one fun detail about what happened.",
+    "hash": "31fe5338c552f9f7"
+  },
+  {
+    "id": "lesson-personal-experiences-summary",
+    "category": "stories",
+    "file": "./audio/stories/w09_summary.mp3",
+    "text": "Plan a memory with When/Where, Who, What happened and How I felt. Use past tense verbs like went, saw, ate and played. Close with a feeling word to make the story warm.",
+    "hash": "1dfed1dbaf3dc0ab"
+  },
+  {
+    "id": "w09-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w09_check_01.mp3",
+    "text": "Which sentence uses past tense correctly?",
+    "hash": "a5bc1ccffe62b75f"
+  },
+  {
+    "id": "w09-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w09_check_01_hint.mp3",
+    "text": "\"Last Friday\" tells you it already happened.",
+    "hash": "894eaf0d7fddd90e"
+  },
+  {
+    "id": "w09-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w09_check_01_explanation.mp3",
+    "text": "\"Saw\" is the simple past form of \"see\".",
+    "hash": "7ee4c53bc67c6920"
+  },
+  {
+    "id": "w09-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w09_check_02.mp3",
+    "text": "Which sentence shows how the writer felt?",
+    "hash": "0aff29733f3691d4"
+  },
+  {
+    "id": "w09-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w09_check_02_hint.mp3",
+    "text": "Look for an emotion word like happy, excited or proud.",
+    "hash": "b1561b4fc2ca0cf6"
+  },
+  {
+    "id": "w09-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w09_check_02_explanation.mp3",
+    "text": "\"Proud\" clearly tells the reader how the writer felt.",
+    "hash": "76ca4ec691cc0131"
+  },
+  {
+    "id": "lesson-picture-stories-card",
+    "category": "stories",
+    "file": "./audio/stories/w10_card.mp3",
+    "text": "Lesson 10: Picture-Based Story Writing. Order 3 or 4 pictures into Beginning, Middle and End.",
+    "hash": "4e50b7fe8cbd2431"
+  },
+  {
+    "id": "lesson-picture-stories-narration",
+    "category": "stories",
+    "file": "./audio/stories/w10_narration.mp3",
+    "text": "Picture-Based Story Writing. Look at a row of story pictures — every picture is one piece of a puzzle! Put them in order and tell the tale smoothly. A picture story connects ordered pictures using a clear Beginning, Middle and End.",
+    "hash": "c0878d80bf1a8f28"
+  },
+  {
+    "id": "lesson-picture-stories-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w10_sec1.mp3",
+    "text": "Beginning · Middle · End. Beginning (Picture 1). Introduce who, where and what they plan to do. Starter: One sunny morning... Middle (Pictures 2–3). Show what happens next or the problem. Starters: Suddenly... / Then... End (Picture 4). Show how it turns out and how they feel. Starter: Finally... / In the end...",
+    "hash": "75476efc8c1073ae"
+  },
+  {
+    "id": "lesson-picture-stories-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w10_sec2.mp3",
+    "text": "Glue Pictures Together. Opening starters. One day, · Last Sunday, · On Saturday morning, Action & surprise. Next, · Suddenly, · After that, · Luckily, Ending starters. Finally, · At last, · In the end,",
+    "hash": "dff3d37980f48875"
+  },
+  {
+    "id": "lesson-picture-stories-examples",
+    "category": "answers",
+    "file": "./audio/answers/w10_examples.mp3",
+    "text": "Beginning: One sunny day, Tom took his kite to the park. Middle: Suddenly, the wind blew his kite into a tall tree. End: Luckily, his dad helped him get it back. Tom smiled.",
+    "hash": "6e285f8be8b1862f"
+  },
+  {
+    "id": "lesson-picture-stories-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w10_mistakes.mp3",
+    "text": "Avoid: She dropped her ice cream. She walked to the shop. She bought ice cream. Better: First, she walked to the shop. Next, she bought ice cream. Sadly, she dropped it! Why: Order events from what happened first to what happened last. Avoid: And then. And then. And then. Better: One morning... Suddenly... Luckily... In the end... Why: Vary your sentence starters to make the story exciting. Avoid: The boy ran. (stops with no ending) Better: In the end, the boy returned the wallet and felt glad he helped. Why: Always tell how the story finishes and how the character feels.",
+    "hash": "42cc2e2a2d929de5"
+  },
+  {
+    "id": "lesson-picture-stories-summary",
+    "category": "stories",
+    "file": "./audio/stories/w10_summary.mp3",
+    "text": "Put your pictures in order before writing a single word. Write a Beginning, a Middle (problem or event) and an End. Use varied story starters like One day, Suddenly and In the end.",
+    "hash": "ddd312077dd2da39"
+  },
+  {
+    "id": "w10-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w10_check_01.mp3",
+    "text": "Which starter fits a sudden surprise in the MIDDLE of a story?",
+    "hash": "57b251a2e221020e"
+  },
+  {
+    "id": "w10-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w10_check_01_hint.mp3",
+    "text": "Which word tells the reader something unexpected happened?",
+    "hash": "5a5381cad5a2de89"
+  },
+  {
+    "id": "w10-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w10_check_01_explanation.mp3",
+    "text": "\"Suddenly,\" builds excitement when a problem happens in the middle.",
+    "hash": "a7654da809d38a9a"
+  },
+  {
+    "id": "w10-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w10_check_02.mp3",
+    "text": "Which order makes the best story?",
+    "hash": "8563598a10f70abb"
+  },
+  {
+    "id": "w10-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w10_check_02_hint.mp3",
+    "text": "What must happen FIRST before you can look for the owner?",
+    "hash": "13510779795fcbad"
+  },
+  {
+    "id": "w10-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w10_check_02_explanation.mp3",
+    "text": "First you find the puppy, then you search for the owner, and finally return it.",
+    "hash": "43f7d3c8909e61f8"
+  },
+  {
+    "id": "lesson-spelling-punctuation-card",
+    "category": "stories",
+    "file": "./audio/stories/w11_card.mp3",
+    "text": "Lesson 11: Basic Spelling & Punctuation. Be a writing detective and fix capitals, stops and spelling.",
+    "hash": "9e46cccc310fb4ac"
+  },
+  {
+    "id": "lesson-spelling-punctuation-narration",
+    "category": "stories",
+    "file": "./audio/stories/w11_narration.mp3",
+    "text": "Basic Spelling & Punctuation. Even great authors check their writing twice! A quick proofread fixes tiny mistakes and makes your work shine. Proofreading means reading your own note carefully to fix capital letters, punctuation marks and spelling.",
+    "hash": "4925db30f3343072"
+  },
+  {
+    "id": "lesson-spelling-punctuation-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w11_sec1.mp3",
+    "text": "The Capital Letter Check. Start of a sentence. Always capitalise the very first letter. The word \"I\". Always write capital \"I\" when talking about yourself. Special names. People, pets, days and places: Singapore, Monday, Priya.",
+    "hash": "fbf592a93215fa76"
+  },
+  {
+    "id": "lesson-spelling-punctuation-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w11_sec2.mp3",
+    "text": "End Marks, Commas & Spelling. Full stop, ? and !. Pick . for telling, ? for asking, ! for excitement. Commas in lists. Separate 3 or more items: apples, pears and grapes. Tricky P2 spellings. because (not becos) · friend (not frend) · school (not skool).",
+    "hash": "dee30b26d86453e7"
+  },
+  {
+    "id": "lesson-spelling-punctuation-examples",
+    "category": "answers",
+    "file": "./audio/answers/w11_examples.mp3",
+    "text": "On Monday, my friend and I went to Singapore. Where did you put my pencil case? We bought milk, bread and eggs.",
+    "hash": "f84630c6e5f8d4b5"
+  },
+  {
+    "id": "lesson-spelling-punctuation-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w11_mistakes.mp3",
+    "text": "Avoid: i went to singapore on friday Better: I went to Singapore on Friday. Why: Capitalise \"I\", place names (Singapore), days (Friday) and add a full stop. Avoid: my best frend likes skool. Better: My best friend likes school. Why: Fix spelling of \"friend\" and \"school\", plus capital M. Avoid: What is your name. Better: What is your name? Why: A question always ends with a question mark.",
+    "hash": "9f80a5ada3ff99c0"
+  },
+  {
+    "id": "lesson-spelling-punctuation-summary",
+    "category": "stories",
+    "file": "./audio/stories/w11_summary.mp3",
+    "text": "Always capitalise sentence starts, the word \"I\", people, places and days. Match end marks to telling (.), asking (?) and excited (!) sentences. Read word by word to catch spelling slips like friend, school and because.",
+    "hash": "19a38ad1378c477b"
+  },
+  {
+    "id": "w11-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w11_check_01.mp3",
+    "text": "Which sentence has correct capitals and punctuation?",
+    "hash": "8a235295e31b145e"
+  },
+  {
+    "id": "w11-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w11_check_01_hint.mp3",
+    "text": "Check the day, the names, \"I\" and the end mark.",
+    "hash": "44be3354f74c94ff"
+  },
+  {
+    "id": "w11-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w11_check_01_explanation.mp3",
+    "text": "Every special name, the word \"I\" and the start of the sentence are capitalised, ending with a full stop.",
+    "hash": "8c8c7bb168ef45ef"
+  },
+  {
+    "id": "w11-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w11_check_02.mp3",
+    "text": "Which spelling is correct?",
+    "hash": "fc37eb279972635a"
+  },
+  {
+    "id": "w11-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w11_check_02_hint.mp3",
+    "text": "Remember: a friend stays with you to the END.",
+    "hash": "635be05d73701c9b"
+  },
+  {
+    "id": "w11-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w11_check_02_explanation.mp3",
+    "text": "\"Friend\" ends with i-e-n-d.",
+    "hash": "3805bce37571d220"
+  },
+  {
+    "id": "lesson-vocabulary-connectors-card",
+    "category": "stories",
+    "file": "./audio/stories/w12_card.mp3",
+    "text": "Lesson 12: Vocabulary & Connectors. Upgrade plain sentences with better words and linkers.",
+    "hash": "fc05b5aa6ee1a9f7"
+  },
+  {
+    "id": "lesson-vocabulary-connectors-narration",
+    "category": "stories",
+    "file": "./audio/stories/w12_narration.mp3",
+    "text": "Vocabulary & Connectors. Short, plain sentences work — but stronger words and joining linkers turn simple writing into lively, smooth writing! Choosing better vocabulary replaces dull words (good, went, said), and connectors (and, but, because, so) link ideas neatly.",
+    "hash": "2c85c4e05837dc0a"
+  },
+  {
+    "id": "lesson-vocabulary-connectors-sec1",
+    "category": "stories",
+    "file": "./audio/stories/w12_sec1.mp3",
+    "text": "Choose Stronger Words. Better feelings. happy → delighted / cheerful · sad → upset / disappointed. Better actions. went → strolled / hurried · ate → munched / nibbled. Better sizes & taste. big → huge · good cake → delicious cake.",
+    "hash": "e90b0cb79d42ff67"
+  },
+  {
+    "id": "lesson-vocabulary-connectors-sec2",
+    "category": "stories",
+    "file": "./audio/stories/w12_sec2.mp3",
+    "text": "Smart Connector Bridges. and. Adds another similar idea. Example: I washed my hands and ate lunch. but. Shows a contrast or surprise. Example: It was small, but very strong. because / so. Because gives the reason. So gives the result!",
+    "hash": "5bc635b15e336dd2"
+  },
+  {
+    "id": "lesson-vocabulary-connectors-examples",
+    "category": "answers",
+    "file": "./audio/answers/w12_examples.mp3",
+    "text": "I hurried to the bus stop because it started to rain. The mango was ripe, so it tasted delicious. We wanted to swim, but the pool was closed.",
+    "hash": "eb841b80c11d2015"
+  },
+  {
+    "id": "lesson-vocabulary-connectors-mistakes",
+    "category": "explanations",
+    "file": "./audio/explanations/w12_mistakes.mp3",
+    "text": "Avoid: I stayed home but I had a fever. Better: I stayed home because I had a fever. Why: A fever is the reason you stayed home — use \"because\". Avoid: The cake was good. It was a good day. Better: The cake was delicious. It was a joyful day. Why: Swap repeated \"good\" for clearer, richer words. Avoid: I studied hard because I passed the quiz. Better: I studied hard, so I passed the quiz. Why: Passing is the result — use \"so\".",
+    "hash": "60d7922d57ae5f54"
+  },
+  {
+    "id": "lesson-vocabulary-connectors-summary",
+    "category": "stories",
+    "file": "./audio/stories/w12_summary.mp3",
+    "text": "Swap plain words like nice, big and good for clearer words. Use \"and\" to add, \"but\" to contrast, \"because\" for reasons and \"so\" for results. Smooth connectors turn choppy lines into great paragraphs.",
+    "hash": "135a759597a16dc0"
+  },
+  {
+    "id": "w12-qc1-q",
+    "category": "questions",
+    "file": "./audio/questions/w12_check_01.mp3",
+    "text": "Choose the best connector: \"Hana forgot her umbrella, ___ she got wet.\"",
+    "hash": "4e933e4b6246148b"
+  },
+  {
+    "id": "w12-qc1-h",
+    "category": "hints",
+    "file": "./audio/hints/w12_check_01_hint.mp3",
+    "text": "Getting wet is the result of forgetting the umbrella.",
+    "hash": "ad230b6e25df0dd0"
+  },
+  {
+    "id": "w12-qc1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w12_check_01_explanation.mp3",
+    "text": "Use \"so\" to show the result that happens next.",
+    "hash": "d473f70033fd88d8"
+  },
+  {
+    "id": "w12-qc2-q",
+    "category": "questions",
+    "file": "./audio/questions/w12_check_02.mp3",
+    "text": "Which word is a stronger replacement for \"big\" in \"a ___ elephant\"?",
+    "hash": "8b063e14ab7e2bec"
+  },
+  {
+    "id": "w12-qc2-h",
+    "category": "hints",
+    "file": "./audio/hints/w12_check_02_hint.mp3",
+    "text": "Pick the word that also means very large.",
+    "hash": "a7be8bbafd1319be"
+  },
+  {
+    "id": "w12-qc2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/w12_check_02_explanation.mp3",
+    "text": "\"Huge\" gives a stronger size picture than \"big\".",
+    "hash": "3b0d05b7172927aa"
+  },
+  {
+    "id": "world-w-p01-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_01_intro.mp3",
+    "text": "Sentence Construction. Order words and spot complete sentences.",
+    "hash": "6e8fdc28f1637e4e"
+  },
+  {
+    "id": "w01-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_01_q01.mp3",
+    "text": "Which line is a complete sentence?",
+    "hash": "dfbae207ca43bf27"
+  },
+  {
+    "id": "w01-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_01_q01_hint.mp3",
+    "text": "Look for Who + Action + a capital letter and full stop.",
+    "hash": "232e45f79fc592ad"
+  },
+  {
+    "id": "w01-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_01_q01_explanation.mp3",
+    "text": "It tells who (The dog), what it does (sleeps), and has proper beginning and end marks.",
+    "hash": "cc695e397c249c29"
+  },
+  {
+    "id": "w01-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_01_q02.mp3",
+    "text": "Pick the sentence in the right word order.",
+    "hash": "0516b23e60f699dd"
+  },
+  {
+    "id": "w01-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_01_q02_hint.mp3",
+    "text": "Start with the person doing the action.",
+    "hash": "e618924196862cb1"
+  },
+  {
+    "id": "w01-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_01_q02_explanation.mp3",
+    "text": "Subject (Ben) + verb (drinks) + object (cold milk) reads clearly.",
+    "hash": "fcf602fb0522aa24"
+  },
+  {
+    "id": "w01-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_01_q03.mp3",
+    "text": "Which word should start this sentence: \"___ kite flies high in the sky.\"",
+    "hash": "9d5b9b01ce5b7d12"
+  },
+  {
+    "id": "w01-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_01_q03_hint.mp3",
+    "text": "Every sentence begins with a capital letter.",
+    "hash": "38c126acba3ceaba"
+  },
+  {
+    "id": "w01-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_01_q03_explanation.mp3",
+    "text": "Start a sentence with a capital letter: \"The\".",
+    "hash": "32de6a9b40e1d8d3"
+  },
+  {
+    "id": "w01-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_01_q04.mp3",
+    "text": "Choose the best end mark: \"Do you like painting stars___\"",
+    "hash": "ca59b3417adba860"
+  },
+  {
+    "id": "w01-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_01_q04_hint.mp3",
+    "text": "This sentence asks a question.",
+    "hash": "3d1e6845dbfb17c6"
+  },
+  {
+    "id": "w01-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_01_q04_explanation.mp3",
+    "text": "Questions always finish with a question mark (?).",
+    "hash": "488fc6638e8ee82c"
+  },
+  {
+    "id": "w01-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_01_q05.mp3",
+    "text": "Which line is NOT a complete sentence?",
+    "hash": "d3639ddc2d930e69"
+  },
+  {
+    "id": "w01-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_01_q05_hint.mp3",
+    "text": "Find the group of words with no action word.",
+    "hash": "760e8b71462f2176"
+  },
+  {
+    "id": "w01-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_01_q05_explanation.mp3",
+    "text": "\"Under the big green umbrella\" only tells a place — it has no who or action.",
+    "hash": "9f1f70bfe238c818"
+  },
+  {
+    "id": "world-w-p02-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_02_intro.mp3",
+    "text": "Completing Sentences. Finish sentence starters using clear clues.",
+    "hash": "07b8ed5895a50574"
+  },
+  {
+    "id": "w02-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_02_q01.mp3",
+    "text": "At the library, the children ___ quietly.",
+    "hash": "c3f6170121a4e089"
+  },
+  {
+    "id": "w02-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_02_q01_hint.mp3",
+    "text": "Think about what people do inside a library.",
+    "hash": "1ee760426f72b55a"
+  },
+  {
+    "id": "w02-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_02_q01_explanation.mp3",
+    "text": "Libraries are quiet places where children read storybooks.",
+    "hash": "f691a2667ee5fbde"
+  },
+  {
+    "id": "w02-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_02_q02.mp3",
+    "text": "Because it is raining outside, Mei takes her ___.",
+    "hash": "7e11964e0b80bf46"
+  },
+  {
+    "id": "w02-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_02_q02_hint.mp3",
+    "text": "What keeps you dry in the rain?",
+    "hash": "d779181e184988d1"
+  },
+  {
+    "id": "w02-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_02_q02_explanation.mp3",
+    "text": "An umbrella protects you when it rains.",
+    "hash": "f53c76e53feaf21e"
+  },
+  {
+    "id": "w02-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_02_q03.mp3",
+    "text": "Before going to bed, I always ___.",
+    "hash": "92f29ddb500b57fe"
+  },
+  {
+    "id": "w02-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_02_q03_hint.mp3",
+    "text": "Which action happens at bedtime?",
+    "hash": "bf78c3905aff3474"
+  },
+  {
+    "id": "w02-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_02_q03_explanation.mp3",
+    "text": "Brushing teeth is a normal step right before sleep.",
+    "hash": "c7516e6217b7735d"
+  },
+  {
+    "id": "w02-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_02_q04.mp3",
+    "text": "Dad wears oven gloves so he can ___ safely.",
+    "hash": "6665de12a7a49afa"
+  },
+  {
+    "id": "w02-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_02_q04_hint.mp3",
+    "text": "Oven gloves protect hands from heat.",
+    "hash": "55d1c12271fcfdfc"
+  },
+  {
+    "id": "w02-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_02_q04_explanation.mp3",
+    "text": "Hot baking trays require oven gloves to stay safe.",
+    "hash": "4fc7745dbf7aa24a"
+  },
+  {
+    "id": "w02-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_02_q05.mp3",
+    "text": "Ravi was smiling brightly because ___.",
+    "hash": "c7219b915a1cf2e8"
+  },
+  {
+    "id": "w02-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_02_q05_hint.mp3",
+    "text": "Match the happy clue (\"smiling brightly\") with a happy reason.",
+    "hash": "f055da1483585ee9"
+  },
+  {
+    "id": "w02-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_02_q05_explanation.mp3",
+    "text": "Winning a star sticker explains why Ravi was smiling.",
+    "hash": "8a0e8bce06389fa9"
+  },
+  {
+    "id": "world-w-p03-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_03_intro.mp3",
+    "text": "Describing Pictures. Write Who, What and Where about scenes.",
+    "hash": "44699d68154158cf"
+  },
+  {
+    "id": "w03-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_03_q01.mp3",
+    "text": "Which sentence tells WHO, WHAT and WHERE?",
+    "hash": "5d85049d043d167d"
+  },
+  {
+    "id": "w03-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_03_q01_hint.mp3",
+    "text": "Look for a person, an action and a place.",
+    "hash": "636342a512bbea64"
+  },
+  {
+    "id": "w03-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_03_q01_explanation.mp3",
+    "text": "Who (A boy) + What (rides his bike) + Where (in the park).",
+    "hash": "330fd3980925ca80"
+  },
+  {
+    "id": "w03-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_03_q02.mp3",
+    "text": "Which word tells WHERE an object is in a picture?",
+    "hash": "29a713460f12ed67"
+  },
+  {
+    "id": "w03-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_03_q02_hint.mp3",
+    "text": "Pick the position word.",
+    "hash": "1419a6bbd04e4f0a"
+  },
+  {
+    "id": "w03-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_03_q02_explanation.mp3",
+    "text": "\"Beside\" shows where something is placed next to another thing.",
+    "hash": "4d585322fc326af3"
+  },
+  {
+    "id": "w03-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_03_q03.mp3",
+    "text": "Choose the best sentence to describe a girl with a paintbrush at a table.",
+    "hash": "ba4441aae1549bf4"
+  },
+  {
+    "id": "w03-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_03_q03_hint.mp3",
+    "text": "Name the exact action the girl is doing.",
+    "hash": "5dbc8305f7e6c265"
+  },
+  {
+    "id": "w03-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_03_q03_explanation.mp3",
+    "text": "It gives who, the exact action (painting a flower), and where (at the table).",
+    "hash": "251381fdc6c96f6c"
+  },
+  {
+    "id": "w03-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_03_q04.mp3",
+    "text": "Which sentence adds a colour and a number detail?",
+    "hash": "f51162bd2348fbd5"
+  },
+  {
+    "id": "w03-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_03_q04_hint.mp3",
+    "text": "Look for a counting word and a colour word.",
+    "hash": "8017190b8bc0d5ef"
+  },
+  {
+    "id": "w03-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_03_q04_explanation.mp3",
+    "text": "\"Three\" (number) and \"red\" (colour) make the picture clear.",
+    "hash": "87481ed3db6d1e3d"
+  },
+  {
+    "id": "w03-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_03_q05.mp3",
+    "text": "Choose the clearest picture caption for a sunny beach.",
+    "hash": "fb9c17cb3d6fd5ca"
+  },
+  {
+    "id": "w03-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_03_q05_hint.mp3",
+    "text": "Pick the line that lets you see the whole scene in your mind.",
+    "hash": "92ec98e5b38b9ab3"
+  },
+  {
+    "id": "w03-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_03_q05_explanation.mp3",
+    "text": "It combines count, who, exact action, describing word and place.",
+    "hash": "c1fad787cc1db983"
+  },
+  {
+    "id": "world-w-p04-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_04_intro.mp3",
+    "text": "Writing Short Paragraphs. Structure 3 to 5 sentences on one topic.",
+    "hash": "8c0a09c57c84f000"
+  },
+  {
+    "id": "w04-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_04_q01.mp3",
+    "text": "How many sentences make a neat Primary 2 short paragraph?",
+    "hash": "d6096dc4264ade4c"
+  },
+  {
+    "id": "w04-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_04_q01_hint.mp3",
+    "text": "Enough for an opening, details and an ending.",
+    "hash": "6783bb361388df0f"
+  },
+  {
+    "id": "w04-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_04_q01_explanation.mp3",
+    "text": "Three to five connected sentences keep a paragraph focused and clear.",
+    "hash": "ca3e0a92c80b250a"
+  },
+  {
+    "id": "w04-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_04_q02.mp3",
+    "text": "Which sentence is the best OPENING for a paragraph about mangoes?",
+    "hash": "9995ff1f2ad0d4e1"
+  },
+  {
+    "id": "w04-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_04_q02_hint.mp3",
+    "text": "Pick the line that introduces the main topic.",
+    "hash": "146c4ae109123d13"
+  },
+  {
+    "id": "w04-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_04_q02_explanation.mp3",
+    "text": "The opening sentence clearly tells the reader the paragraph is about mangoes.",
+    "hash": "2c27a1735f62e2c2"
+  },
+  {
+    "id": "w04-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_04_q03.mp3",
+    "text": "Which sentence does NOT belong in a paragraph about a pet cat?",
+    "hash": "212b180145911147"
+  },
+  {
+    "id": "w04-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_04_q03_hint.mp3",
+    "text": "Find the sentence about a different topic.",
+    "hash": "8b4d90e414175c0f"
+  },
+  {
+    "id": "w04-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_04_q03_explanation.mp3",
+    "text": "The school bus has nothing to do with the pet cat.",
+    "hash": "954ad150cb0cc21a"
+  },
+  {
+    "id": "w04-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_04_q04.mp3",
+    "text": "Which sentence makes the best ENDING for a paragraph about planting seeds?",
+    "hash": "6c19c1697a55a0e5"
+  },
+  {
+    "id": "w04-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_04_q04_hint.mp3",
+    "text": "Ending sentences share a final result or feeling.",
+    "hash": "c5f4486dc0c8dcb4"
+  },
+  {
+    "id": "w04-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_04_q04_explanation.mp3",
+    "text": "It wraps up the paragraph nicely with the result and feeling.",
+    "hash": "c8b2dd3f061debdb"
+  },
+  {
+    "id": "w04-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_04_q05.mp3",
+    "text": "Pick the right order for the paragraph sandwich.",
+    "hash": "b9b13ed0b9c14297"
+  },
+  {
+    "id": "w04-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_04_q05_hint.mp3",
+    "text": "Start with the topic, explain it, then wrap up.",
+    "hash": "39b2610a2ff933cd"
+  },
+  {
+    "id": "w04-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_04_q05_explanation.mp3",
+    "text": "An opening introduces the idea, details support it, and the ending closes it.",
+    "hash": "7eae7abc962dd8cb"
+  },
+  {
+    "id": "world-w-p05-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_05_intro.mp3",
+    "text": "Writing Informal Emails. Order email parts and pick friendly phrases.",
+    "hash": "0cb2b0b0840852d7"
+  },
+  {
+    "id": "w05-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_05_q01.mp3",
+    "text": "Which line is a clear, short SUBJECT line?",
+    "hash": "89d86e44ed45d485"
+  },
+  {
+    "id": "w05-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_05_q01_hint.mp3",
+    "text": "A subject acts like a quick title for your email.",
+    "hash": "25c26fba50bdccf4"
+  },
+  {
+    "id": "w05-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_05_q01_explanation.mp3",
+    "text": "A short 2–5 word title tells the reader what the email is about.",
+    "hash": "ed49ab9cbb8423a6"
+  },
+  {
+    "id": "w05-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_05_q02.mp3",
+    "text": "Which greeting is punctuated correctly?",
+    "hash": "75e7630144d5dafb"
+  },
+  {
+    "id": "w05-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_05_q02_hint.mp3",
+    "text": "Put a comma right after the name in a greeting.",
+    "hash": "c1a13994cdbb570a"
+  },
+  {
+    "id": "w05-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_05_q02_explanation.mp3",
+    "text": "Friendly email greetings end with a comma: \"Hi Maya,\".",
+    "hash": "52f3377867c73178"
+  },
+  {
+    "id": "w05-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_05_q03.mp3",
+    "text": "Which closing fits an email to your best friend?",
+    "hash": "5e0c4b0c8124b469"
+  },
+  {
+    "id": "w05-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_05_q03_hint.mp3",
+    "text": "Choose the warm, friendly phrase.",
+    "hash": "b4b601e72c7d78fa"
+  },
+  {
+    "id": "w05-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_05_q03_explanation.mp3",
+    "text": "\"See you soon,\" is natural for informal emails to friends.",
+    "hash": "23d40d534869f39d"
+  },
+  {
+    "id": "w05-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_05_q04.mp3",
+    "text": "Where does your own name go in an informal email?",
+    "hash": "d4bfb86e5313fa64"
+  },
+  {
+    "id": "w05-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_05_q04_hint.mp3",
+    "text": "Who signs off at the end of a letter or email?",
+    "hash": "66d4e51172bdfdff"
+  },
+  {
+    "id": "w05-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_05_q04_explanation.mp3",
+    "text": "Put your name on the line right under the closing phrase.",
+    "hash": "8b393ec845953e2a"
+  },
+  {
+    "id": "w05-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_05_q05.mp3",
+    "text": "Pick the correct order of informal email parts.",
+    "hash": "9bb175ce89eb0193"
+  },
+  {
+    "id": "w05-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_05_q05_hint.mp3",
+    "text": "Think: Title → Hello → News → Bye → Name.",
+    "hash": "386af67d3e53ace7"
+  },
+  {
+    "id": "w05-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_05_q05_explanation.mp3",
+    "text": "That 5-step order makes every friendly email easy to read.",
+    "hash": "f50c3c3365eb0744"
+  },
+  {
+    "id": "world-w-p06-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_06_intro.mp3",
+    "text": "Writing Messages & Notes. Include key facts cleanly and politely.",
+    "hash": "6ec204d30f1f9bac"
+  },
+  {
+    "id": "w06-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_06_q01.mp3",
+    "text": "Which detail MUST be in a note telling Mum where you are?",
+    "hash": "7096d542df98b1f6"
+  },
+  {
+    "id": "w06-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_06_q01_hint.mp3",
+    "text": "Think about what Mum needs to know right away.",
+    "hash": "520d61114645b36b"
+  },
+  {
+    "id": "w06-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_06_q01_explanation.mp3",
+    "text": "Place and time are the key facts in a short note.",
+    "hash": "79d508123efd3d5d"
+  },
+  {
+    "id": "w06-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_06_q02.mp3",
+    "text": "Which word makes a short request polite?",
+    "hash": "94b5cfbe5b919827"
+  },
+  {
+    "id": "w06-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_06_q02_hint.mp3",
+    "text": "Pick the polite magic word.",
+    "hash": "36efbf3c3ed6ec03"
+  },
+  {
+    "id": "w06-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_06_q02_explanation.mp3",
+    "text": "Saying \"please\" keeps notes friendly and respectful.",
+    "hash": "6c1e728c157864d6"
+  },
+  {
+    "id": "w06-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_06_q03.mp3",
+    "text": "Which note is clearest and shortest?",
+    "hash": "2fdc8c47ecde2378"
+  },
+  {
+    "id": "w06-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_06_q03_hint.mp3",
+    "text": "A good note trims extra details and stays clear.",
+    "hash": "ea0444b79dbd02bf"
+  },
+  {
+    "id": "w06-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_06_q03_explanation.mp3",
+    "text": "It gives who it is for, where, until when, and who wrote it.",
+    "hash": "4692f0611e061c3f"
+  },
+  {
+    "id": "w06-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_06_q04.mp3",
+    "text": "Read: \"Hi Sam, please bring my storybook tomorrow. Thanks!\" What is missing?",
+    "hash": "bee5acb6a0b58569"
+  },
+  {
+    "id": "w06-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_06_q04_hint.mp3",
+    "text": "Check whether Sam knows who wrote the note.",
+    "hash": "713cb5ea6ad2376f"
+  },
+  {
+    "id": "w06-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_06_q04_explanation.mp3",
+    "text": "Always sign your name so the reader knows who sent the note.",
+    "hash": "af54bddcaffb1e25"
+  },
+  {
+    "id": "w06-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_06_q05.mp3",
+    "text": "Which extra line should you REMOVE from a fridge note asking Dad to buy milk?",
+    "hash": "875acfbbcef87db7"
+  },
+  {
+    "id": "w06-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_06_q05_hint.mp3",
+    "text": "Which sentence does not help Dad with the milk?",
+    "hash": "e06eb1c40ee841cd"
+  },
+  {
+    "id": "w06-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_06_q05_explanation.mp3",
+    "text": "Leave out unrelated stories so the note is quick to read.",
+    "hash": "d520fb9723b8057e"
+  },
+  {
+    "id": "world-w-p07-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_07_intro.mp3",
+    "text": "Describing People & Places. Use look, feeling and sense words clearly.",
+    "hash": "613a8f12decf4de5"
+  },
+  {
+    "id": "w07-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_07_q01.mp3",
+    "text": "Which word best describes a person’s kindness?",
+    "hash": "53a15ccf40807f91"
+  },
+  {
+    "id": "w07-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_07_q01_hint.mp3",
+    "text": "Look for a personality word.",
+    "hash": "963a34638b6c7d81"
+  },
+  {
+    "id": "w07-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_07_q01_explanation.mp3",
+    "text": "\"Helpful\" tells how a person acts towards others.",
+    "hash": "39939f5f51817d41"
+  },
+  {
+    "id": "w07-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_07_q02.mp3",
+    "text": "Which phrase describes what you might SEE in a park?",
+    "hash": "a8d38f665172f41a"
+  },
+  {
+    "id": "w07-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_07_q02_hint.mp3",
+    "text": "Pick what your eyes notice in a park.",
+    "hash": "688b512f7953ce5e"
+  },
+  {
+    "id": "w07-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_07_q02_explanation.mp3",
+    "text": "\"Tall shady trees\" uses visual describing words.",
+    "hash": "383bc4fbebcde15c"
+  },
+  {
+    "id": "w07-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_07_q03.mp3",
+    "text": "Choose the stronger line to replace \"My teacher is nice.\"",
+    "hash": "48a3fcb63f476166"
+  },
+  {
+    "id": "w07-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_07_q03_hint.mp3",
+    "text": "Show a real trait or action instead of \"nice\".",
+    "hash": "f45d62a412568974"
+  },
+  {
+    "id": "w07-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_07_q03_explanation.mp3",
+    "text": "\"Patient\" and \"smiles warmly\" give a much clearer picture.",
+    "hash": "81756aea476d5566"
+  },
+  {
+    "id": "w07-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_07_q04.mp3",
+    "text": "Which sentence describes a place using sound?",
+    "hash": "a683c083f6e9471e"
+  },
+  {
+    "id": "w07-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_07_q04_hint.mp3",
+    "text": "Look for a word your ears can hear.",
+    "hash": "0023617704ea90a7"
+  },
+  {
+    "id": "w07-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_07_q04_explanation.mp3",
+    "text": "\"Splashed softly\" tells what you hear at the beach.",
+    "hash": "321f8e9fd032957d"
+  },
+  {
+    "id": "w07-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_07_q05.mp3",
+    "text": "Which description combines clothes AND appearance?",
+    "hash": "ba73756bcfcf9910"
+  },
+  {
+    "id": "w07-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_07_q05_hint.mp3",
+    "text": "Check for a hair/face detail and an item of clothing.",
+    "hash": "15d0cfd27de32597"
+  },
+  {
+    "id": "w07-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_07_q05_explanation.mp3",
+    "text": "\"Curly hair\" describes appearance and \"blue cap\" describes clothes.",
+    "hash": "8726997ff1fa9bd5"
+  },
+  {
+    "id": "world-w-p08-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_08_intro.mp3",
+    "text": "Writing About Daily Routines. Order daily steps with present simple verbs.",
+    "hash": "8865646b139f206a"
+  },
+  {
+    "id": "w08-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_08_q01.mp3",
+    "text": "Which time word best starts the FIRST action of the morning?",
+    "hash": "3e31e2af9f40ef2a"
+  },
+  {
+    "id": "w08-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_08_q01_hint.mp3",
+    "text": "Which word means step number one?",
+    "hash": "ab1e610cfa78f523"
+  },
+  {
+    "id": "w08-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_08_q01_explanation.mp3",
+    "text": "\"First,\" opens the sequence of your day.",
+    "hash": "3df06423a22d9523"
+  },
+  {
+    "id": "w08-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_08_q02.mp3",
+    "text": "Every day, I ___ my school bag at night.",
+    "hash": "95c60d9d7203dec5"
+  },
+  {
+    "id": "w08-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_08_q02_hint.mp3",
+    "text": "Daily routines use the present simple tense.",
+    "hash": "3b6fe29c3dcff9aa"
+  },
+  {
+    "id": "w08-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_08_q02_explanation.mp3",
+    "text": "Use \"pack\" with \"I\" for something you do regularly.",
+    "hash": "20440226c1bbcf7d"
+  },
+  {
+    "id": "w08-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_08_q03.mp3",
+    "text": "Every morning, Amina ___ her teeth after breakfast.",
+    "hash": "921c723b87f50429"
+  },
+  {
+    "id": "w08-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_08_q03_hint.mp3",
+    "text": "Add -es when talking about one person (Amina/she).",
+    "hash": "a0a4bfa727d611ba"
+  },
+  {
+    "id": "w08-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_08_q03_explanation.mp3",
+    "text": "With \"she\", present simple \"brush\" becomes \"brushes\".",
+    "hash": "3b1fcceab2d646ac"
+  },
+  {
+    "id": "w08-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_08_q04.mp3",
+    "text": "Choose the right morning-to-night order.",
+    "hash": "ad19b9965bba7323"
+  },
+  {
+    "id": "w08-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_08_q04_hint.mp3",
+    "text": "Follow a normal clock from sunrise to bedtime.",
+    "hash": "bb85b8e53c9d781f"
+  },
+  {
+    "id": "w08-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_08_q04_explanation.mp3",
+    "text": "That follows real daily time order.",
+    "hash": "549edccbca7afb4f"
+  },
+  {
+    "id": "w08-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_08_q05.mp3",
+    "text": "Which sentence clearly adds a clock time to a routine?",
+    "hash": "f8413f175f494244"
+  },
+  {
+    "id": "w08-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_08_q05_hint.mp3",
+    "text": "Look for the exact time on the clock.",
+    "hash": "a2ae7e1d341ffa12"
+  },
+  {
+    "id": "w08-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_08_q05_explanation.mp3",
+    "text": "Clock times like \"At seven o’clock\" make routine writing accurate.",
+    "hash": "c66ba4bda4344ec2"
+  },
+  {
+    "id": "world-w-p09-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_09_intro.mp3",
+    "text": "Personal Experiences. Tell past memories with feelings.",
+    "hash": "0b8fd1260415bfd8"
+  },
+  {
+    "id": "w09-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_09_q01.mp3",
+    "text": "Yesterday, my family ___ to the zoo.",
+    "hash": "89858046d81dfcd5"
+  },
+  {
+    "id": "w09-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_09_q01_hint.mp3",
+    "text": "\"Yesterday\" means it already happened.",
+    "hash": "3ec1203a8fce63b8"
+  },
+  {
+    "id": "w09-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_09_q01_explanation.mp3",
+    "text": "The simple past form of \"go\" is \"went\".",
+    "hash": "137c4e4179aceb09"
+  },
+  {
+    "id": "w09-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_09_q02.mp3",
+    "text": "Which word is a feeling you can put at the end of a memory?",
+    "hash": "922b72be839d3ca4"
+  },
+  {
+    "id": "w09-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_09_q02_hint.mp3",
+    "text": "Pick the emotion word.",
+    "hash": "fb5167e9212aee88"
+  },
+  {
+    "id": "w09-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_09_q02_explanation.mp3",
+    "text": "\"Excited\" shares how you felt during the event.",
+    "hash": "1f0705b5bbf980df"
+  },
+  {
+    "id": "w09-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_09_q03.mp3",
+    "text": "Last Saturday, I ___ sweet cupcakes with Grandma.",
+    "hash": "c29109378c4e805e"
+  },
+  {
+    "id": "w09-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_09_q03_hint.mp3",
+    "text": "Add -ed for regular past tense verbs.",
+    "hash": "2f6e51ed8ffce601"
+  },
+  {
+    "id": "w09-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_09_q03_explanation.mp3",
+    "text": "\"Last Saturday\" is in the past, so write \"baked\".",
+    "hash": "7a72335f1e95fa35"
+  },
+  {
+    "id": "w09-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_09_q04.mp3",
+    "text": "Choose the sentence that answers WHEN, WHERE and WHO.",
+    "hash": "e3b1669f276bb72a"
+  },
+  {
+    "id": "w09-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_09_q04_hint.mp3",
+    "text": "Look for a day, a place and a person.",
+    "hash": "22ba5197eaea0659"
+  },
+  {
+    "id": "w09-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_09_q04_explanation.mp3",
+    "text": "When (Last Sunday) + Where (the beach) + Who (with Dad).",
+    "hash": "8c4c4eb08bde94dd"
+  },
+  {
+    "id": "w09-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_09_q05.mp3",
+    "text": "Fix the verb: \"On my birthday, we eat cake and played games.\"",
+    "hash": "bebc73e7e35bdcad"
+  },
+  {
+    "id": "w09-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_09_q05_hint.mp3",
+    "text": "Match \"played\" with the past tense of \"eat\".",
+    "hash": "46d6dd97e4b6cb99"
+  },
+  {
+    "id": "w09-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_09_q05_explanation.mp3",
+    "text": "Keep the whole memory in past tense: \"ate\" and \"played\".",
+    "hash": "e7a70ea1c8479214"
+  },
+  {
+    "id": "world-w-p10-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_10_intro.mp3",
+    "text": "Picture-Based Story Writing. Sequence pictures into beginning, middle and end.",
+    "hash": "edc0f7c9b5068d3e"
+  },
+  {
+    "id": "w10-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_10_q01.mp3",
+    "text": "Which starter fits Picture 1 (the BEGINNING)?",
+    "hash": "9d7feeaaa1713683"
+  },
+  {
+    "id": "w10-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_10_q01_hint.mp3",
+    "text": "How do most stories open?",
+    "hash": "42dbe61f87f6e750"
+  },
+  {
+    "id": "w10-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_10_q01_explanation.mp3",
+    "text": "\"One sunny morning,\" sets the time and opens the story.",
+    "hash": "6b9dddd9e5b4d327"
+  },
+  {
+    "id": "w10-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_10_q02.mp3",
+    "text": "Which starter fits a surprise problem in the MIDDLE?",
+    "hash": "40f2ff93c8e1cc72"
+  },
+  {
+    "id": "w10-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_10_q02_hint.mp3",
+    "text": "Look for the word that signals something unexpected.",
+    "hash": "7529869a82d1c016"
+  },
+  {
+    "id": "w10-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_10_q02_explanation.mp3",
+    "text": "\"Suddenly,\" grabs attention in the middle of a tale.",
+    "hash": "67c4cb17a79baadf"
+  },
+  {
+    "id": "w10-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_10_q03.mp3",
+    "text": "Which word best opens the LAST picture of a story?",
+    "hash": "e768863c0fdef25a"
+  },
+  {
+    "id": "w10-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_10_q03_hint.mp3",
+    "text": "Pick the closing transition.",
+    "hash": "316321e1e468b8e2"
+  },
+  {
+    "id": "w10-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_10_q03_explanation.mp3",
+    "text": "\"In the end,\" signals that the story is wrapping up.",
+    "hash": "fed267273b32c025"
+  },
+  {
+    "id": "w10-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_10_q04.mp3",
+    "text": "Put these pictures in order: (1) Bake cake (2) Mix flour (3) Share slices",
+    "hash": "6cf7dc42e5f0c8bb"
+  },
+  {
+    "id": "w10-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_10_q04_hint.mp3",
+    "text": "What do you do before putting a cake in the oven?",
+    "hash": "202cb857f1f33d54"
+  },
+  {
+    "id": "w10-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_10_q04_explanation.mp3",
+    "text": "First mix the flour, then bake it, and finally share the slices.",
+    "hash": "34a15dbe2e0e2e5e"
+  },
+  {
+    "id": "w10-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_10_q05.mp3",
+    "text": "What makes a picture story ending feel complete?",
+    "hash": "6b8c80a7b5314cdd"
+  },
+  {
+    "id": "w10-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_10_q05_hint.mp3",
+    "text": "Good endings close the problem warmly.",
+    "hash": "6ff37351ac93087d"
+  },
+  {
+    "id": "w10-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_10_q05_explanation.mp3",
+    "text": "Readers love seeing the fix and how the characters feel.",
+    "hash": "fefeea506f50cffa"
+  },
+  {
+    "id": "world-w-p11-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_11_intro.mp3",
+    "text": "Basic Spelling & Punctuation. Spot and fix capitals, stops and spelling.",
+    "hash": "e7d4f909f59e71d6"
+  },
+  {
+    "id": "w11-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_11_q01.mp3",
+    "text": "Which sentence uses capital \"I\" and a full stop correctly?",
+    "hash": "488492dd7d3971bd"
+  },
+  {
+    "id": "w11-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_11_q01_hint.mp3",
+    "text": "Check the first letter, \"I\" and the end mark.",
+    "hash": "7558fa2beb3400f0"
+  },
+  {
+    "id": "w11-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_11_q01_explanation.mp3",
+    "text": "Sentence start and \"I\" must be capital letters, ending with a full stop.",
+    "hash": "3e1f615fd332f953"
+  },
+  {
+    "id": "w11-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_11_q02.mp3",
+    "text": "Choose the correct spelling of this common school word.",
+    "hash": "b7da0620d71d3760"
+  },
+  {
+    "id": "w11-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_11_q02_hint.mp3",
+    "text": "It starts with \"sch\" and has double \"o\".",
+    "hash": "93fa84b07f986a75"
+  },
+  {
+    "id": "w11-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_11_q02_explanation.mp3",
+    "text": "The correct spelling is \"s-c-h-o-o-l\".",
+    "hash": "b4626de2a491f770"
+  },
+  {
+    "id": "w11-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_11_q03.mp3",
+    "text": "Choose the correct spelling of this joining word.",
+    "hash": "223f52ae5c31e210"
+  },
+  {
+    "id": "w11-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_11_q03_hint.mp3",
+    "text": "B-E-C-A-U-S-E (Big Elephants Can Always Understand Small Elephants).",
+    "hash": "94b46b21d8ad7c1e"
+  },
+  {
+    "id": "w11-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_11_q03_explanation.mp3",
+    "text": "\"Because\" is spelled b-e-c-a-u-s-e.",
+    "hash": "41b11ab3110a6363"
+  },
+  {
+    "id": "w11-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_11_q04.mp3",
+    "text": "Which sentence puts a comma in a list correctly?",
+    "hash": "a22eb1685098a813"
+  },
+  {
+    "id": "w11-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_11_q04_hint.mp3",
+    "text": "Place the comma between the first two list items.",
+    "hash": "0894c8c15d4314cb"
+  },
+  {
+    "id": "w11-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_11_q04_explanation.mp3",
+    "text": "A comma separates \"apples\" and \"pears\" in the list.",
+    "hash": "c9ddff6b347712b2"
+  },
+  {
+    "id": "w11-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_11_q05.mp3",
+    "text": "Find the sentence with ALL proper nouns capitalised.",
+    "hash": "58eaffdc513b2bc4"
+  },
+  {
+    "id": "w11-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_11_q05_hint.mp3",
+    "text": "People, places, days of the week and \"I\" all need capitals.",
+    "hash": "aa76bc1e63242985"
+  },
+  {
+    "id": "w11-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_11_q05_explanation.mp3",
+    "text": "\"Priya\", \"I\", \"Singapore\" and \"Monday\" are all capitalised properly.",
+    "hash": "0948f4478ff93656"
+  },
+  {
+    "id": "world-w-p12-intro",
+    "category": "instructions",
+    "file": "./audio/instructions/practice_12_intro.mp3",
+    "text": "Vocabulary & Connectors. Upgrade plain words and join ideas smoothly.",
+    "hash": "54acdf9110e185a3"
+  },
+  {
+    "id": "w12-q1-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_12_q01.mp3",
+    "text": "I washed my hands ___ ate my lunch.",
+    "hash": "604bca717d20532e"
+  },
+  {
+    "id": "w12-q1-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_12_q01_hint.mp3",
+    "text": "You are adding a second action that followed.",
+    "hash": "f4868edc89aee1b4"
+  },
+  {
+    "id": "w12-q1-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_12_q01_explanation.mp3",
+    "text": "\"And\" joins two similar ideas or actions in order.",
+    "hash": "8127cb26dab67159"
+  },
+  {
+    "id": "w12-q2-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_12_q02.mp3",
+    "text": "Which word is a stronger replacement for \"good\" in \"a ___ soup\"?",
+    "hash": "0e861acf17eba23c"
+  },
+  {
+    "id": "w12-q2-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_12_q02_hint.mp3",
+    "text": "Pick a word that describes yummy food.",
+    "hash": "b5afaff43618a54f"
+  },
+  {
+    "id": "w12-q2-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_12_q02_explanation.mp3",
+    "text": "\"Delicious\" describes taste much more clearly than \"good\".",
+    "hash": "b16753d18840fe1e"
+  },
+  {
+    "id": "w12-q3-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_12_q03.mp3",
+    "text": "It was cloudy, ___ we still had fun at the playground.",
+    "hash": "9dfc56553ad0ae84"
+  },
+  {
+    "id": "w12-q3-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_12_q03_hint.mp3",
+    "text": "Cloudy weather and having fun are contrasting ideas.",
+    "hash": "b3190274101b51e9"
+  },
+  {
+    "id": "w12-q3-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_12_q03_explanation.mp3",
+    "text": "\"But\" shows a surprise or contrast between two parts.",
+    "hash": "6bece3f8f9055ed9"
+  },
+  {
+    "id": "w12-q4-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_12_q04.mp3",
+    "text": "We put on our caps ___ the sun was very bright.",
+    "hash": "0caaeda74183183c"
+  },
+  {
+    "id": "w12-q4-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_12_q04_hint.mp3",
+    "text": "The bright sun is the reason for wearing caps.",
+    "hash": "93474e1975f9b566"
+  },
+  {
+    "id": "w12-q4-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_12_q04_explanation.mp3",
+    "text": "Use \"because\" to introduce the reason.",
+    "hash": "7688bac975c25602"
+  },
+  {
+    "id": "w12-q5-q",
+    "category": "questions",
+    "file": "./audio/questions/practice_12_q05.mp3",
+    "text": "Which verb gives a livelier picture than \"went\" in \"Tom ___ to catch the bus.\"?",
+    "hash": "fec64d5ef74a67b9"
+  },
+  {
+    "id": "w12-q5-h",
+    "category": "hints",
+    "file": "./audio/hints/practice_12_q05_hint.mp3",
+    "text": "How do you move quickly to catch a bus?",
+    "hash": "316319ec7803e919"
+  },
+  {
+    "id": "w12-q5-e",
+    "category": "explanations",
+    "file": "./audio/explanations/practice_12_q05_explanation.mp3",
+    "text": "\"Hurried\" shows speed and urgency far better than \"went\".",
+    "hash": "e6c05d66bd93d6ba"
+  },
+  {
+    "id": "ch-01-q",
+    "category": "questions",
+    "file": "./audio/questions/challenge_01_clue.mp3",
+    "text": "Build a sentence about Mei reading.",
+    "hash": "88eb6258d8f81d36"
+  },
+  {
+    "id": "ch-01-h",
+    "category": "hints",
+    "file": "./audio/hints/challenge_01_hint.mp3",
+    "text": "Start with \"Mei\", then the action word.",
+    "hash": "e14a88e01560efe5"
+  },
+  {
+    "id": "ch-01-a",
+    "category": "answers",
+    "file": "./audio/answers/challenge_01_answer.mp3",
+    "text": "Mei reads a comic book.",
+    "hash": "cae8672436d6f4dd"
+  },
+  {
+    "id": "ch-01-e",
+    "category": "explanations",
+    "file": "./audio/explanations/challenge_01_explanation.mp3",
+    "text": "Who (Mei) + action (reads) + detail (a comic book.).",
+    "hash": "30229360fd3cec8f"
+  },
+  {
+    "id": "ch-02-q",
+    "category": "questions",
+    "file": "./audio/questions/challenge_02_clue.mp3",
+    "text": "Build a Who · What · Where sentence.",
+    "hash": "22c3b4becc1ceb04"
+  },
+  {
+    "id": "ch-02-h",
+    "category": "hints",
+    "file": "./audio/hints/challenge_02_hint.mp3",
+    "text": "Put the cat first, then where it sleeps.",
+    "hash": "70f241faf1f44da3"
+  },
+  {
+    "id": "ch-02-a",
+    "category": "answers",
+    "file": "./audio/answers/challenge_02_answer.mp3",
+    "text": "The cat sleeps under the bench.",
+    "hash": "56ecca9235986d71"
+  },
+  {
+    "id": "ch-02-e",
+    "category": "explanations",
+    "file": "./audio/explanations/challenge_02_explanation.mp3",
+    "text": "Clear picture sentence: Who (The cat) + What (sleeps) + Where (under the bench.).",
+    "hash": "8cc0484d0ae81e7e"
+  },
+  {
+    "id": "ch-03-q",
+    "category": "questions",
+    "file": "./audio/questions/challenge_03_clue.mp3",
+    "text": "Order this morning routine sentence.",
+    "hash": "29c21bd0fd08c34f"
+  },
+  {
+    "id": "ch-03-h",
+    "category": "hints",
+    "file": "./audio/hints/challenge_03_hint.mp3",
+    "text": "Start with the time word \"First,\".",
+    "hash": "6714ff92a5255ee2"
+  },
+  {
+    "id": "ch-03-a",
+    "category": "answers",
+    "file": "./audio/answers/challenge_03_answer.mp3",
+    "text": "First, I brush my teeth.",
+    "hash": "9d6aebfe4c204bdd"
+  },
+  {
+    "id": "ch-03-e",
+    "category": "explanations",
+    "file": "./audio/explanations/challenge_03_explanation.mp3",
+    "text": "Time word first (\"First,\"), then Who + action + detail.",
+    "hash": "a31e218b8bc259fb"
+  },
+  {
+    "id": "ch-04-q",
+    "category": "questions",
+    "file": "./audio/questions/challenge_04_clue.mp3",
+    "text": "Build a sentence about yesterday.",
+    "hash": "6d4f6ad004aef03f"
+  },
+  {
+    "id": "ch-04-h",
+    "category": "hints",
+    "file": "./audio/hints/challenge_04_hint.mp3",
+    "text": "Begin with \"Yesterday,\" and use the past verb \"went\".",
+    "hash": "0a72590f4cd7515f"
+  },
+  {
+    "id": "ch-04-a",
+    "category": "answers",
+    "file": "./audio/answers/challenge_04_answer.mp3",
+    "text": "Yesterday, we went to the zoo.",
+    "hash": "8aefc9202d9e7733"
+  },
+  {
+    "id": "ch-04-e",
+    "category": "explanations",
+    "file": "./audio/explanations/challenge_04_explanation.mp3",
+    "text": "Past time starter + subject + past verb + place.",
+    "hash": "511e3a9705578b22"
+  },
+  {
+    "id": "ch-05-q",
+    "category": "questions",
+    "file": "./audio/questions/challenge_05_clue.mp3",
+    "text": "Build an exciting story sentence.",
+    "hash": "6c1276d652b78e4f"
+  },
+  {
+    "id": "ch-05-h",
+    "category": "hints",
+    "file": "./audio/hints/challenge_05_hint.mp3",
+    "text": "Begin with the surprise word \"Suddenly,\".",
+    "hash": "052b6fb463ce5cce"
+  },
+  {
+    "id": "ch-05-a",
+    "category": "answers",
+    "file": "./audio/answers/challenge_05_answer.mp3",
+    "text": "Suddenly, the wind blew my cap.",
+    "hash": "f38dd74292b95915"
+  },
+  {
+    "id": "ch-05-e",
+    "category": "explanations",
+    "file": "./audio/explanations/challenge_05_explanation.mp3",
+    "text": "\"Suddenly,\" builds excitement in the middle of a picture story.",
+    "hash": "359f36a4cfe79df8"
+  },
+  {
+    "id": "ch-06-q",
+    "category": "questions",
+    "file": "./audio/questions/challenge_06_clue.mp3",
+    "text": "Join the action and its reason.",
+    "hash": "c3e0427382089d8c"
+  },
+  {
+    "id": "ch-06-h",
+    "category": "hints",
+    "file": "./audio/hints/challenge_06_hint.mp3",
+    "text": "Use \"because\" before the reason.",
+    "hash": "b7fedf12674da634"
+  },
+  {
+    "id": "ch-06-a",
+    "category": "answers",
+    "file": "./audio/answers/challenge_06_answer.mp3",
+    "text": "I smiled because I won.",
+    "hash": "decf54852ebb1279"
+  },
+  {
+    "id": "ch-06-e",
+    "category": "explanations",
+    "file": "./audio/explanations/challenge_06_explanation.mp3",
+    "text": "\"Because\" connects the action (smiled) to the reason (won).",
+    "hash": "723bc8ca06443110"
+  },
+  {
+    "id": "w-exam-01-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q01.mp3",
+    "text": "Which line is a complete, correctly ordered sentence?",
+    "hash": "12b5eadefbb64bd2"
+  },
+  {
+    "id": "w-exam-01-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q01_explanation.mp3",
+    "text": "It starts with a capital letter, names who (The puppy), gives an action (chases) and ends with a full stop.",
+    "hash": "31853fef0a89e00f"
+  },
+  {
+    "id": "w-exam-02-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q02.mp3",
+    "text": "Choose the best ending: \"When the traffic light turns green, cars ___.\"",
+    "hash": "d3944aac56665d79"
+  },
+  {
+    "id": "w-exam-02-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q02_explanation.mp3",
+    "text": "Green means go, so \"start moving forward safely\" matches the clue.",
+    "hash": "a0b8a262d5492d9b"
+  },
+  {
+    "id": "w-exam-03-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q03.mp3",
+    "text": "Which sentence clearly tells who, what and where?",
+    "hash": "05d7867743fb68af"
+  },
+  {
+    "id": "w-exam-03-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q03_explanation.mp3",
+    "text": "Who (Two girls) + What (paint butterflies) + Where (in the art room).",
+    "hash": "b78f03c3f3ba7600"
+  },
+  {
+    "id": "w-exam-04-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q04.mp3",
+    "text": "Which sentence does NOT belong in a paragraph about a picnic?",
+    "hash": "7bb57e3173a3edce"
+  },
+  {
+    "id": "w-exam-04-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q04_explanation.mp3",
+    "text": "All sentences in one paragraph must stay on the same topic (the picnic).",
+    "hash": "95beb7c60e15d697"
+  },
+  {
+    "id": "w-exam-05-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q05.mp3",
+    "text": "In a friendly email, what comes right after the greeting \"Hi Kiran,\"?",
+    "hash": "5f9765016d576452"
+  },
+  {
+    "id": "w-exam-05-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q05_explanation.mp3",
+    "text": "Email order is: Subject → Greeting → Body → Closing → Name.",
+    "hash": "60da889ace37ecf0"
+  },
+  {
+    "id": "w-exam-06-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q06.mp3",
+    "text": "Which short note gives the clearest, most polite message?",
+    "hash": "c530f165411cea57"
+  },
+  {
+    "id": "w-exam-06-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q06_explanation.mp3",
+    "text": "It states who it is for, the key request, place, time, polite words and sender.",
+    "hash": "bdb93519884b9df5"
+  },
+  {
+    "id": "w-exam-07-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q07.mp3",
+    "text": "Which sentence uses vivid describing words for a place?",
+    "hash": "64f14d442e943959"
+  },
+  {
+    "id": "w-exam-07-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q07_explanation.mp3",
+    "text": "Words like \"busy\", \"fresh\" and \"warm\" help the reader see and smell the place.",
+    "hash": "b3a0a5a406e2caf9"
+  },
+  {
+    "id": "w-exam-08-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q08.mp3",
+    "text": "Choose the right verb for a daily routine: \"Every evening, Omar ___ his homework.\"",
+    "hash": "e39efd4563b97869"
+  },
+  {
+    "id": "w-exam-08-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q08_explanation.mp3",
+    "text": "Daily routines use present simple; add -es for one person (Omar / he).",
+    "hash": "86adc0cb93a1a8a8"
+  },
+  {
+    "id": "w-exam-09-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q09.mp3",
+    "text": "Which sentence correctly tells about a past memory and feeling?",
+    "hash": "814c29c9e8475e28"
+  },
+  {
+    "id": "w-exam-09-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q09_explanation.mp3",
+    "text": "\"Last Sunday\" needs past tense verbs (\"learned\" and \"felt\") plus a clear feeling.",
+    "hash": "ffcbeba7dba1fc50"
+  },
+  {
+    "id": "w-exam-10-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q10.mp3",
+    "text": "Which word best introduces the ENDING of a picture story?",
+    "hash": "3a52517c06bba25d"
+  },
+  {
+    "id": "w-exam-10-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q10_explanation.mp3",
+    "text": "\"Finally,\" shows the last event and wraps up the story smoothly.",
+    "hash": "0370198841b159b5"
+  },
+  {
+    "id": "w-exam-11-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q11.mp3",
+    "text": "Which sentence is punctuated and spelled correctly?",
+    "hash": "b608ae1477d2ca0f"
+  },
+  {
+    "id": "w-exam-11-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q11_explanation.mp3",
+    "text": "Capitals are needed for sentence start, \"I\", Singapore and Tuesday, plus a full stop and correct \"friend\".",
+    "hash": "823e2c40c1dba2ce"
+  },
+  {
+    "id": "w-exam-12-q",
+    "category": "questions",
+    "file": "./audio/questions/exam_q12.mp3",
+    "text": "Choose the best joining word: \"We wanted to play outside, ___ it started to rain.\"",
+    "hash": "d2731aceb4b0eac7"
+  },
+  {
+    "id": "w-exam-12-e",
+    "category": "explanations",
+    "file": "./audio/explanations/exam_q12_explanation.mp3",
+    "text": "\"But\" joins two opposite or surprising ideas.",
+    "hash": "6a7b1a61fac41f49"
+  },
+  {
+    "id": "task-picnic-prompt",
+    "category": "instructions",
+    "file": "./audio/instructions/writing_task_prompt.mp3",
+    "text": "Look at the picture. Write 3 to 4 short sentences telling who is there, what they are doing, where they are, and how they feel.",
+    "hash": "287b94b1978b3172"
+  },
+  {
+    "id": "task-picnic-model",
+    "category": "answers",
+    "file": "./audio/answers/writing_task_model.mp3",
+    "text": "One sunny morning, a family went for a picnic in the park. They spread a mat on the green grass under a shady tree. They shared tasty sandwiches and sweet fruit from a big basket. Everyone smiled and felt very happy together.",
+    "hash": "7dae214cdefb4f07"
+  }
+]

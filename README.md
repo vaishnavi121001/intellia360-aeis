@@ -1,73 +1,60 @@
-# Intellia360 AEIS — Website + Interactive Practice (Maths & English)
+# Intellia360 AEIS — Website + Multi-Level Learning Catalogue
 
 A single **Next.js 15** application that combines the Intellia360 AEIS marketing
-homepage with an **interactive Primary 2 practice** area covering **both
-Mathematics and English**. The practice modules share the homepage's design
-system (deep purple / royal violet / lavender, Plus Jakarta Sans).
+homepage with an **interactive multi-level learning catalogue**. Primary 2 is
+the first fully published level, with interactive Maths simulations and five
+standalone English apps. Primary 3/4 appear as **Coming soon** and Primary 5
+plus Secondary 1-3 as **Planned**, so the breadth of the service is visible
+without implying unfinished content is playable.
 
-> **Scope & honesty note.** The practice area covers **selected** Primary 2
-> Mathematics topics for learning and revision. It is **not** a complete Primary 2
-> syllabus and **not** an official AEIS examination product. Topics such as
-> fractions, money, measurement, time and picture graphs are **not yet** included.
-> For AEIS specifically, the Primary admissions test assesses the level
-> *immediately below* the one being applied for, so confirm the right level with
-> official [MOE](https://www.moe.gov.sg) and [SEAB](https://www.seab.gov.sg)
-> guidance. Please don't market this as an exact AEIS entrance-test course without
-> a separately aligned track.
+> **Scope & honesty note.** The catalogue describes the hierarchy of learning
+> content the service offers (or plans to offer). It is deliberately
+> **independent of the AEIS admission level** a student applies for: a
+> Primary 2 learning module is not automatically a Primary 2 AEIS admission
+> preparation module. Confirm the right level with official
+> [MOE](https://www.moe.gov.sg) and [SEAB](https://www.seab.gov.sg) guidance
+> before relying on any content for admission preparation.
 
-## What's in the app
+## Route structure
+
+The learn section follows a four-level hierarchy per the Intellia360 Platform
+PRD & TRD:
 
 | Route | Page |
 | --- | --- |
-| `/` | Intellia360 AEIS homepage (the main page) |
-| `/learn` | Interactive practice dashboard (5 modules, progress) |
-| `/learn/[topicId]` | Module introduction, objectives, learning steps |
-| `/learn/[topicId]/simulate` | Interactive simulation for the module |
-| `/learn/[topicId]/quiz` | 10-question quiz with feedback |
+| `/` | Intellia360 AEIS homepage |
+| `/learn` | **Level catalogue** — browse all learning levels |
+| `/learn/[levelId]` | **Subject catalogue** — subjects for the chosen level |
+| `/learn/[levelId]/[subjectId]` | **Module catalogue** — modules for the chosen subject |
+| `/learn/[levelId]/[subjectId]/[moduleId]` | **Module overview** with launch button |
+| `/learn/[levelId]/[subjectId]/[moduleId]/simulate` | In-app simulation (P2 Maths) |
+| `/learn/[levelId]/[subjectId]/[moduleId]/quiz` | In-app quiz (P2 Maths) |
 
-The homepage's **Mathematics** curriculum card and the **Practice** nav link both
-lead into `/learn`.
+Legacy flat URLs such as `/learn/place-value` or `/learn/grammar` redirect
+permanently (HTTP 308) to the new nested paths via `next.config.ts`.
 
-### Mathematics modules (5)
-1. **Numbers & Place Value** — base-ten blocks, regrouping (violet)
-2. **Addition & Subtraction** — step-by-step regrouping + number line (blue)
-3. **Multiplication & Division** — equal groups, fair sharing, grouping (amber)
-4. **Shapes & Geometry** — 2D shapes, sides/corners, the five Primary 2 solids (teal)
-5. **Patterns & Logic** — number/shape patterns, odd-one-out, logic puzzles (pink)
+Every catalogue page carries breadcrumbs and an honest status chip
+(**Available / In development / Coming soon / Planned**) — one source of truth
+in `src/data/catalogue/types.ts`.
 
-### English modules
-The English programme is delivered as a set of **self-contained React + Vite
-apps** living under `modules/{slug}/`. Each is built to
-`public/modules/{slug}/` and launched from the dashboard.
+## Current content inventory
 
-| # | Module             | Status           | Slug                     |
-|---|--------------------|------------------|--------------------------|
-| 1 | Reading Comprehension | ✅ Available   | `reading-comprehension`  |
-| 2 | Grammar               | ✅ Available   | `grammar`                |
-| 3 | Writing Skills        | ⏳ Coming later | —                        |
-| 4 | Listening Skills      | ✅ Available   | `listening-skills`       |
-| 5 | Speaking Skills       | ⏳ Coming later | —                        |
+### Primary 2 — Available
+- **Mathematics** (5 modules, in-app simulations + quizzes)
+  - Numbers & Place Value, Addition & Subtraction, Multiplication & Division,
+    Shapes & Geometry, Patterns & Logic
+- **English** (5 modules, standalone Vite apps served under `/modules/{slug}/`)
+  1. Reading Comprehension
+  2. Grammar
+  3. Writing Skills
+  4. Listening Skills
+  5. Speaking Skills
 
-Each standalone module is authored independently and has its own look, nav
-and quiz/exam. They are **not modified** when ingested — the main app just
-links out to them. Design consistency will be harmonised in a later pass.
+### Primary 3, Primary 4 — Coming soon
+Shell entries visible in the catalogue; no launchable content.
 
-### Building the English modules
-
-Each module in `modules/{slug}/` is a Vite + React workspace with its own
-`package.json`. One command rebuilds all of them:
-
-```bash
-npm run build:modules            # build all
-npm run build:modules grammar    # build one
-```
-
-The script runs `npm install` + `npm run build` in each module, then copies
-the `dist/` output to `public/modules/{slug}/`. All modules must set
-`base: './'` in their Vite config so built assets use relative paths.
-
-The source trees are shipped in-repo so you can rebuild from scratch. Their
-`node_modules/` and `dist/` folders are gitignored.
+### Primary 5, Secondary 1-3 — Planned
+Roadmap-only entries; no content and no launch target.
 
 ## Technology
 
@@ -75,13 +62,11 @@ The source trees are shipped in-repo so you can rebuild from scratch. Their
 - **Tailwind CSS v4**
 - **Framer Motion** for animation (respects `prefers-reduced-motion`)
 - **Lucide React** icons
-- **@fontsource/plus-jakarta-sans** — the brand font, self-hosted (no external
-  font request, and no network needed at build time)
+- **@fontsource/plus-jakarta-sans** — brand font, self-hosted
 
-**Frontend-only.** There is no backend, API, database or login. Learning content
-lives in `src/data/learn.ts`, and a learner's progress is saved in the browser's
-`localStorage` (key `intellia360-p2-progress`). Clearing browser storage resets
-progress; it is not synced across devices.
+**Frontend-only.** No backend, API, database, login or payments. Learning
+content lives in `src/data/`. The five English modules are self-contained
+React + Vite apps rebuilt from their source on demand.
 
 ## Run locally
 
@@ -89,7 +74,7 @@ Requirements: Node.js 18.18+ (Node 20+ recommended) and npm.
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000
+npm run dev              # http://localhost:3000
 ```
 
 Production build:
@@ -99,57 +84,85 @@ npm run build
 npm run start
 ```
 
-Deploys as a standard Next.js app (e.g. Vercel) with no extra configuration.
+## Building the standalone English modules
 
-## Improvements in this version (from the review notes)
+Each module in `modules/{slug}/` is a Vite + React workspace. A single command
+installs their dependencies, builds them and copies the output into
+`public/modules/{slug}/` where Next.js serves them as static files:
 
-Implemented:
-- **Rebuilt the whole app around the Intellia360 homepage** and re-themed every
-  module, simulation and quiz to the brand design system.
-- **Kinder quiz feedback** — a wrong answer first shows a hint and invites a second
-  try; the correct answer and explanation are only revealed after a second miss.
-  Results distinguish "first try" from "solved on retry".
-- **Read-aloud** on questions and instructions for early readers (uses the
-  browser's built-in speech synthesis; no audio files).
-- **Accessibility** — large touch targets, visible keyboard focus, reduced-motion
-  support, and AA-contrast colours.
-- **Concrete → abstract framing** — each module shows the learning sequence
-  (objects → picture → number sentence → your turn).
-- **Multiplication & Division** now separates *multiply*, *share* and *group* as
-  distinct modes, resetting state on change.
-- **Geometry** now includes the five Primary 2 solids (cube, cuboid, cone,
-  cylinder, sphere).
-- **Honest scope note** shown in the practice area and documented here.
+```bash
+npm run build:modules                 # build all 5
+npm run build:modules grammar         # build one
+```
 
-Recommended next (not yet built):
-- Drag-and-drop base-ten manipulatives and learner-controlled regrouping.
-- An interactive number line with a marker that hops by 1/2/5/10.
-- One-by-one division by dragging items into groups.
-- The remaining Primary 2 strands (fractions, money, measurement, time, graphs).
-- Two-step word problems with part-whole and comparison bar models.
-- Per-sub-skill assessment (e.g. place value vs renaming vs equal sharing).
+The script passes `--base=/modules/{slug}/` to vite so built asset URLs resolve
+under the Next.js public subpath — no changes to module source are needed.
+Their `node_modules/` and `dist/` folders are gitignored.
 
 ## Project structure
 
 ```
-src/
-  app/
-    layout.tsx            Root layout (font, metadata)
-    page.tsx              Homepage
-    globals.css           Design tokens + shared utilities
-    learn/
-      layout.tsx          Practice-area chrome
-      page.tsx            Dashboard
-      [topicId]/
-        page.tsx          Module intro
-        simulate/page.tsx Simulation host
-        quiz/page.tsx     Quiz
-  components/
-    sections/ ui/ layout/ Homepage components (with a CTA added to Curriculum)
-    learn/                TopicCard, ProgressBar, ReadAloud
-    learn/simulations/    The five simulation components
-  data/
-    programme.ts          Homepage content
-    learn.ts              Topics + 50 quiz questions
-  hooks/useProgress.ts    localStorage progress
+intellia360-aeis/
+├── modules/                            Standalone Vite app sources (untouched)
+│   ├── grammar/
+│   ├── listening-skills/
+│   ├── reading-comprehension/
+│   ├── speaking-skills/
+│   └── writing-skills/
+├── public/
+│   ├── modules/                        Pre-built standalone app output
+│   ├── videos/                         Homepage introduction video
+│   └── images/                         Homepage hero and section images
+├── scripts/
+│   ├── build-modules.mjs               npm run build:modules
+│   └── gen-image-prompts.mjs           npm run gen:image-prompts
+├── src/
+│   ├── app/
+│   │   ├── page.tsx                    Marketing homepage
+│   │   └── learn/
+│   │       ├── page.tsx                Level catalogue
+│   │       └── [levelId]/
+│   │           ├── page.tsx            Subject catalogue
+│   │           └── [subjectId]/
+│   │               ├── page.tsx        Module catalogue
+│   │               └── [moduleId]/
+│   │                   ├── page.tsx    Module overview
+│   │                   ├── simulate/   In-app simulation (P2 maths only)
+│   │                   └── quiz/       In-app quiz (P2 maths only)
+│   ├── components/
+│   │   ├── catalogue/                  AvailabilityBadge, LevelCard, SubjectCard, ModuleCard
+│   │   ├── navigation/                 Breadcrumbs
+│   │   ├── learn/                      Existing P2 maths simulations, ReadAloud, etc.
+│   │   ├── sections/                   Hero, VideoShowcase, Curriculum, FAQ, …
+│   │   └── layout/                     Navbar, Footer
+│   ├── data/
+│   │   ├── catalogue/                  Catalogue registry (types, levels, subjects, modules)
+│   │   │   ├── types.ts
+│   │   │   ├── levels.ts
+│   │   │   ├── subjects.ts
+│   │   │   ├── modules/
+│   │   │   │   ├── primary-2.maths.ts
+│   │   │   │   └── primary-2.english.ts
+│   │   │   └── index.ts                aggregator + lookup helpers
+│   │   └── learn.ts                    P2 maths quiz questions (still used by quiz page)
+│   ├── config/
+│   └── hooks/
+└── next.config.ts                      Legacy URL redirects
 ```
+
+## Adding a new module
+
+1. If it's a standalone Vite app, drop the source in `modules/{slug}/` and run
+   `npm run build:modules {slug}`.
+2. Add a `ModuleRecord` to the appropriate file under
+   `src/data/catalogue/modules/` — set `availability: "available"` and point
+   `launch.staticPath` at `/modules/{slug}/index.html`.
+3. That's it — the catalogue picks it up automatically and routes
+   `/learn/{levelId}/{subjectId}/{slug}` + the overview page render from the
+   registry.
+
+## Adding a new level
+
+1. Add the level to `src/data/catalogue/levels.ts`.
+2. Add module files for its subjects as they become available, or let the
+   auto-generated "coming-soon" / "planned" shell modules stand in until then.

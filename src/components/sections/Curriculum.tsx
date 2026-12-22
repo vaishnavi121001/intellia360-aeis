@@ -87,7 +87,7 @@ export default function Curriculum() {
                     {(subject.id === 'mathematics' || subject.id === 'english') && (
                       <div className="mt-auto pt-7">
                         <Link
-                          href={subject.id === 'english' ? '/learn?subject=english' : '/learn'}
+                          href={subject.id === 'english' ? '/learn/primary-2/english' : '/learn/primary-2/mathematics'}
                           className="group/cta flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-royal px-5 text-sm font-semibold text-white shadow-[0_12px_30px_-10px_rgb(106_60_240/0.7)] transition-colors hover:bg-royal-dark"
                         >
                           Try the interactive practice

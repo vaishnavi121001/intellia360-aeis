@@ -22,7 +22,7 @@ export default function LearnLayout({ children }: { children: React.ReactNode })
               href="/learn"
               className="inline-flex min-h-10 items-center gap-1.5 rounded-full px-3.5 text-sm font-semibold text-muted transition-colors hover:bg-mist hover:text-ink"
             >
-              <LayoutGrid size={16} /> <span className="hidden sm:inline">All modules</span>
+              <LayoutGrid size={16} /> <span className="hidden sm:inline">Catalogue</span>
             </Link>
             <Link
               href="/#curriculum"

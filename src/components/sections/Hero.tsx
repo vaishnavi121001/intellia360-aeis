@@ -83,8 +83,8 @@ export default function Hero() {
               Singapore&apos;s AEIS admissions exercise.
             </p>
             <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row xl:flex-col xl:items-start">
-              <Button href="#contact" intent="general" variant="light">
-                Enquire About Enrolment
+              <Button href="#contact" intent="demo" variant="light">
+                Book a Free Demo
               </Button>
               <Button href="#contact" intent="counsellor" variant="outline-light" showArrow={false}>
                 Talk to an AEIS Counsellor

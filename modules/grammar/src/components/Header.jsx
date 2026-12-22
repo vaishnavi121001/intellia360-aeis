@@ -39,6 +39,11 @@ export function Header({ stage, soundEnabled, onToggleSound, onBack, onHome, onG
             <span className="hide-xs">All Lessons</span>
           </button>
 
+          <button type="button" className={`nav-pill ${stage === 'missions' ? 'is-active' : ''}`} onClick={() => onGo('missions')}>
+            <Icon name="spark" size={16} />
+            <span className="hide-xs">Missions</span>
+          </button>
+
           <button type="button" className={`nav-pill ${stage === 'practice' ? 'is-active' : ''}`} onClick={() => onGo('practice')}>
             <Icon name="compass" size={16} />
             <span className="hide-xs">Exam Practise</span>

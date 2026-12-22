@@ -11,6 +11,7 @@ import { PracticePage } from './pages/PracticePage';
 import { QuizPage } from './pages/QuizPage';
 import { ResultsPage } from './pages/ResultsPage';
 import { FinishPage } from './pages/FinishPage';
+import { MissionsPage } from './pages/MissionsPage';
 import { buildShuffledOptionsMap, createEmptyAnswersMap, scoreAssessment } from './utils/quizLogic';
 import { loadProgress, resetProgress, saveProgress } from './utils/storage';
 import { playNarration, playSound, stopNarration } from './utils/sound';
@@ -162,6 +163,10 @@ export default function App() {
             onOpenPractice={() => go('practice')}
             onOpenQuiz={() => go('quiz')}
           />
+        ) : null}
+
+        {stage === 'missions' ? (
+          <MissionsPage onExit={() => go('welcome')} />
         ) : null}
 
         {stage === 'practice' ? (

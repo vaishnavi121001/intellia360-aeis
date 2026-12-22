@@ -16,7 +16,7 @@ import {
 
 type Status = 'idle' | 'submitting' | 'success' | 'error' | 'not-configured';
 
-const initial: EnquiryData = { name: '', email: '', level: '', type: 'general', message: '', consent: false };
+const initial: EnquiryData = { name: '', email: '', level: '', type: 'demo', message: '', consent: false };
 
 export default function EnquiryForm() {
   const [data, setData] = useState<EnquiryData>(initial);

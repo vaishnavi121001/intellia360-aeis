@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowLeft, BookOpen, ClipboardCheck, Home, Layers, Volume2, VolumeX } from 'lucide-react';
+import { ArrowLeft, BookOpen, ClipboardCheck, Home, Layers, Sparkles, Volume2, VolumeX } from 'lucide-react';
 
 export default function HeaderNav({
   currentStage,
@@ -100,6 +100,22 @@ export default function HeaderNav({
             }}
           >
             <Layers size={16} /> All Lessons
+          </button>
+
+          <button
+            type="button"
+            className="btn-outline"
+            onClick={() => onSelectStage('missions')}
+            style={{
+              minHeight: 40,
+              padding: '6px 13px',
+              fontSize: 14.5,
+              borderColor: currentStage === 'missions' ? 'var(--color-royal)' : undefined,
+              background: currentStage === 'missions' ? 'var(--color-lavender-soft)' : undefined,
+              color: currentStage === 'missions' ? 'var(--color-royal)' : undefined,
+            }}
+          >
+            <Sparkles size={16} /> Missions
           </button>
 
           <button

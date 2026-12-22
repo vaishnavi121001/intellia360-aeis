@@ -1,0 +1,67 @@
+.unit-card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  border: 2px solid var(--color-border);
+  border-top: 6px solid var(--unit-accent, var(--color-primary));
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.unit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.unit-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.unit-card__badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--unit-tint, var(--color-primary-light));
+  color: var(--unit-accent, var(--color-primary));
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+
+.unit-card__icon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.unit-card__title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.unit-card__description {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  flex-grow: 1;
+}
+
+.unit-card__footer {
+  padding-top: 0.35rem;
+}
+
+.unit-card__missions {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--color-secondary);
+  background-color: var(--color-secondary-light);
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-pill);
+}

@@ -5,6 +5,7 @@ import Objectives from './pages/Objectives/Objectives.jsx';
 import LessonSelection from './pages/LessonSelection/LessonSelection.jsx';
 import LessonPlayer from './pages/LessonPlayer/LessonPlayer.jsx';
 import Results from './pages/Results/Results.jsx';
+import Missions from './pages/Missions/Missions.jsx';
 import { LESSONS } from './data/lessons.js';
 import { useProgress } from './hooks/useProgress.js';
 import { getLessonProgress } from './utils/storage.js';
@@ -85,6 +86,7 @@ export default function App() {
         onGoObjectives={() => setView('objectives', null)}
         onGoLessons={() => setView('dashboard', null)}
         onGoRewards={() => setView('results', null)}
+        onGoMissions={() => setView('missions', null)}
         onBack={handleBack}
         completedCount={completedCount}
       />
@@ -130,6 +132,10 @@ export default function App() {
               onBackToLessons={() => setView('dashboard', null)}
               onOpenRewards={() => setView('results', null)}
             />
+          )}
+
+          {progress.view === 'missions' && (
+            <Missions onExit={() => setView('welcome', null)} />
           )}
 
           {progress.view === 'results' && (

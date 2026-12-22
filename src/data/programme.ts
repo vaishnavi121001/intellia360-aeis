@@ -237,7 +237,7 @@ export const faqs = [
   },
   {
     q: 'How can I get started?',
-    a: "Enquire about enrolment or speak to an AEIS counsellor using the enquiry form on this page. We'll learn about your child's target level, current academic needs and preparation timeline, and suggest a suitable starting point.",
+    a: "Book a free demo or speak to an AEIS counsellor using the enquiry form on this page. We'll learn about your child's target level, current academic needs and preparation timeline, and suggest a suitable starting point.",
   },
 ] as const;
 
@@ -261,6 +261,7 @@ export const targetLevels = [
 ] as const;
 
 export const enquiryTypes = [
+  { value: 'demo', label: 'Book a free demo' },
   { value: 'counsellor', label: 'Talk to an AEIS counsellor' },
   { value: 'general', label: 'General enquiry' },
 ] as const;

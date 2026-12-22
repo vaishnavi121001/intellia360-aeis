@@ -70,7 +70,7 @@ export default function Navbar() {
 
         <div className="flex items-center gap-3">
           <span className="hidden sm:block">
-            <Button href="#contact" intent="general" variant="light" size="md">
+            <Button href="#contact" intent="demo" variant="light" size="md">
               Get Started
             </Button>
           </span>
@@ -142,8 +142,8 @@ export default function Navbar() {
                 ))}
               </ul>
               <div className="mt-auto flex flex-col gap-3 pt-8">
-                <Button href="#contact" intent="general" variant="light" onClick={() => setOpen(false)}>
-                  Enquire About Enrolment
+                <Button href="#contact" intent="demo" variant="light" onClick={() => setOpen(false)}>
+                  Book a Free Demo
                 </Button>
                 <Button href="#contact" intent="counsellor" variant="outline-light" onClick={() => setOpen(false)}>
                   Talk to an AEIS Counsellor

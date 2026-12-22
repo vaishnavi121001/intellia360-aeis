@@ -11,9 +11,9 @@
  *   node scripts/build-modules.mjs            # build all modules
  *   node scripts/build-modules.mjs grammar    # build just one
  *
- * Every module in `modules/` must already set `base: './'` in its vite
- * config so the built HTML uses relative asset paths and works when
- * served from any subpath.
+ * Each module is built with `--base=/modules/{slug}/` so assets resolve
+ * correctly when served under the public subpath — even modules whose own
+ * vite config does not set a base path.
  */
 
 import { spawnSync } from "node:child_process";
@@ -56,8 +56,10 @@ function buildOne(slug) {
   }
 
   if (existsSync(dist)) rmSync(dist, { recursive: true, force: true });
-  console.log("    building...");
-  run("npm", ["run", "build", "--silent"], src);
+  console.log(`    building (base=/modules/${slug}/)...`);
+  // Pass --base through to vite so the built HTML/JS resolve under /modules/{slug}/.
+  // `npm run build -- --base=...` forwards the flag to the vite CLI.
+  run("npm", ["run", "build", "--silent", "--", `--base=/modules/${slug}/`], src);
 
   if (!existsSync(dist)) throw new Error(`No dist/ produced for ${slug}`);
   if (existsSync(out)) rmSync(out, { recursive: true, force: true });
